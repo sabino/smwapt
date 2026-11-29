@@ -1,0 +1,32 @@
+{
+  "name": "smwgraphics-wario-as-mega-mole-and-waluigi-as-rex",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 43501,
+  "title": "Wario as Mega Mole and Waluigi as Rex",
+  "authors": [
+    "Madhatter64"
+  ],
+  "tags": [
+    "mega mole",
+    "rex",
+    "timed platforms"
+  ],
+  "description": "Hello SMWC! This is my very first submission!<br>\r\n<br>\r\nThis GFX file replaces Mega Mole and Rex with Wario and Waluigi respectively! and whatever I made for timed platform lift...<br>\r\nOh yeah do give credit too! I can't help but get some attention for my works if it's ever used. Apologies!<br>\r\n<br>\r\nThis will use pallete row, 8, B and D! Enjoy!",
+  "latest_version": "smwc-43501-1795378923",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 43501,
+      "title": "Wario as Mega Mole and Waluigi as Rex",
+      "version": "smwc-43501-1795378923",
+      "upstream_time": 1795378923,
+      "download_url": "https://dl.smwcentral.net/43501/WarioNWaluigiGFX.zip",
+      "filename": "WarioNWaluigiGFX.zip",
+      "size": 2331,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

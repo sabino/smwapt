@@ -1,0 +1,35 @@
+{
+  "name": "smwmusic-junclassic-c-c-rope-club-j-r-tournament-day",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42913,
+  "title": "Junclassic C.C. & Rope Club - J&R Tournament Day 1",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "forest",
+    "grassland",
+    "sea",
+    "upbeat"
+  ],
+  "description": "In-game music heard at the first day of J&R Tournament in Junclassic C.C. & Rope Club (Saturn).",
+  "latest_version": "smwc-42913-1795891896",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42913,
+      "title": "Junclassic C.C. & Rope Club - J&R Tournament Day 1",
+      "version": "smwc-42913-1795891896",
+      "upstream_time": 1795891896,
+      "download_url": "https://dl.smwcentral.net/42913/Junclassic%20C.C.%20%26%20Rope%20Club%20-%20J%26R%20Tournament%20Day%201.zip",
+      "filename": "Junclassic C.C. %26 Rope Club - J%26R Tournament Day 1.zip",
+      "size": 65697,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

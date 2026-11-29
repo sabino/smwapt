@@ -9,7 +9,6 @@
   ],
   "tags": [
     "bonus",
-    "grassland",
     "mechanical",
     "texture",
     "underwater"
@@ -38,18 +37,6 @@
       "download_url": "https://dl.smwcentral.net/42902/Doraemon%203%20%28SFC%29%20-%20Ancient%20Ruins%20%28Aquarium%29.zip",
       "filename": "Doraemon 3 (SFC) - Ancient Ruins (Aquarium).zip",
       "size": 6800,
-      "sha256": null,
-      "dependencies": [],
-      "install_kind": "asset_only"
-    },
-    {
-      "upstream_id": 42775,
-      "title": "Doraemon 3: Nobita to Toki no Hougyoku - Prehistoric Grassland",
-      "version": "smwc-42775-1786377560",
-      "upstream_time": 1786377560,
-      "download_url": "https://dl.smwcentral.net/42775/Doraemon%203%20%28SFC%29%20-%20Prehistoric%20Grassland.zip",
-      "filename": "Doraemon 3 (SFC) - Prehistoric Grassland.zip",
-      "size": 7636,
       "sha256": null,
       "dependencies": [],
       "install_kind": "asset_only"

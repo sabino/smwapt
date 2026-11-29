@@ -452,7 +452,6 @@
     ],
     "tags": [
       "bonus",
-      "grassland",
       "mechanical",
       "texture",
       "underwater"
@@ -481,18 +480,6 @@
         "download_url": "https://dl.smwcentral.net/42902/Doraemon%203%20%28SFC%29%20-%20Ancient%20Ruins%20%28Aquarium%29.zip",
         "filename": "Doraemon 3 (SFC) - Ancient Ruins (Aquarium).zip",
         "size": 6800,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      },
-      {
-        "upstream_id": 42775,
-        "title": "Doraemon 3: Nobita to Toki no Hougyoku - Prehistoric Grassland",
-        "version": "smwc-42775-1786377560",
-        "upstream_time": 1786377560,
-        "download_url": "https://dl.smwcentral.net/42775/Doraemon%203%20%28SFC%29%20-%20Prehistoric%20Grassland.zip",
-        "filename": "Doraemon 3 (SFC) - Prehistoric Grassland.zip",
-        "size": 7636,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"
@@ -557,37 +544,6 @@
         "download_url": "https://dl.smwcentral.net/43083/gary%20de%27snake-.zip",
         "filename": "gary de%27snake-.zip",
         "size": 3388,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
-    "name": "smwgraphics-ghostbusters-ghost-trap-manhattan",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 42843,
-    "title": "Ghostbusters: Ghost Trap - Manhattan",
-    "authors": [
-      "playagmes169"
-    ],
-    "tags": [
-      "city",
-      "night"
-    ],
-    "description": "The beautiful night city BG from the J2ME phone game Ghostbusters: Ghost Trap. I had to compress the color palette for this to fit on the SNES, this BG is ripped ripped by Solink on The Spriters Resource, here's the link to the original submission with all the other BG's and FG tilesets:<br>\r\n<a href=\"https://www.spriters-resource.com/mobile/ghostbusters/asset/28226/\" rel=\"noopener nofollow\">https://www.spriters-resource.com/mobile/ghostbusters/asset/28226/</a>",
-    "latest_version": "smwc-42843-1786844942",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 42843,
-        "title": "Ghostbusters: Ghost Trap - Manhattan",
-        "version": "smwc-42843-1786844942",
-        "upstream_time": 1786844942,
-        "download_url": "https://dl.smwcentral.net/42843/ghostbustersghosttrapjavamanhattanBG.zip",
-        "filename": "ghostbustersghosttrapjavamanhattanBG.zip",
-        "size": 9510,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"
@@ -1421,6 +1377,37 @@
     ]
   },
   {
+    "name": "smwgraphics-super-mario-world-styled-goomba",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 43510,
+    "title": "Super Mario World Styled Goomba",
+    "authors": [
+      "EquatedTable"
+    ],
+    "tags": [
+      "goomba",
+      "patch needed"
+    ],
+    "description": "The Goomba in the Super Mario World Style, based off of the sprites from Super Mario Bros. 3.<br>\r\n<br>\r\nIncludes the stomped and parachuting sprites.<br>\r\n<br>\r\nMeant to be used with the <a href=\"https://www.smwcentral.net/?p=section&a=details&id=40607\" rel=\"noopener\">SMB3 Goomba GFX Flip Patch</a>.<br>\r\n<br>\r\nNote 1: For the stomped sprite (which defaults to $EE in the asm of the patch above), you can have it use tile $38 (part of the glitched 5UP graphic) if you want to have both squished Goombas and Koopas in the same level.<br>\r\n<br>\r\nNote 2: If you don't want to, but you want to avoid the koopas getting stomped, use this <a href=\"https://www.smwcentral.net/?p=tweaks&a=details&id=238\" rel=\"noopener\">tweak</a>. Just don't use shell-less koopas.<br>\r\n<br>\r\nIf you wanna change the palette row of the sprite,<a href=\"https://www.smwcentral.net/?p=section&a=details&id=14987\" rel=\"noopener\"> please use STEAR.</a>",
+    "latest_version": "smwc-43510-1795379824",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 43510,
+        "title": "Super Mario World Styled Goomba",
+        "version": "smwc-43510-1795379824",
+        "upstream_time": 1795379824,
+        "download_url": "https://dl.smwcentral.net/43510/SMW_Goomba_classic.zip",
+        "filename": "SMW_Goomba_classic.zip",
+        "size": 9717,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
     "name": "smwgraphics-super-mario-world-styled-shy-guy-tweeter-snifit-and-beezo",
     "aliases": [],
     "section": "smwgraphics",
@@ -1509,6 +1496,38 @@
         "download_url": "https://dl.smwcentral.net/42866/SMW---Styled%20SMB2%20Grassland.zip",
         "filename": "SMW---Styled SMB2 Grassland.zip",
         "size": 6276,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
+    "name": "smwgraphics-wario-as-mega-mole-and-waluigi-as-rex",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 43501,
+    "title": "Wario as Mega Mole and Waluigi as Rex",
+    "authors": [
+      "Madhatter64"
+    ],
+    "tags": [
+      "mega mole",
+      "rex",
+      "timed platforms"
+    ],
+    "description": "Hello SMWC! This is my very first submission!<br>\r\n<br>\r\nThis GFX file replaces Mega Mole and Rex with Wario and Waluigi respectively! and whatever I made for timed platform lift...<br>\r\nOh yeah do give credit too! I can't help but get some attention for my works if it's ever used. Apologies!<br>\r\n<br>\r\nThis will use pallete row, 8, B and D! Enjoy!",
+    "latest_version": "smwc-43501-1795378923",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 43501,
+        "title": "Wario as Mega Mole and Waluigi as Rex",
+        "version": "smwc-43501-1795378923",
+        "upstream_time": 1795378923,
+        "download_url": "https://dl.smwcentral.net/43501/WarioNWaluigiGFX.zip",
+        "filename": "WarioNWaluigiGFX.zip",
+        "size": 2331,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"

@@ -1,0 +1,36 @@
+{
+  "name": "smwpatches-better-boo-stream-trails",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 40733,
+  "title": "Better Boo Stream Trails",
+  "authors": [
+    "Isikoro",
+    "yoshifanatic"
+  ],
+  "tags": [
+    "boo stream",
+    "lorom",
+    "minor sprites",
+    "sa-1"
+  ],
+  "description": "This disables Minor extended sprite production by the Boo Stream sprite and records the position of the trailing Boo Stream tiles in $7F9A7B~.<br>\r\nYou can have up to 4 Boo Streams loaded at once, but even if 4 coexist at the same time, their trail will not be shortened.<br>\r\n<br>\r\nIf you're not using the SA-1 patch, be sure to apply <a href=\"https://www.smwcentral.net/?p=section&a=details&id=24816\" rel=\"noopener\">No More Sprite Tile Limits</a>.",
+  "latest_version": "V1.1",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 40733,
+      "title": "Better Boo Stream Trails",
+      "version": "V1.1",
+      "upstream_time": 1795704501,
+      "download_url": "https://dl.smwcentral.net/40733/Boo%20Stream%20Unused%20Minor%20extended%20sprites%20V1_1.zip",
+      "filename": "Boo Stream Unused Minor extended sprites V1_1.zip",
+      "size": 4242,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

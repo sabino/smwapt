@@ -1,0 +1,35 @@
+{
+  "name": "smwblocks-sideway-donut-lift-block",
+  "aliases": [],
+  "section": "smwblocks",
+  "upstream_id": 43100,
+  "title": "Sideway Donut Lift Block",
+  "authors": [
+    "RussianMan"
+  ],
+  "tags": [
+    "donut",
+    "lorom",
+    "sa-1",
+    "sprite needed"
+  ],
+  "description": "A version of Donut Block that spawns a sideway donut, which gravitates left or right.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Samantha\"><span title=\"Samantha donated $5.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=24030\" style=\"color: var(--user-color-3);\" class=\"un\" rel=\"noopener\">Samantha</a></span> during Summer C3 2026.",
+  "latest_version": "smwc-43100-1795854607",
+  "install_kind": "gps_block",
+  "versions": [
+    {
+      "upstream_id": 43100,
+      "title": "Sideway Donut Lift Block",
+      "version": "smwc-43100-1795854607",
+      "upstream_time": 1795854607,
+      "download_url": "https://dl.smwcentral.net/43100/Sideway%20Donut%20Block.zip",
+      "filename": "Sideway Donut Block.zip",
+      "size": 6197,
+      "sha256": null,
+      "dependencies": [
+        "gps"
+      ],
+      "install_kind": "gps_block"
+    }
+  ]
+}

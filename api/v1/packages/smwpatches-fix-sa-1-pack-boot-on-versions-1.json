@@ -1,0 +1,33 @@
+{
+  "name": "smwpatches-fix-sa-1-pack-boot-on-versions-1",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 43677,
+  "title": "Fix SA-1 Pack Boot on Versions 1.40 and Older",
+  "authors": [
+    "Arinsu"
+  ],
+  "tags": [
+    "interrupt",
+    "sa-1"
+  ],
+  "description": "Fixes a bug in SA-1 Pack versions 1.40 and older which can cause ROMs to not boot properly on accurate emulators (Mesen CE, Ares). It can be safely applied to any hack which uses it. Not needed in newer SA-1 Pack versions, as they already include my fix.<br>\r\n<br>\r\nThe technical explanation is that I-RAM was still write protected so, when attempting to push something to the stack on boot, nothing happened. Since those emulators correctly initialize I-RAM to random values, an improper value being pulled from the stack would cause an incorrect data bank then a crash.",
+  "latest_version": "1.0",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 43677,
+      "title": "Fix SA-1 Pack Boot on Versions 1.40 and Older",
+      "version": "1.0",
+      "upstream_time": 1795798743,
+      "download_url": "https://dl.smwcentral.net/43677/SA-1%20Pack%20Bootfix.zip",
+      "filename": "SA-1 Pack Bootfix.zip",
+      "size": 861,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

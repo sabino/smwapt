@@ -1,0 +1,36 @@
+{
+  "name": "smwmusic-forthwide-express",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42923,
+  "title": "Forthwide Express",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "beach",
+    "sea",
+    "tense",
+    "upbeat",
+    "urban"
+  ],
+  "description": "A brand new stylistic fusion minute compo, primarily designed around a home-grown sample collection picked up during our local records & CD crate digging mayhem as mentioned during the Cover section with four chords (samples), two of which happen to combine perfectly in contrast to their source material in question.",
+  "latest_version": "smwc-42923-1795893120",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42923,
+      "title": "Forthwide Express",
+      "version": "smwc-42923-1795893120",
+      "upstream_time": 1795893120,
+      "download_url": "https://dl.smwcentral.net/42923/Super%20Famicompo%208%20-%20Forthwide%20Express.zip",
+      "filename": "Super Famicompo 8 - Forthwide Express.zip",
+      "size": 77621,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

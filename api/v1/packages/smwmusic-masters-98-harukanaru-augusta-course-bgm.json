@@ -1,0 +1,36 @@
+{
+  "name": "smwmusic-masters-98-harukanaru-augusta-course-bgm",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42914,
+  "title": "Masters '98 ~Harukanaru Augusta~ - Course BGM 3",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "airship",
+    "forest",
+    "grassland",
+    "sky",
+    "upbeat"
+  ],
+  "description": "Third of the three chronological golf course themes heard in Masters '98: ~Harukanaru Augusta~ (N64).<br>\r\n<br>\r\nmod note: Not compatible with Thunder/Blargg and Bonus End.",
+  "latest_version": "smwc-42914-1795892439",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42914,
+      "title": "Masters '98 ~Harukanaru Augusta~ - Course BGM 3",
+      "version": "smwc-42914-1795892439",
+      "upstream_time": 1795892439,
+      "download_url": "https://dl.smwcentral.net/42914/Masters%20%2798%20Harukanaru%20Augusta%20-%20Course%20BGM%203.zip",
+      "filename": "Masters %2798 Harukanaru Augusta - Course BGM 3.zip",
+      "size": 82953,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

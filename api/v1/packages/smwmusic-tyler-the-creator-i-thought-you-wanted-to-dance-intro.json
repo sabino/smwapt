@@ -1,0 +1,33 @@
+{
+  "name": "smwmusic-tyler-the-creator-i-thought-you-wanted-to-dance-intro",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42229,
+  "title": "Tyler, The Creator - I THOUGHT YOU WANTED TO DANCE (Intro)",
+  "authors": [
+    "Papangu"
+  ],
+  "tags": [
+    "beach",
+    "overworld"
+  ],
+  "description": "reference port: <a href=\"https://youtu.be/ZKjIHQxG_3Q?t=259\" rel=\"noopener nofollow\">https://youtu.be/ZKjIHQxG_3Q?t=259</a><br>\r\n04:19 to 04:45<br>\r\n<br>\r\nI did what I could, it's cool<br>\r\n<br>\r\n;== UPDATE ==;<br>\r\n02/13 - Official release<br>\r\n<br>\r\n04/20 - I reposted this because I edited it and added some things here<br>\r\n;====;",
+  "latest_version": "smwc-42229-1795889958",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42229,
+      "title": "Tyler, The Creator - I THOUGHT YOU WANTED TO DANCE (Intro)",
+      "version": "smwc-42229-1795889958",
+      "upstream_time": 1795889958,
+      "download_url": "https://dl.smwcentral.net/42229/itywtd_intro.zip",
+      "filename": "itywtd_intro.zip",
+      "size": 32748,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

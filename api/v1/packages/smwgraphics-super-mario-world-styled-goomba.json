@@ -1,0 +1,31 @@
+{
+  "name": "smwgraphics-super-mario-world-styled-goomba",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 43510,
+  "title": "Super Mario World Styled Goomba",
+  "authors": [
+    "EquatedTable"
+  ],
+  "tags": [
+    "goomba",
+    "patch needed"
+  ],
+  "description": "The Goomba in the Super Mario World Style, based off of the sprites from Super Mario Bros. 3.<br>\r\n<br>\r\nIncludes the stomped and parachuting sprites.<br>\r\n<br>\r\nMeant to be used with the <a href=\"https://www.smwcentral.net/?p=section&a=details&id=40607\" rel=\"noopener\">SMB3 Goomba GFX Flip Patch</a>.<br>\r\n<br>\r\nNote 1: For the stomped sprite (which defaults to $EE in the asm of the patch above), you can have it use tile $38 (part of the glitched 5UP graphic) if you want to have both squished Goombas and Koopas in the same level.<br>\r\n<br>\r\nNote 2: If you don't want to, but you want to avoid the koopas getting stomped, use this <a href=\"https://www.smwcentral.net/?p=tweaks&a=details&id=238\" rel=\"noopener\">tweak</a>. Just don't use shell-less koopas.<br>\r\n<br>\r\nIf you wanna change the palette row of the sprite,<a href=\"https://www.smwcentral.net/?p=section&a=details&id=14987\" rel=\"noopener\"> please use STEAR.</a>",
+  "latest_version": "smwc-43510-1795379824",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 43510,
+      "title": "Super Mario World Styled Goomba",
+      "version": "smwc-43510-1795379824",
+      "upstream_time": 1795379824,
+      "download_url": "https://dl.smwcentral.net/43510/SMW_Goomba_classic.zip",
+      "filename": "SMW_Goomba_classic.zip",
+      "size": 9717,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "smwpatches-turn-main-map-into-submaps",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 42574,
+  "title": "Turn Main Map Into Submaps",
+  "authors": [
+    "overdrive"
+  ],
+  "tags": [
+    "camera",
+    "lorom",
+    "overworld",
+    "sa-1"
+  ],
+  "description": "This splits the main overworld into multiple sub-overworlds <i>visually</i> (Mario can still walk between them like it's all one big map if you let him).<br>\r\n<br>\r\nThe reason for doing so is to make long horizontal overworlds like in SMB3, but you can go further, so long as you keep it constrained to the main overworld.",
+  "latest_version": "2026.11.24",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 42574,
+      "title": "Turn Main Map Into Submaps",
+      "version": "2026.11.24",
+      "upstream_time": 1795564598,
+      "download_url": "https://dl.smwcentral.net/42574/OW%20to%20Submaps.zip",
+      "filename": "OW to Submaps.zip",
+      "size": 3432,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

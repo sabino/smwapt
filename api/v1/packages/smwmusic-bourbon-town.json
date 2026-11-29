@@ -1,0 +1,35 @@
+{
+  "name": "smwmusic-bourbon-town",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42924,
+  "title": "Bourbon Town",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "desert",
+    "ruins",
+    "temple",
+    "town"
+  ],
+  "description": "Initially written for the VLDC15 remixing contest which couldn't be finished at the time, I've since then remixed parts of the composition to include further percussion and such in order to reclaim peace and quality, hence it is being named after the bourbon vanilla plant.",
+  "latest_version": "smwc-42924-1795893483",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42924,
+      "title": "Bourbon Town",
+      "version": "smwc-42924-1795893483",
+      "upstream_time": 1795893483,
+      "download_url": "https://dl.smwcentral.net/42924/Super%20Famicompo%208%20-%20Bourbon%20Town.zip",
+      "filename": "Super Famicompo 8 - Bourbon Town.zip",
+      "size": 96850,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

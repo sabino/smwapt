@@ -1,0 +1,35 @@
+{
+  "name": "smwmusic-deltarune-from-now-on-battle",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42729,
+  "title": "Deltarune - From Now On (Battle 2)",
+  "authors": [
+    "PolyPlayer"
+  ],
+  "tags": [
+    "boss",
+    "industrial",
+    "space",
+    "upbeat"
+  ],
+  "description": "The main battle theme in Deltarune Chapter 4<br>\r\nWorks best in boss fights",
+  "latest_version": "smwc-42729-1795890535",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42729,
+      "title": "Deltarune - From Now On (Battle 2)",
+      "version": "smwc-42729-1795890535",
+      "upstream_time": 1795890535,
+      "download_url": "https://dl.smwcentral.net/42729/Deltarune%20-%20From%20Now%20On%20%28Battle%202%29.zip",
+      "filename": "Deltarune - From Now On (Battle 2).zip",
+      "size": 88489,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

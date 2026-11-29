@@ -106,6 +106,42 @@
     ]
   },
   {
+    "name": "smwpatches-better-boo-stream-trails",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 40733,
+    "title": "Better Boo Stream Trails",
+    "authors": [
+      "Isikoro",
+      "yoshifanatic"
+    ],
+    "tags": [
+      "boo stream",
+      "lorom",
+      "minor sprites",
+      "sa-1"
+    ],
+    "description": "This disables Minor extended sprite production by the Boo Stream sprite and records the position of the trailing Boo Stream tiles in $7F9A7B~.<br>\r\nYou can have up to 4 Boo Streams loaded at once, but even if 4 coexist at the same time, their trail will not be shortened.<br>\r\n<br>\r\nIf you're not using the SA-1 patch, be sure to apply <a href=\"https://www.smwcentral.net/?p=section&a=details&id=24816\" rel=\"noopener\">No More Sprite Tile Limits</a>.",
+    "latest_version": "V1.1",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 40733,
+        "title": "Better Boo Stream Trails",
+        "version": "V1.1",
+        "upstream_time": 1795704501,
+        "download_url": "https://dl.smwcentral.net/40733/Boo%20Stream%20Unused%20Minor%20extended%20sprites%20V1_1.zip",
+        "filename": "Boo Stream Unused Minor extended sprites V1_1.zip",
+        "size": 4242,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
     "name": "smwpatches-better-random-number-generator",
     "aliases": [],
     "section": "smwpatches",
@@ -529,6 +565,39 @@
     ]
   },
   {
+    "name": "smwpatches-fix-sa-1-pack-boot-on-versions-1",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 43677,
+    "title": "Fix SA-1 Pack Boot on Versions 1.40 and Older",
+    "authors": [
+      "Arinsu"
+    ],
+    "tags": [
+      "interrupt",
+      "sa-1"
+    ],
+    "description": "Fixes a bug in SA-1 Pack versions 1.40 and older which can cause ROMs to not boot properly on accurate emulators (Mesen CE, Ares). It can be safely applied to any hack which uses it. Not needed in newer SA-1 Pack versions, as they already include my fix.<br>\r\n<br>\r\nThe technical explanation is that I-RAM was still write protected so, when attempting to push something to the stack on boot, nothing happened. Since those emulators correctly initialize I-RAM to random values, an improper value being pulled from the stack would cause an incorrect data bank then a crash.",
+    "latest_version": "1.0",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 43677,
+        "title": "Fix SA-1 Pack Boot on Versions 1.40 and Older",
+        "version": "1.0",
+        "upstream_time": 1795798743,
+        "download_url": "https://dl.smwcentral.net/43677/SA-1%20Pack%20Bootfix.zip",
+        "filename": "SA-1 Pack Bootfix.zip",
+        "size": 861,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
     "name": "smwpatches-free-roaming-overworld",
     "aliases": [],
     "section": "smwpatches",
@@ -556,43 +625,6 @@
         "download_url": "https://dl.smwcentral.net/42743/FreeOWV1.0.1.zip",
         "filename": "FreeOWV1.0.1.zip",
         "size": 5237,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
-    "name": "smwpatches-freeze-timer-with-string",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 41471,
-    "title": "Freeze Timer With String",
-    "authors": [
-      "korochun",
-      "yoshifanatic"
-    ],
-    "tags": [
-      "counter",
-      "lorom",
-      "sa-1",
-      "superfx",
-      "timer"
-    ],
-    "description": "Makes the game timer display a string upon reaching a certain timer value.",
-    "latest_version": "V3.0",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 41471,
-        "title": "Freeze Timer With String",
-        "version": "V3.0",
-        "upstream_time": 1776052263,
-        "download_url": "https://dl.smwcentral.net/41471/retimer3.0.zip",
-        "filename": "retimer3.0.zip",
-        "size": 1580,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -788,10 +820,45 @@
     ]
   },
   {
+    "name": "smwpatches-mario-extended-tile-editor",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 43562,
+    "title": "Mario Extended Tile Editor",
+    "authors": [
+      "Ladida"
+    ],
+    "tags": [
+      "lorom",
+      "player",
+      "sa-1",
+      "tilemap"
+    ],
+    "description": "With this, you can edit Mario's extended tiles, such as what tiles they use, what frames use them, etc.<br>\r\n<br>\r\nNo freespace needed.",
+    "latest_version": "smwc-43562-1795571103",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 43562,
+        "title": "Mario Extended Tile Editor",
+        "version": "smwc-43562-1795571103",
+        "upstream_time": 1795571103,
+        "download_url": "https://dl.smwcentral.net/43562/Extend%20Mario%20Tilemap.zip",
+        "filename": "Extend Mario Tilemap.zip",
+        "size": 1770,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
     "name": "smwpatches-messagebox-in-minimalist-status-bar-goal-customizer",
     "aliases": [],
     "section": "smwpatches",
-    "upstream_id": 42390,
+    "upstream_id": 43557,
     "title": "MessageBox in Minimalist Status Bar + Goal Customizer",
     "authors": [
       "Isikoro",
@@ -815,17 +882,17 @@
       "timer"
     ],
     "description": "This patch combines the message box with the Minimalist Status Bar to allow Layer 3 effects and messages to coexist.<br>\r\n* It can coexist with layer 3 HDMA effects (Parallax, etc ...), and layer 3 water.<br>\r\n* It also disables goal messages and post-goal fades.<br>\r\n* No sprite tiles are used in the message field.<br>\r\n* It has custom message functions for selections, numerical inputs and name labels.<br>\r\n* The status bar is displayed correctly in Mode 7 boss battles.<br>\r\n* The HDMA effect will not be canceled even during the key goal and zooming circle.<br>\r\n* Compatible with LX5's Star Coins and Custom Powerups.<br>\r\n* Compatible with the Retry systems made by worldpeace and Kevin.<br>\r\n<br>\r\nIncludes sample patches and other sample files.<br>\r\n<br>\r\n<div class=\"collapse\"><div class=\"collapse-header\"><span><span style=\"font-size: 14pt;\">NOTES BEFORE PATCHING</span></span></div><div class=\"collapse-content\"><b><u>NOTE:</u> Before applying the patch, edit any of the levels and enable the standard Layer 3 tile map bypass for any level.</b><br>\r\n<br>\r\n<b><u>NOTE FOR SA-1 USERS:</u> To use with the latest SA-1, open remap/dma.asm and replace !window_hdma_channel = 1 with 7 before applying.<br>\r\nOtherwise, problems will occur in the overworld and some other sections of the game.</b></div></div><br>\r\n<br>\r\n<div class=\"collapse\"><div class=\"collapse-header\"><span>Sample patch message box details</span></div><div class=\"collapse-content\">The message box in the sample hack uses <a href=\"https://www.smwcentral.net/?p=section&a=details&id=22279\" rel=\"noopener\">this</a>.<br>\r\nHowever, the code around line 76 is rewritten from<br>\r\n<div class=\"code\"><div class=\"codeHead\"><span>Code</span></div><pre class=\"codeInner filter-noemote filter-nobr\">\tBEQ .default\r\n\tSTA $13BF|!Base2\r\n\tLDA #$03\r\n\tSTA !15AC,x\r\n.default\r\n\tLDA !E4,x\t; Load X position..\r\n\tLSR\t\t; ..\r\n\tLSR\t\t; ..\r\n\tLSR\t\t; ..\r\n\tLSR\t\t; ..\r\n\tAND #$01\t; And make the sprite..\r\n\tINC\t\t; Display its message..</pre></div><br>\r\nto<br>\r\n<div class=\"code\"><div class=\"codeHead\"><span>Code</span></div><pre class=\"codeInner filter-noemote filter-nobr\">\tSTA $0F40|!Base2\r\n\tLDA #$00 ; !extra_byte_2,x\r\n\tSTA $0F41|!Base2\r\n\tLDA #$04</pre></div></div></div><br>\r\n",
-    "latest_version": "smwc-42390-1779420219",
+    "latest_version": "1.3",
     "install_kind": "asar_patch",
     "versions": [
       {
-        "upstream_id": 42390,
+        "upstream_id": 43557,
         "title": "MessageBox in Minimalist Status Bar + Goal Customizer",
-        "version": "smwc-42390-1779420219",
-        "upstream_time": 1779420219,
-        "download_url": "https://dl.smwcentral.net/42390/Message%20in%20Minimalist%20Status%20Bar%20%2B%20Goal%20Customizer.zip",
+        "version": "1.3",
+        "upstream_time": 1795492502,
+        "download_url": "https://dl.smwcentral.net/43557/Message%20in%20Minimalist%20Status%20Bar%20%2B%20Goal%20Customizer.zip",
         "filename": "Message in Minimalist Status Bar + Goal Customizer.zip",
-        "size": 903554,
+        "size": 903345,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -1049,40 +1116,6 @@
     ]
   },
   {
-    "name": "smwpatches-pick-up-sprite-sound",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 41597,
-    "title": "Pick Up Sprite Sound",
-    "authors": [
-      "yoshifanatic"
-    ],
-    "tags": [
-      "lorom",
-      "sa-1",
-      "sound effect"
-    ],
-    "description": "This simple patch adds a sound effect when picking up sprites, like throw blocks, keys, stunned enemies, etc.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Gamer collin\"><a href=\"/?p=profile&amp;id=71087\" style=\"color: var(--user-color-1);\" class=\"un\" rel=\"noopener\">Gamer collin</a></span>.",
-    "latest_version": "smwc-41597-1775952549",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 41597,
-        "title": "Pick Up Sprite Sound",
-        "version": "smwc-41597-1775952549",
-        "upstream_time": 1775952549,
-        "download_url": "https://dl.smwcentral.net/41597/PickUpSound.zip",
-        "filename": "PickUpSound.zip",
-        "size": 810,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
     "name": "smwpatches-pipe-in-boundary-fix",
     "aliases": [],
     "section": "smwpatches",
@@ -1258,42 +1291,6 @@
         "download_url": "https://dl.smwcentral.net/43137/Preserve%20DP%20and%20Scratch%20v1.1.1.zip",
         "filename": "Preserve DP and Scratch v1.1.1.zip",
         "size": 1189,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
-    "name": "smwpatches-random-chance-custom-tile-instead-of",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 42064,
-    "title": "Random Chance Custom Tile Instead of 3-up Moon",
-    "authors": [
-      "Arinsu"
-    ],
-    "tags": [
-      "collectible",
-      "lorom",
-      "moon",
-      "object",
-      "sa-1"
-    ],
-    "description": "Makes it so that, during level load, there's a configurable chance a 3-up moon gets replaced by a custom Map16 tile of your liking, subject to normal collectible rules (if you are entering a level where the moon was already collected, nothing will spawn. This is by design).<br>\r\n<br>\r\nIncludes an example custom block: a blushing in-love moon which grants five extra lives instead of three, complete with custom graphics and ExAnimation.<br>\r\n<br>\r\nDedicated to <span class=\"un-outer\" title=\"JerryPKCMoet\"><a href=\"/?p=profile&amp;id=69298\" style=\"color: var(--user-color-1);\" class=\"un unavailable inactive\" rel=\"noopener\">JerryPKCMoet</a></span> who inspired the idea via a blushing 3-up moon they made in Minecraft lol",
-    "latest_version": "smwc-42064-1775960162",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 42064,
-        "title": "Random Chance Custom Tile Instead of 3-up Moon",
-        "version": "smwc-42064-1775960162",
-        "upstream_time": 1775960162,
-        "download_url": "https://dl.smwcentral.net/42064/Random%20Chance%20Custom%20Tile%20Instead%20of%20Moon.zip",
-        "filename": "Random Chance Custom Tile Instead of Moon.zip",
-        "size": 4720,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -1556,41 +1553,6 @@
     ]
   },
   {
-    "name": "smwpatches-smoother-turn-around-animation",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 41437,
-    "title": "Smoother Turn Around Animation",
-    "authors": [
-      "yoshifanatic"
-    ],
-    "tags": [
-      "enhancement",
-      "lorom",
-      "sa-1",
-      "turning"
-    ],
-    "description": "This simple patch makes it so when Mario turns from a standstill or while in the air, he'll face the camera for a few frames, much like he does when holding an item while turning. This makes the animation look a bit smoother.<br>\r\n<br>\r\nOriginally released on day 4 of Summer C3 2021, but I never submitted it to the section until now.",
-    "latest_version": "smwc-41437-1775940975",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 41437,
-        "title": "Smoother Turn Around Animation",
-        "version": "smwc-41437-1775940975",
-        "upstream_time": 1775940975,
-        "download_url": "https://dl.smwcentral.net/41437/SmootherTurnAroundAnimation.zip",
-        "filename": "SmootherTurnAroundAnimation.zip",
-        "size": 708,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
     "name": "smwpatches-super-mario-maker-keys-pink-coin",
     "aliases": [],
     "section": "smwpatches",
@@ -1618,6 +1580,41 @@
         "download_url": "https://dl.smwcentral.net/43530/smm_keys.zip",
         "filename": "smm_keys.zip",
         "size": 14687,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
+    "name": "smwpatches-turn-main-map-into-submaps",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 42574,
+    "title": "Turn Main Map Into Submaps",
+    "authors": [
+      "overdrive"
+    ],
+    "tags": [
+      "camera",
+      "lorom",
+      "overworld",
+      "sa-1"
+    ],
+    "description": "This splits the main overworld into multiple sub-overworlds <i>visually</i> (Mario can still walk between them like it's all one big map if you let him).<br>\r\n<br>\r\nThe reason for doing so is to make long horizontal overworlds like in SMB3, but you can go further, so long as you keep it constrained to the main overworld.",
+    "latest_version": "2026.11.24",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 42574,
+        "title": "Turn Main Map Into Submaps",
+        "version": "2026.11.24",
+        "upstream_time": 1795564598,
+        "download_url": "https://dl.smwcentral.net/42574/OW%20to%20Submaps.zip",
+        "filename": "OW to Submaps.zip",
+        "size": 3432,
         "sha256": null,
         "dependencies": [
           "asar"

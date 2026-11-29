@@ -84,7 +84,7 @@
       "p-balloon",
       "sa-1"
     ],
-    "description": "This LevelASM allows you to enable or disable the P-Balloon state by pressing a configurable button (R or L by default).<br>\r\n<br>\r\n<span style=\"font-size: 8pt;\">Code written by <span class=\"un-outer\" title=\"anonimzwx\"><a href=\"/?p=profile&amp;id=20832\" style=\"color: var(--user-color-2);\" class=\"un\" rel=\"noopener\">anonimzwx</a></span> but published by me at his request</span>",
+    "description": "This LevelASM allows you to enable or disable the P-Balloon state by pressing a configurable button (R or L by default).<br>\r\n<br>\r\n<span style=\"font-size: 8pt;\">Code written by <span class=\"un-outer\" title=\"anonimzwx\"><span title=\"It's anonimzwx's birthday today!\" class=\"icon icon-birthday\"></span><a href=\"/?p=profile&amp;id=20832\" style=\"color: var(--user-color-2);\" class=\"un\" rel=\"noopener\">anonimzwx</a></span> but published by me at his request</span>",
     "latest_version": "V1.1",
     "install_kind": "uber_asm",
     "versions": [
@@ -269,6 +269,41 @@
         "download_url": "https://dl.smwcentral.net/42433/dsu_1.1.0.zip",
         "filename": "dsu_1.1.0.zip",
         "size": 130643,
+        "sha256": null,
+        "dependencies": [
+          "uberasm-tool"
+        ],
+        "install_kind": "uber_asm"
+      }
+    ]
+  },
+  {
+    "name": "uberasm-earthbound-mother",
+    "aliases": [],
+    "section": "uberasm",
+    "upstream_id": 43275,
+    "title": "Earthbound/Mother 2-styled Screen Shake",
+    "authors": [
+      "PyroKastrix"
+    ],
+    "tags": [
+      "lorom",
+      "sa-1",
+      "screen",
+      "shake"
+    ],
+    "description": "A damped screen-shaking routine, similar to that of Earthbound. Very user-friendly and works out of the box.<br>\r\n<br>\r\n<span style=\"color: #ff0000;\">THINGS WORTH MENTIONING:</span><br>\r\n<ol><li>If intensity is a high number as well as duration, Layer 1 tiles will appear misplaced. This may also cause the camera to jolt down when it goes too high.</li>\n<li>Because this also affects Layer 2, you get a lot of customization options in Lunar Magic. If you set Layer 2 V-Scroll to Constant, Layer 1 and 2 will shake at the same rate. If you set Layer 2 V-Scroll to Medium, it will shake at half the rate of Layer 1 and so on.</li>\n<li>You can't have both the vanilla screen shake in the same level as this.</li>\n<li>Doesn't work in vanilla boss fights like Morton, Roy or Bowser, so it shouldn't be enabled in these. This removes the shaking entirely on Bowser.</li>\n<li>Works with <a href=\"https://www.smwcentral.net/?p=profile&id=9964\" rel=\"noopener\">Blind Devil</a>'s <a href=\"https://www.smwcentral.net/?p=section&a=details&id=19676\" rel=\"noopener\">Reprogrammed Vertical Scroll</a> patch.</li></ol>",
+    "latest_version": "smwc-43275-1795384542",
+    "install_kind": "uber_asm",
+    "versions": [
+      {
+        "upstream_id": 43275,
+        "title": "Earthbound/Mother 2-styled Screen Shake",
+        "version": "smwc-43275-1795384542",
+        "upstream_time": 1795384542,
+        "download_url": "https://dl.smwcentral.net/43275/Earthbound%20Style%20Screen%20Shake.zip",
+        "filename": "Earthbound Style Screen Shake.zip",
+        "size": 1729,
         "sha256": null,
         "dependencies": [
           "uberasm-tool"
@@ -508,42 +543,6 @@
         "download_url": "https://dl.smwcentral.net/42724/GlidingParachuteV1.0.1.zip",
         "filename": "GlidingParachuteV1.0.1.zip",
         "size": 3266,
-        "sha256": null,
-        "dependencies": [
-          "uberasm-tool"
-        ],
-        "install_kind": "uber_asm"
-      }
-    ]
-  },
-  {
-    "name": "uberasm-graphical-air-meter",
-    "aliases": [],
-    "section": "uberasm",
-    "upstream_id": 39678,
-    "title": "Graphical Air Meter",
-    "authors": [
-      "HammerBrother"
-    ],
-    "tags": [
-      "air",
-      "air meter",
-      "counter",
-      "lorom",
-      "sa-1"
-    ],
-    "description": "This is basically similar to the sprite version, but recoded from scratch, and more customizability. The amount of time the player can be in the water, unlike the sprite version, can be any value rather than restricted to powers of 2 \"ticks\" (which happens at every !CountDownFrequency+1 frames) starting at 255 units.",
-    "latest_version": "2.0.2",
-    "install_kind": "uber_asm",
-    "versions": [
-      {
-        "upstream_id": 39678,
-        "title": "Graphical Air Meter",
-        "version": "2.0.2",
-        "upstream_time": 1770563680,
-        "download_url": "https://dl.smwcentral.net/39678/Air-meter_v2_0_2_.zip",
-        "filename": "Air-meter_v2_0_2_.zip",
-        "size": 123081,
         "sha256": null,
         "dependencies": [
           "uberasm-tool"

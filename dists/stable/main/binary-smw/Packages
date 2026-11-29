@@ -322,18 +322,6 @@ X-SMWAPT-Kind: GpsBlock
 X-SMWAPT-URL: https://dl.smwcentral.net/41117/Key%20Lock%20Blocks.zip
 Description: Key Lock Blocks
 
-Package: smwblocks-ledge-vine
-Version: smwc-41116-1764223905
-Section: smwblocks
-Architecture: smw
-Maintainer: ASM
-Filename: pool/smwblocks/41116/Ledge Vine.zip
-Size: 796
-X-SMWC-ID: 41116
-X-SMWAPT-Kind: GpsBlock
-X-SMWAPT-URL: https://dl.smwcentral.net/41116/Ledge%20Vine.zip
-Description: Ledge Vine
-
 Package: smwblocks-mario-interactable-1f0
 Version: smwc-42396-1779331604
 Section: smwblocks
@@ -417,6 +405,18 @@ X-SMWC-ID: 41235
 X-SMWAPT-Kind: GpsBlock
 X-SMWAPT-URL: https://dl.smwcentral.net/41235/Aftertouch%20Shatter.zip
 Description: Shatter After Player Touch
+
+Package: smwblocks-sideway-donut-lift-block
+Version: smwc-43100-1795854607
+Section: smwblocks
+Architecture: smw
+Maintainer: RussianMan
+Filename: pool/smwblocks/43100/Sideway Donut Block.zip
+Size: 6197
+X-SMWC-ID: 43100
+X-SMWAPT-Kind: GpsBlock
+X-SMWAPT-URL: https://dl.smwcentral.net/43100/Sideway%20Donut%20Block.zip
+Description: Sideway Donut Lift Block
 
 Package: smwblocks-sprite-pipes
 Version: smwc-41591-1788302427
@@ -850,18 +850,6 @@ X-SMWAPT-Kind: AssetOnly
 X-SMWAPT-URL: https://dl.smwcentral.net/43083/gary%20de%27snake-.zip
 Description: Gary De'Snake
 
-Package: smwgraphics-ghostbusters-ghost-trap-manhattan
-Version: smwc-42843-1786844942
-Section: smwgraphics
-Architecture: smw
-Maintainer: playagmes169
-Filename: pool/smwgraphics/42843/ghostbustersghosttrapjavamanhattanBG.zip
-Size: 9510
-X-SMWC-ID: 42843
-X-SMWAPT-Kind: AssetOnly
-X-SMWAPT-URL: https://dl.smwcentral.net/42843/ghostbustersghosttrapjavamanhattanBG.zip
-Description: Ghostbusters: Ghost Trap - Manhattan
-
 Package: smwgraphics-goemon-new-age-shutsudou
 Version: smwc-43059-1787609717
 Section: smwgraphics
@@ -1174,6 +1162,18 @@ X-SMWAPT-Kind: AssetOnly
 X-SMWAPT-URL: https://dl.smwcentral.net/43237/Redrawn%20Overworld%20Pack.zip
 Description: Super Mario World Redrawn's World Map Graphics Pack
 
+Package: smwgraphics-super-mario-world-styled-goomba
+Version: smwc-43510-1795379824
+Section: smwgraphics
+Architecture: smw
+Maintainer: EquatedTable
+Filename: pool/smwgraphics/43510/SMW_Goomba_classic.zip
+Size: 9717
+X-SMWC-ID: 43510
+X-SMWAPT-Kind: AssetOnly
+X-SMWAPT-URL: https://dl.smwcentral.net/43510/SMW_Goomba_classic.zip
+Description: Super Mario World Styled Goomba
+
 Package: smwgraphics-super-mario-world-styled-shy-guy-tweeter-snifit-and-beezo
 Version: smwc-43272-1792350879
 Section: smwgraphics
@@ -1210,6 +1210,18 @@ X-SMWAPT-Kind: AssetOnly
 X-SMWAPT-URL: https://dl.smwcentral.net/42866/SMW---Styled%20SMB2%20Grassland.zip
 Description: Super Mario World Styled Super Mario Bros. 2 Grassland
 
+Package: smwgraphics-wario-as-mega-mole-and-waluigi-as-rex
+Version: smwc-43501-1795378923
+Section: smwgraphics
+Architecture: smw
+Maintainer: Madhatter64
+Filename: pool/smwgraphics/43501/WarioNWaluigiGFX.zip
+Size: 2331
+X-SMWC-ID: 43501
+X-SMWAPT-Kind: AssetOnly
+X-SMWAPT-URL: https://dl.smwcentral.net/43501/WarioNWaluigiGFX.zip
+Description: Wario as Mega Mole and Waluigi as Rex
+
 Package: smwmusic-blastar-boss
 Version: smwc-42794-1793372720
 Section: smwmusic
@@ -1222,6 +1234,18 @@ X-SMWAPT-Kind: AddMusicKMusic
 X-SMWAPT-URL: https://dl.smwcentral.net/42794/Blastar_Boss_5.zip
 Description: Blastar - Boss 5
 
+Package: smwmusic-bourbon-town
+Version: smwc-42924-1795893483
+Section: smwmusic
+Architecture: smw
+Maintainer: Fullcannon
+Filename: pool/smwmusic/42924/Super Famicompo 8 - Bourbon Town.zip
+Size: 96850
+X-SMWC-ID: 42924
+X-SMWAPT-Kind: AddMusicKMusic
+X-SMWAPT-URL: https://dl.smwcentral.net/42924/Super%20Famicompo%208%20-%20Bourbon%20Town.zip
+Description: Bourbon Town
+
 Package: smwmusic-cldc
 Version: smwc-42759-1793208440
 Section: smwmusic
@@ -1233,6 +1257,18 @@ X-SMWC-ID: 42759
 X-SMWAPT-Kind: AddMusicKMusic
 X-SMWAPT-URL: https://dl.smwcentral.net/42759/cldc13-descent.zip
 Description: CLDC '13: Yoshi's Treasure Hunt - Ruins
+
+Package: smwmusic-deltarune-from-now-on-battle
+Version: smwc-42729-1795890535
+Section: smwmusic
+Architecture: smw
+Maintainer: PolyPlayer
+Filename: pool/smwmusic/42729/Deltarune - From Now On (Battle 2).zip
+Size: 88489
+X-SMWC-ID: 42729
+X-SMWAPT-Kind: AddMusicKMusic
+X-SMWAPT-URL: https://dl.smwcentral.net/42729/Deltarune%20-%20From%20Now%20On%20%28Battle%202%29.zip
+Description: Deltarune - From Now On (Battle 2)
 
 Package: smwmusic-deltarune-shop
 Version: smwc-42558-1793040652
@@ -1257,6 +1293,18 @@ X-SMWC-ID: 43203
 X-SMWAPT-Kind: AddMusicKMusic
 X-SMWAPT-URL: https://dl.smwcentral.net/43203/Earthbound%20-%20Battle%20Against%20a%20Machine.zip
 Description: EarthBound - Battle Against a Machine
+
+Package: smwmusic-forthwide-express
+Version: smwc-42923-1795893120
+Section: smwmusic
+Architecture: smw
+Maintainer: Fullcannon
+Filename: pool/smwmusic/42923/Super Famicompo 8 - Forthwide Express.zip
+Size: 77621
+X-SMWC-ID: 42923
+X-SMWAPT-Kind: AddMusicKMusic
+X-SMWAPT-URL: https://dl.smwcentral.net/42923/Super%20Famicompo%208%20-%20Forthwide%20Express.zip
+Description: Forthwide Express
 
 Package: smwmusic-gravity-circuit
 Version: smwc-42510-1793456496
@@ -1294,17 +1342,17 @@ X-SMWAPT-Kind: AddMusicKMusic
 X-SMWAPT-URL: https://dl.smwcentral.net/42303/il%20vento%20d%27oro%20%28Star-mix%29.zip
 Description: JoJo's Bizarre Adventure: Golden Wind - il vento d'oro (Star-mix)
 
-Package: smwmusic-lufia-ii-rise-of-the-sinistrals-after-the-ceremony
-Version: smwc-43011-1792784971
+Package: smwmusic-junclassic-c-c-rope-club-j-r-tournament-day
+Version: smwc-42913-1795891896
 Section: smwmusic
 Architecture: smw
-Maintainer: Ahrion
-Filename: pool/smwmusic/43011/After the Ceremony.zip
-Size: 47703
-X-SMWC-ID: 43011
+Maintainer: Fullcannon
+Filename: pool/smwmusic/42913/Junclassic C.C. %26 Rope Club - J%26R Tournament Day 1.zip
+Size: 65697
+X-SMWC-ID: 42913
 X-SMWAPT-Kind: AddMusicKMusic
-X-SMWAPT-URL: https://dl.smwcentral.net/43011/After%20the%20Ceremony.zip
-Description: Lufia II: Rise of the Sinistrals - After the Ceremony
+X-SMWAPT-URL: https://dl.smwcentral.net/42913/Junclassic%20C.C.%20%26%20Rope%20Club%20-%20J%26R%20Tournament%20Day%201.zip
+Description: Junclassic C.C. & Rope Club - J&R Tournament Day 1
 
 Package: smwmusic-lufia-ii-rise-of-the-sinistrals-autumn
 Version: smwc-43014-1792785467
@@ -1414,18 +1462,6 @@ X-SMWAPT-Kind: AddMusicKMusic
 X-SMWAPT-URL: https://dl.smwcentral.net/43035/Mutation.zip
 Description: Lufia II: Rise of the Sinistrals - Mutation
 
-Package: smwmusic-lufia-ii-rise-of-the-sinistrals-parting
-Version: smwc-43009-1792784692
-Section: smwmusic
-Architecture: smw
-Maintainer: Ahrion
-Filename: pool/smwmusic/43009/Parting.zip
-Size: 51252
-X-SMWC-ID: 43009
-X-SMWAPT-Kind: AddMusicKMusic
-X-SMWAPT-URL: https://dl.smwcentral.net/43009/Parting.zip
-Description: Lufia II: Rise of the Sinistrals - Parting
-
 Package: smwmusic-lufia-ii-rise-of-the-sinistrals-port-town
 Version: smwc-43016-1792785914
 Section: smwmusic
@@ -1462,30 +1498,6 @@ X-SMWAPT-Kind: AddMusicKMusic
 X-SMWAPT-URL: https://dl.smwcentral.net/43022/Slot.zip
 Description: Lufia II: Rise of the Sinistrals - Slot
 
-Package: smwmusic-lufia-ii-rise-of-the-sinistrals-spring
-Version: smwc-43012-1792785082
-Section: smwmusic
-Architecture: smw
-Maintainer: Ahrion
-Filename: pool/smwmusic/43012/Spring.zip
-Size: 50599
-X-SMWC-ID: 43012
-X-SMWAPT-Kind: AddMusicKMusic
-X-SMWAPT-URL: https://dl.smwcentral.net/43012/Spring.zip
-Description: Lufia II: Rise of the Sinistrals - Spring
-
-Package: smwmusic-lufia-ii-rise-of-the-sinistrals-summer
-Version: smwc-43013-1792785211
-Section: smwmusic
-Architecture: smw
-Maintainer: Ahrion
-Filename: pool/smwmusic/43013/Summer.zip
-Size: 59593
-X-SMWC-ID: 43013
-X-SMWAPT-Kind: AddMusicKMusic
-X-SMWAPT-URL: https://dl.smwcentral.net/43013/Summer.zip
-Description: Lufia II: Rise of the Sinistrals - Summer
-
 Package: smwmusic-lufia-ii-rise-of-the-sinistrals-the-abysmal-depths-of-the-ocean
 Version: smwc-43025-1792787918
 Section: smwmusic
@@ -1521,18 +1533,6 @@ X-SMWC-ID: 43026
 X-SMWAPT-Kind: AddMusicKMusic
 X-SMWAPT-URL: https://dl.smwcentral.net/43026/The%20Quieting%20World.zip
 Description: Lufia II: Rise of the Sinistrals - The Quieting World
-
-Package: smwmusic-lufia-ii-rise-of-the-sinistrals-the-strongest-man
-Version: smwc-43008-1792784514
-Section: smwmusic
-Architecture: smw
-Maintainer: Ahrion
-Filename: pool/smwmusic/43008/The Strongest Man.zip
-Size: 61481
-X-SMWC-ID: 43008
-X-SMWAPT-Kind: AddMusicKMusic
-X-SMWAPT-URL: https://dl.smwcentral.net/43008/The%20Strongest%20Man.zip
-Description: Lufia II: Rise of the Sinistrals - The Strongest Man
 
 Package: smwmusic-lufia-ii-rise-of-the-sinistrals-theme-of-daos
 Version: smwc-43034-1792790612
@@ -1594,18 +1594,6 @@ X-SMWAPT-Kind: AddMusicKMusic
 X-SMWAPT-URL: https://dl.smwcentral.net/43029/Watchtowers%20of%20the%20Seal.zip
 Description: Lufia II: Rise of the Sinistrals - Watchtowers of the Seal
 
-Package: smwmusic-lufia-ii-rise-of-the-sinistrals-wedding-bells
-Version: smwc-43010-1792784784
-Section: smwmusic
-Architecture: smw
-Maintainer: Ahrion
-Filename: pool/smwmusic/43010/Wedding Bells.zip
-Size: 45942
-X-SMWC-ID: 43010
-X-SMWAPT-Kind: AddMusicKMusic
-X-SMWAPT-URL: https://dl.smwcentral.net/43010/Wedding%20Bells.zip
-Description: Lufia II: Rise of the Sinistrals - Wedding Bells
-
 Package: smwmusic-lufia-ii-rise-of-the-sinistrals-winter
 Version: smwc-43015-1792785518
 Section: smwmusic
@@ -1617,6 +1605,18 @@ X-SMWC-ID: 43015
 X-SMWAPT-Kind: AddMusicKMusic
 X-SMWAPT-URL: https://dl.smwcentral.net/43015/Winter.zip
 Description: Lufia II: Rise of the Sinistrals - Winter
+
+Package: smwmusic-masters-98-harukanaru-augusta-course-bgm
+Version: smwc-42914-1795892439
+Section: smwmusic
+Architecture: smw
+Maintainer: Fullcannon
+Filename: pool/smwmusic/42914/Masters %2798 Harukanaru Augusta - Course BGM 3.zip
+Size: 82953
+X-SMWC-ID: 42914
+X-SMWAPT-Kind: AddMusicKMusic
+X-SMWAPT-URL: https://dl.smwcentral.net/42914/Masters%20%2798%20Harukanaru%20Augusta%20-%20Course%20BGM%203.zip
+Description: Masters '98 ~Harukanaru Augusta~ - Course BGM 3
 
 Package: smwmusic-mega-man-star-force-moving-scene-star-mix
 Version: smwc-42145-1793040998
@@ -1750,6 +1750,18 @@ X-SMWAPT-Kind: AddMusicKMusic
 X-SMWAPT-URL: https://dl.smwcentral.net/42581/Danza%20de%20la%20Mente.zip
 Description: Touhou Koumakyou ~ the Embodiment of the Scarlet Devil - Danza de la Mente 📕 ~ Locked Girl ~ The Girl's Secret Room (Remix)
 
+Package: smwmusic-tyler-the-creator-i-thought-you-wanted-to-dance-intro
+Version: smwc-42229-1795889958
+Section: smwmusic
+Architecture: smw
+Maintainer: Papangu
+Filename: pool/smwmusic/42229/itywtd_intro.zip
+Size: 32748
+X-SMWC-ID: 42229
+X-SMWAPT-Kind: AddMusicKMusic
+X-SMWAPT-URL: https://dl.smwcentral.net/42229/itywtd_intro.zip
+Description: Tyler, The Creator - I THOUGHT YOU WANTED TO DANCE (Intro)
+
 Package: smwmusic-umamusume-pretty-derby-girls-legend-u-star-mix
 Version: smwc-42778-1793114557
 Section: smwmusic
@@ -1821,6 +1833,18 @@ X-SMWC-ID: 43478
 X-SMWAPT-Kind: AsarPatch
 X-SMWAPT-URL: https://dl.smwcentral.net/43478/b4vwf.zip
 Description: b4vwf - BG4 Variable-Width-Font Text Boxes
+
+Package: smwpatches-better-boo-stream-trails
+Version: V1.1
+Section: smwpatches
+Architecture: smw
+Maintainer: Isikoro, yoshifanatic
+Filename: pool/smwpatches/40733/Boo Stream Unused Minor extended sprites V1_1.zip
+Size: 4242
+X-SMWC-ID: 40733
+X-SMWAPT-Kind: AsarPatch
+X-SMWAPT-URL: https://dl.smwcentral.net/40733/Boo%20Stream%20Unused%20Minor%20extended%20sprites%20V1_1.zip
+Description: Better Boo Stream Trails
 
 Package: smwpatches-better-random-number-generator
 Version: V1.3.1
@@ -1966,6 +1990,18 @@ X-SMWAPT-Kind: AsarPatch
 X-SMWAPT-URL: https://dl.smwcentral.net/41676/fix_camera_during_goal_walk_and_pipe_entry_V1.0.1.zip
 Description: Fix Camera During Goal Walk and Pipe Entry
 
+Package: smwpatches-fix-sa-1-pack-boot-on-versions-1
+Version: 1.0
+Section: smwpatches
+Architecture: smw
+Maintainer: Arinsu
+Filename: pool/smwpatches/43677/SA-1 Pack Bootfix.zip
+Size: 861
+X-SMWC-ID: 43677
+X-SMWAPT-Kind: AsarPatch
+X-SMWAPT-URL: https://dl.smwcentral.net/43677/SA-1%20Pack%20Bootfix.zip
+Description: Fix SA-1 Pack Boot on Versions 1.40 and Older
+
 Package: smwpatches-free-roaming-overworld
 Version: V1.0.1
 Section: smwpatches
@@ -1977,18 +2013,6 @@ X-SMWC-ID: 42743
 X-SMWAPT-Kind: AsarPatch
 X-SMWAPT-URL: https://dl.smwcentral.net/42743/FreeOWV1.0.1.zip
 Description: Free Roaming Overworld
-
-Package: smwpatches-freeze-timer-with-string
-Version: V3.0
-Section: smwpatches
-Architecture: smw
-Maintainer: korochun, yoshifanatic
-Filename: pool/smwpatches/41471/retimer3.0.zip
-Size: 1580
-X-SMWC-ID: 41471
-X-SMWAPT-Kind: AsarPatch
-X-SMWAPT-URL: https://dl.smwcentral.net/41471/retimer3.0.zip
-Description: Freeze Timer With String
 
 Package: smwpatches-kirby-styled-running
 Version: smwc-41824-1788454292
@@ -2050,16 +2074,28 @@ X-SMWAPT-Kind: AsarPatch
 X-SMWAPT-URL: https://dl.smwcentral.net/42963/vram_optimize-v1.1.1.zip
 Description: Lunar Magic's "VRAM Patch" Optimization
 
+Package: smwpatches-mario-extended-tile-editor
+Version: smwc-43562-1795571103
+Section: smwpatches
+Architecture: smw
+Maintainer: Ladida
+Filename: pool/smwpatches/43562/Extend Mario Tilemap.zip
+Size: 1770
+X-SMWC-ID: 43562
+X-SMWAPT-Kind: AsarPatch
+X-SMWAPT-URL: https://dl.smwcentral.net/43562/Extend%20Mario%20Tilemap.zip
+Description: Mario Extended Tile Editor
+
 Package: smwpatches-messagebox-in-minimalist-status-bar-goal-customizer
-Version: smwc-42390-1779420219
+Version: 1.3
 Section: smwpatches
 Architecture: smw
 Maintainer: Isikoro, Ladida
-Filename: pool/smwpatches/42390/Message in Minimalist Status Bar + Goal Customizer.zip
-Size: 903554
-X-SMWC-ID: 42390
+Filename: pool/smwpatches/43557/Message in Minimalist Status Bar + Goal Customizer.zip
+Size: 903345
+X-SMWC-ID: 43557
 X-SMWAPT-Kind: AsarPatch
-X-SMWAPT-URL: https://dl.smwcentral.net/42390/Message%20in%20Minimalist%20Status%20Bar%20%2B%20Goal%20Customizer.zip
+X-SMWAPT-URL: https://dl.smwcentral.net/43557/Message%20in%20Minimalist%20Status%20Bar%20%2B%20Goal%20Customizer.zip
 Description: MessageBox in Minimalist Status Bar + Goal Customizer
 
 Package: smwpatches-mode
@@ -2134,18 +2170,6 @@ X-SMWAPT-Kind: AsarPatch
 X-SMWAPT-URL: https://dl.smwcentral.net/42309/Per-Player%20Straight%20Fireballs%20V1.0.1.zip
 Description: Per-Player Straight Fireballs
 
-Package: smwpatches-pick-up-sprite-sound
-Version: smwc-41597-1775952549
-Section: smwpatches
-Architecture: smw
-Maintainer: yoshifanatic
-Filename: pool/smwpatches/41597/PickUpSound.zip
-Size: 810
-X-SMWC-ID: 41597
-X-SMWAPT-Kind: AsarPatch
-X-SMWAPT-URL: https://dl.smwcentral.net/41597/PickUpSound.zip
-Description: Pick Up Sprite Sound
-
 Package: smwpatches-pipe-in-boundary-fix
 Version: 1.0
 Section: smwpatches
@@ -2205,18 +2229,6 @@ X-SMWC-ID: 43137
 X-SMWAPT-Kind: AsarPatch
 X-SMWAPT-URL: https://dl.smwcentral.net/43137/Preserve%20DP%20and%20Scratch%20v1.1.1.zip
 Description: Preserve Direct Page and Scratch RAM on Interrupts
-
-Package: smwpatches-random-chance-custom-tile-instead-of
-Version: smwc-42064-1775960162
-Section: smwpatches
-Architecture: smw
-Maintainer: Arinsu
-Filename: pool/smwpatches/42064/Random Chance Custom Tile Instead of Moon.zip
-Size: 4720
-X-SMWC-ID: 42064
-X-SMWAPT-Kind: AsarPatch
-X-SMWAPT-URL: https://dl.smwcentral.net/42064/Random%20Chance%20Custom%20Tile%20Instead%20of%20Moon.zip
-Description: Random Chance Custom Tile Instead of 3-up Moon
 
 Package: smwpatches-replace-cape-with-raccoon
 Version: V1.2
@@ -2302,18 +2314,6 @@ X-SMWAPT-Kind: AsarPatch
 X-SMWAPT-URL: https://dl.smwcentral.net/42287/Smoke%20Effect%20for%20Bowser%20Statue%27s%20Fire%201.1.zip
 Description: Smoke Effect for Bowser Statue's Fire
 
-Package: smwpatches-smoother-turn-around-animation
-Version: smwc-41437-1775940975
-Section: smwpatches
-Architecture: smw
-Maintainer: yoshifanatic
-Filename: pool/smwpatches/41437/SmootherTurnAroundAnimation.zip
-Size: 708
-X-SMWC-ID: 41437
-X-SMWAPT-Kind: AsarPatch
-X-SMWAPT-URL: https://dl.smwcentral.net/41437/SmootherTurnAroundAnimation.zip
-Description: Smoother Turn Around Animation
-
 Package: smwpatches-super-mario-maker-keys-pink-coin
 Version: v1.1.3
 Section: smwpatches
@@ -2325,6 +2325,18 @@ X-SMWC-ID: 43530
 X-SMWAPT-Kind: AsarPatch
 X-SMWAPT-URL: https://dl.smwcentral.net/43530/smm_keys.zip
 Description: Super Mario Maker - Keys & Pink Coin
+
+Package: smwpatches-turn-main-map-into-submaps
+Version: 2026.11.24
+Section: smwpatches
+Architecture: smw
+Maintainer: overdrive
+Filename: pool/smwpatches/42574/OW to Submaps.zip
+Size: 3432
+X-SMWC-ID: 42574
+X-SMWAPT-Kind: AsarPatch
+X-SMWAPT-URL: https://dl.smwcentral.net/42574/OW%20to%20Submaps.zip
+Description: Turn Main Map Into Submaps
 
 Package: smwpatches-wall-springboard-interaction-wraparound-fix
 Version: smwc-43129-1788878430
@@ -3610,6 +3622,18 @@ X-SMWAPT-Kind: UberAsm
 X-SMWAPT-URL: https://dl.smwcentral.net/42433/dsu_1.1.0.zip
 Description: Dynamic Sprites Utility
 
+Package: uberasm-earthbound-mother
+Version: smwc-43275-1795384542
+Section: uberasm
+Architecture: smw
+Maintainer: PyroKastrix
+Filename: pool/uberasm/43275/Earthbound Style Screen Shake.zip
+Size: 1729
+X-SMWC-ID: 43275
+X-SMWAPT-Kind: UberAsm
+X-SMWAPT-URL: https://dl.smwcentral.net/43275/Earthbound%20Style%20Screen%20Shake.zip
+Description: Earthbound/Mother 2-styled Screen Shake
+
 Package: uberasm-event-based-triggers
 Version: V1.0
 Section: uberasm
@@ -3693,18 +3717,6 @@ X-SMWC-ID: 42724
 X-SMWAPT-Kind: UberAsm
 X-SMWAPT-URL: https://dl.smwcentral.net/42724/GlidingParachuteV1.0.1.zip
 Description: Gliding Parachute
-
-Package: uberasm-graphical-air-meter
-Version: 2.0.2
-Section: uberasm
-Architecture: smw
-Maintainer: HammerBrother
-Filename: pool/uberasm/39678/Air-meter_v2_0_2_.zip
-Size: 123081
-X-SMWC-ID: 39678
-X-SMWAPT-Kind: UberAsm
-X-SMWAPT-URL: https://dl.smwcentral.net/39678/Air-meter_v2_0_2_.zip
-Description: Graphical Air Meter
 
 Package: uberasm-level-timer-air-meter
 Version: v1.1.1
