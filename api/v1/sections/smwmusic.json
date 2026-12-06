@@ -1,5 +1,42 @@
 [
   {
+    "name": "smwmusic-angine-de-poitrine-sarniezz",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42697,
+    "title": "Angine de Poitrine - Sarniezz",
+    "authors": [
+      "jneen"
+    ],
+    "tags": [
+      "boss",
+      "chaotic",
+      "chase",
+      "fire",
+      "industrial",
+      "tense"
+    ],
+    "description": "\"Sarniezz\" by the black-and-white polka dot alien duo Angine de Poitrine. Based mostly on the live version on KEXP, though I cut down some of the extra looping that version does in comparison with the album version.",
+    "latest_version": "smwc-42697-1795976345",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42697,
+        "title": "Angine de Poitrine - Sarniezz",
+        "version": "smwc-42697-1795976345",
+        "upstream_time": 1795976345,
+        "download_url": "https://dl.smwcentral.net/42697/sarniezz.zip",
+        "filename": "sarniezz.zip",
+        "size": 55357,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
     "name": "smwmusic-blastar-boss",
     "aliases": [],
     "section": "smwmusic",
@@ -65,6 +102,38 @@
         "download_url": "https://dl.smwcentral.net/42924/Super%20Famicompo%208%20-%20Bourbon%20Town.zip",
         "filename": "Super Famicompo 8 - Bourbon Town.zip",
         "size": 96850,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-chrono-trigger-ayla-s-theme",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42766,
+    "title": "Chrono Trigger - Ayla's Theme",
+    "authors": [
+      "monkey03297"
+    ],
+    "tags": [
+      "boss"
+    ],
+    "description": "Requested by <span class=\"un-outer\" title=\"Anorakun\"><span title=\"Staff Member\" class=\"icon icon-staff\"></span><a href=\"/?p=profile&amp;id=42525\" style=\"color: #fe1d02;\" class=\"un\" rel=\"noopener\">Anorakun</a></span>",
+    "latest_version": "smwc-42766-1795972336",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42766,
+        "title": "Chrono Trigger - Ayla's Theme",
+        "version": "smwc-42766-1795972336",
+        "upstream_time": 1795972336,
+        "download_url": "https://dl.smwcentral.net/42766/ct_219.zip",
+        "filename": "ct_219.zip",
+        "size": 72489,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -285,6 +354,127 @@
     ]
   },
   {
+    "name": "smwmusic-ghost-trick-dead-line-deadline",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42141,
+    "title": "Ghost Trick - Dead Line Deadline",
+    "authors": [
+      "jneen"
+    ],
+    "tags": [
+      "dark",
+      "industrial",
+      "night",
+      "tense",
+      "urban"
+    ],
+    "description": "\"Dead Line Deadline\", my favourite track from Ghost Trick. Used as a tension booster, for \"the plot thickens\" moments. Uses samples from Chrono Trigger. Incompatible with Blargg/Thunder.",
+    "latest_version": "smwc-42141-1796090096",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42141,
+        "title": "Ghost Trick - Dead Line Deadline",
+        "version": "smwc-42141-1796090096",
+        "upstream_time": 1796090096,
+        "download_url": "https://dl.smwcentral.net/42141/deadline-rev2.zip",
+        "filename": "deadline-rev2.zip",
+        "size": 78185,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-gigi-d-agostino-l-amour-toujours",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42928,
+    "title": "Gigi D'Agostino - L'Amour Toujours",
+    "authors": [
+      "Fullcannon"
+    ],
+    "tags": [
+      "abstract",
+      "carnival",
+      "sky",
+      "upbeat",
+      "urban"
+    ],
+    "description": "SMW version of n-gen's tracker rendition from Italian DJ Gigi D'Agostino's most famous rave banger in history across the earth.",
+    "latest_version": "smwc-42928-1796056170",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42928,
+        "title": "Gigi D'Agostino - L'Amour Toujours",
+        "version": "smwc-42928-1796056170",
+        "upstream_time": 1796056170,
+        "download_url": "https://dl.smwcentral.net/42928/Gigi%20D%27Agostino%20%20-%20L%27Amour%20Toujours%20%28SMW%29.zip",
+        "filename": "Gigi D%27Agostino  - L%27Amour Toujours (SMW).zip",
+        "size": 33843,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      },
+      {
+        "upstream_id": 42927,
+        "title": "Gigi D'Agostino - L'Amour Toujours",
+        "version": "smwc-42927-1796056166",
+        "upstream_time": 1796056166,
+        "download_url": "https://dl.smwcentral.net/42927/Gigi%20D%27Agostino%20%20-%20L%27Amour%20Toujours.zip",
+        "filename": "Gigi D%27Agostino  - L%27Amour Toujours.zip",
+        "size": 43184,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-gradius-iii-cosmo-plant",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42829,
+    "title": "Gradius III - Cosmo Plant",
+    "authors": [
+      "Mentholeus"
+    ],
+    "tags": [
+      "grassland",
+      "ruins",
+      "space",
+      "upbeat"
+    ],
+    "description": "Requested by <span class=\"un-outer\" title=\"Big Brawler\"><span title=\"Staff Member\" class=\"icon icon-staff\"></span><a href=\"/?p=profile&amp;id=26332\" style=\"color: #93ffdb;\" class=\"un\" rel=\"noopener\">Big Brawler</a></span>. SNES version.<br>\r\nFits space and plant themed levels.",
+    "latest_version": "smwc-42829-1796071873",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42829,
+        "title": "Gradius III - Cosmo Plant",
+        "version": "smwc-42829-1796071873",
+        "upstream_time": 1796071873,
+        "download_url": "https://dl.smwcentral.net/42829/Cosmo%20Plant.zip",
+        "filename": "Cosmo Plant.zip",
+        "size": 94589,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
     "name": "smwmusic-gravity-circuit",
     "aliases": [],
     "section": "smwmusic",
@@ -395,6 +585,45 @@
     ]
   },
   {
+    "name": "smwmusic-journey-to-silius-stage-1",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42958,
+    "title": "Journey to Silius - Stage 1 & 5 (Last Bible III Remix)",
+    "authors": [
+      "bebn legg"
+    ],
+    "tags": [
+      "abstract",
+      "athletic",
+      "boss",
+      "castle",
+      "chase",
+      "night",
+      "upbeat",
+      "urban"
+    ],
+    "description": "A remix of the energetic first and last stage from Journey to Silius, in the style of Last Bible III.<br>\r\n<br>\r\nThe song structure is mostly accurate to the original, but it has an extra little piano interlude after the loop.<br>\r\n<br>\r\nOriginally made for Superfamicompo 8's Challenge category!<br>\r\n<br>\r\nNot compatible with Bonus End, Blargg/Thunder, Starman, P-Switch, or Yoshi, and vanilla miss uses @1. (It's a lot of custom samples, sorry…)",
+    "latest_version": "smwc-42958-1796066535",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42958,
+        "title": "Journey to Silius - Stage 1 & 5 (Last Bible III Remix)",
+        "version": "smwc-42958-1796066535",
+        "upstream_time": 1796066535,
+        "download_url": "https://dl.smwcentral.net/42958/s1l1us.zip",
+        "filename": "s1l1us.zip",
+        "size": 70856,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
     "name": "smwmusic-junclassic-c-c-rope-club-j-r-tournament-day",
     "aliases": [],
     "section": "smwmusic",
@@ -421,273 +650,6 @@
         "download_url": "https://dl.smwcentral.net/42913/Junclassic%20C.C.%20%26%20Rope%20Club%20-%20J%26R%20Tournament%20Day%201.zip",
         "filename": "Junclassic C.C. %26 Rope Club - J%26R Tournament Day 1.zip",
         "size": 65697,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-autumn",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43014,
-    "title": "Lufia II: Rise of the Sinistrals - Autumn",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "calm",
-      "snow",
-      "town"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43014-1792785467",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43014,
-        "title": "Lufia II: Rise of the Sinistrals - Autumn",
-        "version": "smwc-43014-1792785467",
-        "upstream_time": 1792785467,
-        "download_url": "https://dl.smwcentral.net/43014/Lufia%202%20Autumn.zip",
-        "filename": "Lufia 2 Autumn.zip",
-        "size": 56616,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-azure-ocean",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43018,
-    "title": "Lufia II: Rise of the Sinistrals - Azure Ocean",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "cutscene",
-      "overworld"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43018-1792786217",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43018,
-        "title": "Lufia II: Rise of the Sinistrals - Azure Ocean",
-        "version": "smwc-43018-1792786217",
-        "upstream_time": 1792786217,
-        "download_url": "https://dl.smwcentral.net/43018/Azure%20Ocean.zip",
-        "filename": "Azure Ocean.zip",
-        "size": 60594,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-big-game",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43023,
-    "title": "Lufia II: Rise of the Sinistrals - Big Game",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "abstract"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43023-1792787628",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43023,
-        "title": "Lufia II: Rise of the Sinistrals - Big Game",
-        "version": "smwc-43023-1792787628",
-        "upstream_time": 1792787628,
-        "download_url": "https://dl.smwcentral.net/43023/Big%20Game.zip",
-        "filename": "Big Game.zip",
-        "size": 47114,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-casino",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43021,
-    "title": "Lufia II: Rise of the Sinistrals - Casino",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "abstract",
-      "bonus",
-      "carnival"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43021-1792787489",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43021,
-        "title": "Lufia II: Rise of the Sinistrals - Casino",
-        "version": "smwc-43021-1792787489",
-        "upstream_time": 1792787489,
-        "download_url": "https://dl.smwcentral.net/43021/Casino.zip",
-        "filename": "Casino.zip",
-        "size": 37132,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-flute-of-sleepwalk",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43019,
-    "title": "Lufia II: Rise of the Sinistrals - Flute of Sleepwalk",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "cutscene",
-      "mysterious"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43019-1792786322",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43019,
-        "title": "Lufia II: Rise of the Sinistrals - Flute of Sleepwalk",
-        "version": "smwc-43019-1792786322",
-        "upstream_time": 1792786322,
-        "download_url": "https://dl.smwcentral.net/43019/Flute%20of%20Sleepwalk.zip",
-        "filename": "Flute of Sleepwalk.zip",
-        "size": 32407,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-four-gods",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43031,
-    "title": "Lufia II: Rise of the Sinistrals - Four Gods",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "cutscene",
-      "dark",
-      "final"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43031-1792789120",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43031,
-        "title": "Lufia II: Rise of the Sinistrals - Four Gods",
-        "version": "smwc-43031-1792789120",
-        "upstream_time": 1792789120,
-        "download_url": "https://dl.smwcentral.net/43031/Four%20Gods.zip",
-        "filename": "Four Gods.zip",
-        "size": 56001,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-hit",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43024,
-    "title": "Lufia II: Rise of the Sinistrals - Hit!",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "abstract"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43024-1792787731",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43024,
-        "title": "Lufia II: Rise of the Sinistrals - Hit!",
-        "version": "smwc-43024-1792787731",
-        "upstream_time": 1792787731,
-        "download_url": "https://dl.smwcentral.net/43024/Hit%21.zip",
-        "filename": "Hit%21.zip",
-        "size": 48371,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-lexis-shaia-lab",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43020,
-    "title": "Lufia II: Rise of the Sinistrals - Lexis Shaia Lab",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "abstract",
-      "carnival",
-      "cutscene",
-      "town"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43020-1792786499",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43020,
-        "title": "Lufia II: Rise of the Sinistrals - Lexis Shaia Lab",
-        "version": "smwc-43020-1792786499",
-        "upstream_time": 1792786499,
-        "download_url": "https://dl.smwcentral.net/43020/Lexis%20Shaia%20Lab.zip",
-        "filename": "Lexis Shaia Lab.zip",
-        "size": 56978,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -729,39 +691,6 @@
     ]
   },
   {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-port-town",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43016,
-    "title": "Lufia II: Rise of the Sinistrals - Port Town",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "grassland",
-      "town"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43016-1792785914",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43016,
-        "title": "Lufia II: Rise of the Sinistrals - Port Town",
-        "version": "smwc-43016-1792785914",
-        "upstream_time": 1792785914,
-        "download_url": "https://dl.smwcentral.net/43016/Port%20Town.zip",
-        "filename": "Port Town.zip",
-        "size": 67231,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
     "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-prisphea-flowers",
     "aliases": [],
     "section": "smwmusic",
@@ -788,139 +717,6 @@
         "download_url": "https://dl.smwcentral.net/43033/Prisphea%20Flowers.zip",
         "filename": "Prisphea Flowers.zip",
         "size": 36034,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-slot",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43022,
-    "title": "Lufia II: Rise of the Sinistrals - Slot",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "abstract"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43022-1792787550",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43022,
-        "title": "Lufia II: Rise of the Sinistrals - Slot",
-        "version": "smwc-43022-1792787550",
-        "upstream_time": 1792787550,
-        "download_url": "https://dl.smwcentral.net/43022/Slot.zip",
-        "filename": "Slot.zip",
-        "size": 47434,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-the-abysmal-depths-of-the-ocean",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43025,
-    "title": "Lufia II: Rise of the Sinistrals - The Abysmal Depths of the Ocean",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "calm",
-      "mysterious"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43025-1792787918",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43025,
-        "title": "Lufia II: Rise of the Sinistrals - The Abysmal Depths of the Ocean",
-        "version": "smwc-43025-1792787918",
-        "upstream_time": 1792787918,
-        "download_url": "https://dl.smwcentral.net/43025/The%20Abysmal%20Depths%20of%20the%20Ocean.zip",
-        "filename": "The Abysmal Depths of the Ocean.zip",
-        "size": 49899,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-the-island-in-the-void",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43030,
-    "title": "Lufia II: Rise of the Sinistrals - The Island in the Void",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "castle",
-      "fire",
-      "ruins"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43030-1792788816",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43030,
-        "title": "Lufia II: Rise of the Sinistrals - The Island in the Void",
-        "version": "smwc-43030-1792788816",
-        "upstream_time": 1792788816,
-        "download_url": "https://dl.smwcentral.net/43030/The%20Island%20in%20the%20Void.zip",
-        "filename": "The Island in the Void.zip",
-        "size": 59511,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-the-quieting-world",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43026,
-    "title": "Lufia II: Rise of the Sinistrals - The Quieting World",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "calm",
-      "overworld",
-      "town"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43026-1792788168",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43026,
-        "title": "Lufia II: Rise of the Sinistrals - The Quieting World",
-        "version": "smwc-43026-1792788168",
-        "upstream_time": 1792788168,
-        "download_url": "https://dl.smwcentral.net/43026/The%20Quieting%20World.zip",
-        "filename": "The Quieting World.zip",
-        "size": 51269,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -989,139 +785,6 @@
         "download_url": "https://dl.smwcentral.net/43032/To%20the%20Future.zip",
         "filename": "To the Future.zip",
         "size": 125677,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-to-those-of-the-azure-skies",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43028,
-    "title": "Lufia II: Rise of the Sinistrals - To Those of the Azure Skies",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "cutscene",
-      "overworld"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43028-1792788323",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43028,
-        "title": "Lufia II: Rise of the Sinistrals - To Those of the Azure Skies",
-        "version": "smwc-43028-1792788323",
-        "upstream_time": 1792788323,
-        "download_url": "https://dl.smwcentral.net/43028/To%20Those%20of%20the%20Azure%20Skies.zip",
-        "filename": "To Those of the Azure Skies.zip",
-        "size": 62266,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-towering-mountain",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43017,
-    "title": "Lufia II: Rise of the Sinistrals - Towering Mountain",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "castle",
-      "mountain"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43017-1792786069",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43017,
-        "title": "Lufia II: Rise of the Sinistrals - Towering Mountain",
-        "version": "smwc-43017-1792786069",
-        "upstream_time": 1792786069,
-        "download_url": "https://dl.smwcentral.net/43017/Towering%20Mountain.zip",
-        "filename": "Towering Mountain.zip",
-        "size": 62481,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-watchtowers-of-the-seal",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43029,
-    "title": "Lufia II: Rise of the Sinistrals - Watchtowers of the Seal",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "castle",
-      "final"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43029-1792788499",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43029,
-        "title": "Lufia II: Rise of the Sinistrals - Watchtowers of the Seal",
-        "version": "smwc-43029-1792788499",
-        "upstream_time": 1792788499,
-        "download_url": "https://dl.smwcentral.net/43029/Watchtowers%20of%20the%20Seal.zip",
-        "filename": "Watchtowers of the Seal.zip",
-        "size": 57391,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-winter",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43015,
-    "title": "Lufia II: Rise of the Sinistrals - Winter",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "calm",
-      "snow",
-      "town"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43015-1792785518",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43015,
-        "title": "Lufia II: Rise of the Sinistrals - Winter",
-        "version": "smwc-43015-1792785518",
-        "upstream_time": 1792785518,
-        "download_url": "https://dl.smwcentral.net/43015/Winter.zip",
-        "filename": "Winter.zip",
-        "size": 54794,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -1238,6 +901,85 @@
     ]
   },
   {
+    "name": "smwmusic-pok-mon-vega-orpimence-city",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42957,
+    "title": "Pokémon Vega - Orpimence City",
+    "authors": [
+      "bebn legg"
+    ],
+    "tags": [
+      "abstract",
+      "carnival",
+      "ghost house",
+      "mountain",
+      "night",
+      "overworld",
+      "snow",
+      "town",
+      "urban"
+    ],
+    "description": "A sick and dinky city song from Pokémon Vega, a Gen III Pokémon ROM hack. It's surprisingly busy, and yet it all comes together so nicely.<br>\r\n<br>\r\nIt has sort of an inquisitive vibe, or maybe a chill one. The kind of song you'd lounge around to while busy thinking.",
+    "latest_version": "smwc-42957-1796066824",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42957,
+        "title": "Pokémon Vega - Orpimence City",
+        "version": "smwc-42957-1796066824",
+        "upstream_time": 1796066824,
+        "download_url": "https://dl.smwcentral.net/42957/orpimence.zip",
+        "filename": "orpimence.zip",
+        "size": 34414,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-rhythm-heaven-groove-disc-dog",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42952,
+    "title": "Rhythm Heaven Groove - Disc Dog",
+    "authors": [
+      "bebn legg"
+    ],
+    "tags": [
+      "abstract",
+      "bonus",
+      "carnival",
+      "night",
+      "overworld",
+      "sky",
+      "snow",
+      "space"
+    ],
+    "description": "One of the songs of all-time from Rhythm Heaven Groove. I perfected 53 other games before the game gave me a chance to perfect this one, and I one-shotted it while jumping around my house, because that's how much I love this song.<br>\r\n<br>\r\nSubmitted to Superfamicompo 8 by sheer coincidence because the game came out before the deadline lol.",
+    "latest_version": "smwc-42952-1796068653",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42952,
+        "title": "Rhythm Heaven Groove - Disc Dog",
+        "version": "smwc-42952-1796068653",
+        "upstream_time": 1796068653,
+        "download_url": "https://dl.smwcentral.net/42952/discdog.zip",
+        "filename": "discdog.zip",
+        "size": 33355,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
     "name": "smwmusic-romancing-saga",
     "aliases": [],
     "section": "smwmusic",
@@ -1339,6 +1081,78 @@
     ]
   },
   {
+    "name": "smwmusic-sonic-heroes-rail-canyon",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42715,
+    "title": "Sonic Heroes - Rail Canyon",
+    "authors": [
+      "Switch-E-Roo"
+    ],
+    "tags": [
+      "athletic",
+      "chase",
+      "desert",
+      "industrial",
+      "sky"
+    ],
+    "description": "A high-octane song for an intense, death-defying, rail-infested level!<br>\r\n<br>\r\nWorks best with desert-themed, industrial-themed, and even certain sky-themed levels. It also works quite well with chase-centric levels.<br>\r\n<br>\r\n<b>NOTE:</b> This song be set to the original E Minor as well as Shadow Generations' version that's in B Minor. Just set the value at the very top of the file from \"0\" to \"1\".",
+    "latest_version": "smwc-42715-1796138864",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42715,
+        "title": "Sonic Heroes - Rail Canyon",
+        "version": "smwc-42715-1796138864",
+        "upstream_time": 1796138864,
+        "download_url": "https://dl.smwcentral.net/42715/RailCanyonZone.zip",
+        "filename": "RailCanyonZone.zip",
+        "size": 134154,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-spitz-robinson",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42796,
+    "title": "Spitz - Robinson",
+    "authors": [
+      "Nanako"
+    ],
+    "tags": [
+      "calm",
+      "credits",
+      "night",
+      "overworld",
+      "sad"
+    ],
+    "description": "One of the oldset SMW music, now represented in 2026 standard!<br>\r\n<br>\r\nCould fit with sad overworld theme",
+    "latest_version": "smwc-42796-1795981208",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42796,
+        "title": "Spitz - Robinson",
+        "version": "smwc-42796-1795981208",
+        "upstream_time": 1795981208,
+        "download_url": "https://dl.smwcentral.net/42796/Spitz%20-%20Robinson.zip",
+        "filename": "Spitz - Robinson.zip",
+        "size": 47647,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
     "name": "smwmusic-steel-ball-run-jojo-s-bizarre-adventure-dance-with-steel-ball-run-star-mix",
     "aliases": [],
     "section": "smwmusic",
@@ -1399,6 +1213,135 @@
         "download_url": "https://dl.smwcentral.net/42685/Shadow%20Mario.zip",
         "filename": "Shadow Mario.zip",
         "size": 103597,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-super-mario-world-x-umamusume-pretty-derby-dream-big-plumber-boy-title-uma-mix",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42227,
+    "title": "Super Mario World x Umamusume: Pretty Derby - Dream Big, Plumber Boy! 💫 ~ Title (Uma-mix)",
+    "authors": [
+      "Hooded Edge"
+    ],
+    "tags": [
+      "athletic",
+      "bonus",
+      "boss",
+      "carnival",
+      "chase",
+      "credits",
+      "final",
+      "grassland",
+      "menu",
+      "sky",
+      "space",
+      "title",
+      "upbeat"
+    ],
+    "description": "<center><span style=\"font-size: 18pt;\"><span style=\"color: #F878C8;\">❝ 𝐑𝐞𝐬𝐨𝐮𝐧𝐝, 𝐅𝐚𝐧𝐟𝐚𝐫𝐞!<br>\r\n𝐑𝐞𝐚𝐜𝐡, 𝐭𝐨𝐰𝐚𝐫𝐝𝐬 𝐭𝐡𝐞 𝐠𝐨𝐚𝐥<br>\r\n𝐁𝐞𝐜𝐚𝐮𝐬𝐞 𝐈 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐰𝐚𝐭𝐜𝐡 𝐭𝐡𝐞 𝐬𝐡𝐢𝐧𝐢𝐧𝐠 𝐟𝐮𝐭𝐮𝐫𝐞 𝐰𝐢𝐭𝐡 𝐲𝐨𝐮... ❞</span></span><br>\r\nㅤ<span style=\"font-size: 8pt;\">- Team Spica, <i>Umamusume: Pretty Derby</i> (2018)</span><br>\r\n<br>\r\n<img src=\"https://bin.smwcentral.net/u/23547/Special%2BMario%2BWeek.webp\" alt=\"\"></center><br>\r\nDid an arrangement of <b><a href=\"https://youtu.be/PXYIReEQ24g\" rel=\"noopener nofollow\">Super</a> <a href=\"https://youtu.be/bmgO7PBJLbc\" rel=\"noopener nofollow\">Mario</a> <a href=\"https://youtu.be/Zf9iL4avFGk\" rel=\"noopener nofollow\">World's</a> <a href=\"https://youtu.be/WnLg466nwCM\" rel=\"noopener nofollow\">Title</a> <a href=\"https://youtu.be/cqf01RKMDr4\" rel=\"noopener nofollow\">Theme</a></b> (ft. <a href=\"https://youtu.be/_6rP_HS0ox4\" rel=\"noopener nofollow\">Make Debut!</a> & <a href=\"https://youtu.be/CpKi1BKLNY0?t=65\" rel=\"noopener nofollow\">Umapyoi Legend</a> from <i>Umamusume: Pretty Derby</i>). Recently got into the Umamusume series and fell in love with its opening themes. Originally, this started out as just a regular arrangement of just the SMW Title theme, but then later on I decided to mash it up with Make Debut! & Umapyoi Legend.<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. Original Echo Delay, but sacrifices SMW-Compatibility (OG Echo)ㅤ<span style=\"color: #C291EB;\">[Listening-Only]</span><br>\r\nㅤ2. Decreased Echo Delay & Skips Intro (INTRO Skipped)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span><br>\r\nㅤㅤ♠  What's disabled:<br>\r\nㅤㅤㅤ -  \"Bonus End\" (@7)<br>\r\nㅤㅤㅤ -  \"P-Switch\" (@12)<br>\r\nㅤㅤㅤ -  Yoshi SFX (@15)<br>\r\nㅤㅤ ㅤ-  Thunder SFX<br>\r\nㅤ3. Drastically Decreased Echo Delay (LOWER Echo)<br>\r\nㅤㅤ♠  What's disabled:<br>\r\nㅤㅤㅤ -  \"Bonus End\" (@7)<br>\r\nㅤㅤㅤ -  \"P-Switch\" (@12)<br>\r\nㅤㅤㅤ -  Yoshi SFX (@15)<br>\r\nㅤㅤ ㅤ-  Thunder SFX<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable pitches for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. G Major (Original Pitch)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span> <br>\r\nㅤ2. F Major (Custom Pitch 1)<br>\r\nㅤ3. G# Major (Custom Pitch 2)",
+    "latest_version": "smwc-42227-1795971832",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42227,
+        "title": "Super Mario World x Umamusume: Pretty Derby - Dream Big, Plumber Boy! 💫 ~ Title (Uma-mix)",
+        "version": "smwc-42227-1795971832",
+        "upstream_time": 1795971832,
+        "download_url": "https://dl.smwcentral.net/42227/Dream%20Big%2C%20Plumber%20Boy%21.zip",
+        "filename": "Dream Big%2C Plumber Boy%21.zip",
+        "size": 468918,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-taiko-no-tatsujin-kissa-rain",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42955,
+    "title": "Taiko no Tatsujin - KISSA Rain",
+    "authors": [
+      "bebn legg"
+    ],
+    "tags": [
+      "abstract",
+      "ambient",
+      "bonus",
+      "carnival",
+      "ghost house",
+      "ice",
+      "jungle",
+      "mountain",
+      "night",
+      "ruins",
+      "sewer",
+      "town",
+      "urban"
+    ],
+    "description": "A calm and quirky song from the Taiko no Tatsujin series. If the title's anything to go by, it's for drinking tea in the rain!<br>\r\n<br>\r\nI took some liberties with the instrumentation to make it work with SMW instruments. It took a while to land on this instrumentation.",
+    "latest_version": "smwc-42955-1796067704",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42955,
+        "title": "Taiko no Tatsujin - KISSA Rain",
+        "version": "smwc-42955-1796067704",
+        "upstream_time": 1796067704,
+        "download_url": "https://dl.smwcentral.net/42955/kissame.zip",
+        "filename": "kissame.zip",
+        "size": 35235,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-the-jetzons-hard-times",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42954,
+    "title": "The Jetzons - Hard Times",
+    "authors": [
+      "bebn legg"
+    ],
+    "tags": [
+      "abstract",
+      "bonus",
+      "ice",
+      "night",
+      "overworld",
+      "ruins",
+      "sad",
+      "sky",
+      "snow",
+      "water"
+    ],
+    "description": "The music from everybody's favourite ice level in Sonic 3 & Knuckles. It's a little wistful.<br>\r\n<br>\r\nI went the extra mile to include the entire song, and make all the offbeat vocals accurate, and even recreate their occasional rasp! One could say that was quite the hard time. (But it wasn't, because I had fun porting it.)",
+    "latest_version": "smwc-42954-1796068074",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42954,
+        "title": "The Jetzons - Hard Times",
+        "version": "smwc-42954-1796068074",
+        "upstream_time": 1796068074,
+        "download_url": "https://dl.smwcentral.net/42954/hardtimes.zip",
+        "filename": "hardtimes.zip",
+        "size": 34649,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -1525,6 +1468,45 @@
     ]
   },
   {
+    "name": "smwmusic-touhou-hakujinki-white-names-spoiled-past-recollections-of-gravel-and-dust-vanishing-memories",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42959,
+    "title": "Touhou Hakujinki ~ White Names Spoiled Past - Recollections of Gravel and Dust ~ Vanishing memories",
+    "authors": [
+      "bebn legg"
+    ],
+    "tags": [
+      "abstract",
+      "athletic",
+      "boss",
+      "castle",
+      "final",
+      "night",
+      "tense",
+      "upbeat"
+    ],
+    "description": "The stage 3 boss theme from White Names Spoiled Past, a Touhou fangame.<br>\r\n<br>\r\nIt's tense and builds up to a very energetic climax. It has that final boss vibe, with a sort of uncertain vibe fitting with the game's plot.",
+    "latest_version": "smwc-42959-1796066212",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42959,
+        "title": "Touhou Hakujinki ~ White Names Spoiled Past - Recollections of Gravel and Dust ~ Vanishing memories",
+        "version": "smwc-42959-1796066212",
+        "upstream_time": 1796066212,
+        "download_url": "https://dl.smwcentral.net/42959/rogad.zip",
+        "filename": "rogad.zip",
+        "size": 36870,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
     "name": "smwmusic-touhou-koumakyou-the-embodiment-of-the-scarlet-devil-danza-de-la-mente-locked-girl-the-girl-s-secret-room-remix",
     "aliases": [],
     "section": "smwmusic",
@@ -1556,6 +1538,93 @@
         "download_url": "https://dl.smwcentral.net/42581/Danza%20de%20la%20Mente.zip",
         "filename": "Danza de la Mente.zip",
         "size": 464345,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-trisha-everytime-you-want",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42953,
+    "title": "Trisha - Everytime You Want",
+    "authors": [
+      "bebn legg"
+    ],
+    "tags": [
+      "abstract",
+      "athletic",
+      "bonus",
+      "carnival",
+      "credits",
+      "cutscene",
+      "sky",
+      "title",
+      "town",
+      "upbeat",
+      "urban"
+    ],
+    "description": "A catchy Eurobeat song from 1990 that's quite special to me. Includes both the Mix Version (which is much longer) and the Radio Version (which is shorter).<br>\r\n<br>\r\nThe listed duration and insert size are for the Radio Version. For the mix version, the insert size is 0x163B bytes, and the duration is 4:28.<br>\r\n<br>\r\nA dream is all the things we gonna live!",
+    "latest_version": "smwc-42953-1796068399",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42953,
+        "title": "Trisha - Everytime You Want",
+        "version": "smwc-42953-1796068399",
+        "upstream_time": 1796068399,
+        "download_url": "https://dl.smwcentral.net/42953/etyw.zip",
+        "filename": "etyw.zip",
+        "size": 71290,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-tudd-lemhi-forest",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42956,
+    "title": "Tudd - Lemhi Forest",
+    "authors": [
+      "bebn legg"
+    ],
+    "tags": [
+      "ambient",
+      "beach",
+      "calm",
+      "desert",
+      "forest",
+      "night",
+      "overworld",
+      "ruins",
+      "sad",
+      "sky",
+      "snow",
+      "swamp",
+      "town",
+      "urban"
+    ],
+    "description": "An original composition by Tudd in the style of Pokémon Black and White. It has a cozy and comforting vibe to me.<br>\r\n<br>\r\nI discovered this song after <span class=\"un-outer\" title=\"Ruberjig\"><a href=\"/?p=profile&amp;id=12896\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Ruberjig</a></span> shared it back in like 2019, and it's been quite special to me ever since. It feels so good to have been able to port it after so long.<br>\r\n<br>\r\nTo that effect, while I usually try to avoid chord samples and just work with the channel space I have, I felt like omitting chord notes wouldn't have done this song justice. And to think I wanted to make the accordion lead out of a pitchmod instrument.<br>\r\n<br>\r\nYou can listen to the original <a href=\"https://soundcloud.com/tuddmusic/lemhi-forest\" rel=\"noopener nofollow\">here</a>.",
+    "latest_version": "smwc-42956-1796067324",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42956,
+        "title": "Tudd - Lemhi Forest",
+        "version": "smwc-42956-1796067324",
+        "upstream_time": 1796067324,
+        "download_url": "https://dl.smwcentral.net/42956/lemhi%20.zip",
+        "filename": "lemhi .zip",
+        "size": 68606,
         "sha256": null,
         "dependencies": [
           "addmusick"

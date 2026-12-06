@@ -1,0 +1,32 @@
+{
+  "name": "smwmusic-chrono-trigger-ayla-s-theme",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42766,
+  "title": "Chrono Trigger - Ayla's Theme",
+  "authors": [
+    "monkey03297"
+  ],
+  "tags": [
+    "boss"
+  ],
+  "description": "Requested by <span class=\"un-outer\" title=\"Anorakun\"><span title=\"Staff Member\" class=\"icon icon-staff\"></span><a href=\"/?p=profile&amp;id=42525\" style=\"color: #fe1d02;\" class=\"un\" rel=\"noopener\">Anorakun</a></span>",
+  "latest_version": "smwc-42766-1795972336",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42766,
+      "title": "Chrono Trigger - Ayla's Theme",
+      "version": "smwc-42766-1795972336",
+      "upstream_time": 1795972336,
+      "download_url": "https://dl.smwcentral.net/42766/ct_219.zip",
+      "filename": "ct_219.zip",
+      "size": 72489,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

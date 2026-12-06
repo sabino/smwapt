@@ -1,0 +1,30 @@
+{
+  "name": "smwgraphics-super-mario-world-banzai-bill-pre-release",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 43442,
+  "title": "Super Mario World - Banzai Bill (Pre-Release)",
+  "authors": [
+    "thatwaterblockrk"
+  ],
+  "tags": [
+    "banzai bill"
+  ],
+  "description": "Banzai Bill from the Gigaleak. <br>\r\n<br>\r\n(Created on July 31st, 1990).",
+  "latest_version": "smwc-43442-1796000984",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 43442,
+      "title": "Super Mario World - Banzai Bill (Pre-Release)",
+      "version": "smwc-43442-1796000984",
+      "upstream_time": 1796000984,
+      "download_url": "https://dl.smwcentral.net/43442/Beta%20Banzai%20Bill.zip",
+      "filename": "Beta Banzai Bill.zip",
+      "size": 2645,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

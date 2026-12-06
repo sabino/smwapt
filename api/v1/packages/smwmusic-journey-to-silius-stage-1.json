@@ -1,0 +1,39 @@
+{
+  "name": "smwmusic-journey-to-silius-stage-1",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42958,
+  "title": "Journey to Silius - Stage 1 & 5 (Last Bible III Remix)",
+  "authors": [
+    "bebn legg"
+  ],
+  "tags": [
+    "abstract",
+    "athletic",
+    "boss",
+    "castle",
+    "chase",
+    "night",
+    "upbeat",
+    "urban"
+  ],
+  "description": "A remix of the energetic first and last stage from Journey to Silius, in the style of Last Bible III.<br>\r\n<br>\r\nThe song structure is mostly accurate to the original, but it has an extra little piano interlude after the loop.<br>\r\n<br>\r\nOriginally made for Superfamicompo 8's Challenge category!<br>\r\n<br>\r\nNot compatible with Bonus End, Blargg/Thunder, Starman, P-Switch, or Yoshi, and vanilla miss uses @1. (It's a lot of custom samples, sorry…)",
+  "latest_version": "smwc-42958-1796066535",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42958,
+      "title": "Journey to Silius - Stage 1 & 5 (Last Bible III Remix)",
+      "version": "smwc-42958-1796066535",
+      "upstream_time": 1796066535,
+      "download_url": "https://dl.smwcentral.net/42958/s1l1us.zip",
+      "filename": "s1l1us.zip",
+      "size": 70856,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

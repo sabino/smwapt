@@ -1,0 +1,44 @@
+{
+  "name": "smwmusic-super-mario-world-x-umamusume-pretty-derby-dream-big-plumber-boy-title-uma-mix",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42227,
+  "title": "Super Mario World x Umamusume: Pretty Derby - Dream Big, Plumber Boy! 💫 ~ Title (Uma-mix)",
+  "authors": [
+    "Hooded Edge"
+  ],
+  "tags": [
+    "athletic",
+    "bonus",
+    "boss",
+    "carnival",
+    "chase",
+    "credits",
+    "final",
+    "grassland",
+    "menu",
+    "sky",
+    "space",
+    "title",
+    "upbeat"
+  ],
+  "description": "<center><span style=\"font-size: 18pt;\"><span style=\"color: #F878C8;\">❝ 𝐑𝐞𝐬𝐨𝐮𝐧𝐝, 𝐅𝐚𝐧𝐟𝐚𝐫𝐞!<br>\r\n𝐑𝐞𝐚𝐜𝐡, 𝐭𝐨𝐰𝐚𝐫𝐝𝐬 𝐭𝐡𝐞 𝐠𝐨𝐚𝐥<br>\r\n𝐁𝐞𝐜𝐚𝐮𝐬𝐞 𝐈 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐰𝐚𝐭𝐜𝐡 𝐭𝐡𝐞 𝐬𝐡𝐢𝐧𝐢𝐧𝐠 𝐟𝐮𝐭𝐮𝐫𝐞 𝐰𝐢𝐭𝐡 𝐲𝐨𝐮... ❞</span></span><br>\r\nㅤ<span style=\"font-size: 8pt;\">- Team Spica, <i>Umamusume: Pretty Derby</i> (2018)</span><br>\r\n<br>\r\n<img src=\"https://bin.smwcentral.net/u/23547/Special%2BMario%2BWeek.webp\" alt=\"\"></center><br>\r\nDid an arrangement of <b><a href=\"https://youtu.be/PXYIReEQ24g\" rel=\"noopener nofollow\">Super</a> <a href=\"https://youtu.be/bmgO7PBJLbc\" rel=\"noopener nofollow\">Mario</a> <a href=\"https://youtu.be/Zf9iL4avFGk\" rel=\"noopener nofollow\">World's</a> <a href=\"https://youtu.be/WnLg466nwCM\" rel=\"noopener nofollow\">Title</a> <a href=\"https://youtu.be/cqf01RKMDr4\" rel=\"noopener nofollow\">Theme</a></b> (ft. <a href=\"https://youtu.be/_6rP_HS0ox4\" rel=\"noopener nofollow\">Make Debut!</a> & <a href=\"https://youtu.be/CpKi1BKLNY0?t=65\" rel=\"noopener nofollow\">Umapyoi Legend</a> from <i>Umamusume: Pretty Derby</i>). Recently got into the Umamusume series and fell in love with its opening themes. Originally, this started out as just a regular arrangement of just the SMW Title theme, but then later on I decided to mash it up with Make Debut! & Umapyoi Legend.<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. Original Echo Delay, but sacrifices SMW-Compatibility (OG Echo)ㅤ<span style=\"color: #C291EB;\">[Listening-Only]</span><br>\r\nㅤ2. Decreased Echo Delay & Skips Intro (INTRO Skipped)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span><br>\r\nㅤㅤ♠  What's disabled:<br>\r\nㅤㅤㅤ -  \"Bonus End\" (@7)<br>\r\nㅤㅤㅤ -  \"P-Switch\" (@12)<br>\r\nㅤㅤㅤ -  Yoshi SFX (@15)<br>\r\nㅤㅤ ㅤ-  Thunder SFX<br>\r\nㅤ3. Drastically Decreased Echo Delay (LOWER Echo)<br>\r\nㅤㅤ♠  What's disabled:<br>\r\nㅤㅤㅤ -  \"Bonus End\" (@7)<br>\r\nㅤㅤㅤ -  \"P-Switch\" (@12)<br>\r\nㅤㅤㅤ -  Yoshi SFX (@15)<br>\r\nㅤㅤ ㅤ-  Thunder SFX<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable pitches for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. G Major (Original Pitch)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span> <br>\r\nㅤ2. F Major (Custom Pitch 1)<br>\r\nㅤ3. G# Major (Custom Pitch 2)",
+  "latest_version": "smwc-42227-1795971832",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42227,
+      "title": "Super Mario World x Umamusume: Pretty Derby - Dream Big, Plumber Boy! 💫 ~ Title (Uma-mix)",
+      "version": "smwc-42227-1795971832",
+      "upstream_time": 1795971832,
+      "download_url": "https://dl.smwcentral.net/42227/Dream%20Big%2C%20Plumber%20Boy%21.zip",
+      "filename": "Dream Big%2C Plumber Boy%21.zip",
+      "size": 468918,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

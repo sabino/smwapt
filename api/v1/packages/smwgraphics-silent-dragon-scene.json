@@ -1,0 +1,30 @@
+{
+  "name": "smwgraphics-silent-dragon-scene",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 43957,
+  "title": "Silent Dragon - Scene 3 (City)",
+  "authors": [
+    "Roberto zampari"
+  ],
+  "tags": [
+    "city"
+  ],
+  "description": "I got a new laptop last month and i submitted a new graphic here.<br>\r\nThis is city background from Silent Dragon, an arcade game.<br>\r\nWhat do you think about this?",
+  "latest_version": "smwc-43957-1796516683",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 43957,
+      "title": "Silent Dragon - Scene 3 (City)",
+      "version": "smwc-43957-1796516683",
+      "upstream_time": 1796516683,
+      "download_url": "https://dl.smwcentral.net/43957/Silent-DragonScene3-1City.zip",
+      "filename": "Silent-DragonScene3-1City.zip",
+      "size": 4082,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

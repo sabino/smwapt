@@ -1,0 +1,39 @@
+{
+  "name": "smwmusic-rhythm-heaven-groove-disc-dog",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42952,
+  "title": "Rhythm Heaven Groove - Disc Dog",
+  "authors": [
+    "bebn legg"
+  ],
+  "tags": [
+    "abstract",
+    "bonus",
+    "carnival",
+    "night",
+    "overworld",
+    "sky",
+    "snow",
+    "space"
+  ],
+  "description": "One of the songs of all-time from Rhythm Heaven Groove. I perfected 53 other games before the game gave me a chance to perfect this one, and I one-shotted it while jumping around my house, because that's how much I love this song.<br>\r\n<br>\r\nSubmitted to Superfamicompo 8 by sheer coincidence because the game came out before the deadline lol.",
+  "latest_version": "smwc-42952-1796068653",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42952,
+      "title": "Rhythm Heaven Groove - Disc Dog",
+      "version": "smwc-42952-1796068653",
+      "upstream_time": 1796068653,
+      "download_url": "https://dl.smwcentral.net/42952/discdog.zip",
+      "filename": "discdog.zip",
+      "size": 33355,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

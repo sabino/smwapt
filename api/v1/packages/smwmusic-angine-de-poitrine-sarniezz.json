@@ -1,0 +1,37 @@
+{
+  "name": "smwmusic-angine-de-poitrine-sarniezz",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42697,
+  "title": "Angine de Poitrine - Sarniezz",
+  "authors": [
+    "jneen"
+  ],
+  "tags": [
+    "boss",
+    "chaotic",
+    "chase",
+    "fire",
+    "industrial",
+    "tense"
+  ],
+  "description": "\"Sarniezz\" by the black-and-white polka dot alien duo Angine de Poitrine. Based mostly on the live version on KEXP, though I cut down some of the extra looping that version does in comparison with the album version.",
+  "latest_version": "smwc-42697-1795976345",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42697,
+      "title": "Angine de Poitrine - Sarniezz",
+      "version": "smwc-42697-1795976345",
+      "upstream_time": 1795976345,
+      "download_url": "https://dl.smwcentral.net/42697/sarniezz.zip",
+      "filename": "sarniezz.zip",
+      "size": 55357,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

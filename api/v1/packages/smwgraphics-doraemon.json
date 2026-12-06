@@ -2,33 +2,19 @@
   "name": "smwgraphics-doraemon",
   "aliases": [],
   "section": "smwgraphics",
-  "upstream_id": 42949,
-  "title": "Doraemon 3: Nobita to Toki no Hougyoku - Factory (Bonus Room)",
+  "upstream_id": 42902,
+  "title": "Doraemon 3: Nobita to Toki no Hougyoku - Ancient Ruins (Aquarium)",
   "authors": [
     "Anorakun"
   ],
   "tags": [
     "bonus",
-    "mechanical",
-    "texture",
     "underwater"
   ],
   "description": "The underwater marine life, seen in one of the rooms of the Ancient Ruins, from Doraemon 3 for the Super Famicom. The source material uses wave HDMA, but maybe you can use parallax scrolling to move the fishes.<br>\r\n<br>\r\nSince it is a really tall background, it uses one of the expanded horizontal level modes.  To change it, click in the Mario head icon in Lunar Magic and put Horizontal Level Mode to the value you'd like.<br>\r\n<br>\r\nA good fit for underwater or bonus levels.",
-  "latest_version": "smwc-42949-1787462144",
+  "latest_version": "smwc-42902-1791438938",
   "install_kind": "asset_only",
   "versions": [
-    {
-      "upstream_id": 42949,
-      "title": "Doraemon 3: Nobita to Toki no Hougyoku - Factory (Bonus Room)",
-      "version": "smwc-42949-1787462144",
-      "upstream_time": 1787462144,
-      "download_url": "https://dl.smwcentral.net/42949/Doraemon%203%20%28SFC%29%20-%20Factory%20%28Bonus%20Room%29.zip",
-      "filename": "Doraemon 3 (SFC) - Factory (Bonus Room).zip",
-      "size": 1923,
-      "sha256": null,
-      "dependencies": [],
-      "install_kind": "asset_only"
-    },
     {
       "upstream_id": 42902,
       "title": "Doraemon 3: Nobita to Toki no Hougyoku - Ancient Ruins (Aquarium)",

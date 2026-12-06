@@ -1,0 +1,40 @@
+{
+  "name": "smwmusic-pok-mon-vega-orpimence-city",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42957,
+  "title": "Pokémon Vega - Orpimence City",
+  "authors": [
+    "bebn legg"
+  ],
+  "tags": [
+    "abstract",
+    "carnival",
+    "ghost house",
+    "mountain",
+    "night",
+    "overworld",
+    "snow",
+    "town",
+    "urban"
+  ],
+  "description": "A sick and dinky city song from Pokémon Vega, a Gen III Pokémon ROM hack. It's surprisingly busy, and yet it all comes together so nicely.<br>\r\n<br>\r\nIt has sort of an inquisitive vibe, or maybe a chill one. The kind of song you'd lounge around to while busy thinking.",
+  "latest_version": "smwc-42957-1796066824",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42957,
+      "title": "Pokémon Vega - Orpimence City",
+      "version": "smwc-42957-1796066824",
+      "upstream_time": 1796066824,
+      "download_url": "https://dl.smwcentral.net/42957/orpimence.zip",
+      "filename": "orpimence.zip",
+      "size": 34414,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

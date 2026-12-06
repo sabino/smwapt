@@ -16,7 +16,7 @@
       "sa-1",
       "volcano lotus"
     ],
-    "description": "A volcano lotus that flies in the same pattern as platform for hammer brother, and spits hammers.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Daizo Dee Von\"><span title=\"Helper\" class=\"icon icon-helper\"></span><a href=\"/?p=profile&amp;id=11520\" style=\"color: var(--user-color-2);\" class=\"un\" rel=\"noopener\">Daizo Dee Von</a></span> during Winter C3 2023.",
+    "description": "A volcano lotus that flies in the same pattern as platform for hammer brother, and spits hammers.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Daizo Dee Von\"><span title=\"Helper\" class=\"icon icon-helper\"></span><a href=\"/?p=profile&amp;id=11520\" style=\"color: #219431;\" title=\"SMW Custom Boss: Daizoken\" class=\"un\" rel=\"noopener\">Daizo Dee Von</a></span> during Winter C3 2023.",
     "latest_version": "V1.0.1",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -163,7 +163,7 @@
       "pacifist",
       "sa-1"
     ],
-    "description": "A bird which picks around and randomly flips directions.<br>\r\n<br>\r\nOriginally made for <span class=\"un-outer\" title=\"Tob\"><a href=\"/?p=profile&amp;id=25442\" style=\"color: var(--user-color-1);\" class=\"un\" rel=\"noopener\">Tob</a></span> and I's OWDC3 entry, which placed 1st.",
+    "description": "A bird which picks around and randomly flips directions.<br>\r\n<br>\r\nOriginally made for <span class=\"un-outer\" title=\"Tob\"><a href=\"/?p=profile&amp;id=25442\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Tob</a></span> and I's OWDC3 entry, which placed 1st.",
     "latest_version": "smwc-42802-1790784661",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -379,7 +379,7 @@
       "rex",
       "sa-1"
     ],
-    "description": "This is a Rex that chases you, like Disco Shell. In fact, it can be set to flash and become invulnerable to stomps.<br>\r\nIt can also be set to remain \"hidden\" untill player comes close.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Roberto zampari\"><a href=\"/?p=profile&amp;id=1508\" style=\"color: var(--user-color-2);\" class=\"un\" rel=\"noopener\">Roberto zampari</a></span>, <span class=\"un-outer\" title=\"zacmario\"><a href=\"/?p=profile&amp;id=25159\" style=\"color: var(--user-color-2);\" class=\"un\" rel=\"noopener\">zacmario</a></span> and <span class=\"un-outer\" title=\"Ganbare-Lucifer\"><a href=\"/?p=profile&amp;id=21984\" style=\"color: var(--user-color-2);\" class=\"un\" rel=\"noopener\">Ganbare-Lucifer</a></span>.",
+    "description": "This is a Rex that chases you, like Disco Shell. In fact, it can be set to flash and become invulnerable to stomps.<br>\r\nIt can also be set to remain \"hidden\" untill player comes close.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Roberto zampari\"><a href=\"/?p=profile&amp;id=1508\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Roberto zampari</a></span>, <span class=\"un-outer\" title=\"zacmario\"><a href=\"/?p=profile&amp;id=25159\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">zacmario</a></span> and <span class=\"un-outer\" title=\"Ganbare-Lucifer\"><a href=\"/?p=profile&amp;id=21984\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Ganbare-Lucifer</a></span>.",
     "latest_version": "1.2.1",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -979,41 +979,6 @@
     ]
   },
   {
-    "name": "smwsprites-homing-torpedo-ted",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42142,
-    "title": "Homing Torpedo Ted",
-    "authors": [
-      "Koopster"
-    ],
-    "tags": [
-      "lorom",
-      "sa-1",
-      "torpedo ted",
-      "underwater"
-    ],
-    "description": "A Torpedo Ted that will stop, point at the player's direction, charge forward and repeat. If the extra bit is set, it will explode after some time.<br>\r\n<br>\r\nA launcher is included. Setting the extra bit to the launcher will transfer the explosive behavior to the launched sprite.<br>\r\n<br>\r\nMake sure to check the .asm files for various configurations.<br>\r\n<br>\r\n<br>\r\nYour first dynamic sprite? A few notes for you:<br>\r\n<ul><li>If not using SA-1, the <a href=\"https://smwc.me/s/13184\" rel=\"noopener\"> Dynamic Sprites Patch</a> is required.</li>\n<li>The Torpedo Ted's graphics are uploaded dynamically, so ExGFX is not required. The enclosed file is only to match the launcher hand with the explosion star, both not dynamic.</li>\n<li>Nevertheless, dynamic sprites take up the lower half of SP4, so you should not use sprites that take graphics from that region unless you remap them.</li></ul>",
-    "latest_version": "smwc-42142-1777418972",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42142,
-        "title": "Homing Torpedo Ted",
-        "version": "smwc-42142-1777418972",
-        "upstream_time": 1777418972,
-        "download_url": "https://dl.smwcentral.net/42142/Homing_Torpedo_Ted.zip",
-        "filename": "Homing_Torpedo_Ted.zip",
-        "size": 15551,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
     "name": "smwsprites-ice-bro",
     "aliases": [],
     "section": "smwsprites",
@@ -1068,7 +1033,7 @@
       "pacifist",
       "sa-1"
     ],
-    "description": "This tiny Koopa will ice skate along a given range of the map, controlled by the extra byte.<br>\r\n<br>\r\nGraphics by <span class=\"un-outer\" title=\"Tob\"><a href=\"/?p=profile&amp;id=25442\" style=\"color: var(--user-color-1);\" class=\"un\" rel=\"noopener\">Tob</a></span>.",
+    "description": "This tiny Koopa will ice skate along a given range of the map, controlled by the extra byte.<br>\r\n<br>\r\nGraphics by <span class=\"un-outer\" title=\"Tob\"><a href=\"/?p=profile&amp;id=25442\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Tob</a></span>.",
     "latest_version": "V1.0.1",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -1150,6 +1115,80 @@
         "download_url": "https://dl.smwcentral.net/43161/Lemon%20Drop.zip",
         "filename": "Lemon Drop.zip",
         "size": 7429,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-line-guided-grinder-with-acts-like-fix",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 42250,
+    "title": "Line-Guided Grinder With Acts Like Fix",
+    "authors": [
+      "Arinsu"
+    ],
+    "tags": [
+      "enemy",
+      "line-guided",
+      "lorom",
+      "sa-1"
+    ],
+    "description": "A Line-Guided Grinder with the <a href=\"https://smwc.me/s/23847\" rel=\"noopener\">Acts Like fix</a> patch incorporated, meaning it will work out of the box with custom line guides. The jank level can be configured as in the patch.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"GatheringStorm\"><a href=\"/?p=profile&amp;id=72759\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">GatheringStorm</a></span>.",
+    "latest_version": "1.0.1",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 42250,
+        "title": "Line-Guided Grinder With Acts Like Fix",
+        "version": "1.0.1",
+        "upstream_time": 1796041498,
+        "download_url": "https://dl.smwcentral.net/42250/Line-Guided%20Grinder%20%2B%20Acts%20Like%20Fix%20v1.0.1.zip",
+        "filename": "Line-Guided Grinder + Acts Like Fix v1.0.1.zip",
+        "size": 4613,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-mini-thwomp",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43765,
+    "title": "Mini Thwomp",
+    "authors": [
+      "RussianMan",
+      "yoshicookiezeus"
+    ],
+    "tags": [
+      "enemy",
+      "lorom",
+      "on-off",
+      "onoff switch",
+      "sa-1",
+      "thwimp",
+      "thwomp"
+    ],
+    "description": "Alternatively Thwimp, Thwomp Behavior. A Thwimp that acts like a Thwomp.<br>\r\n<br>\r\nAlso includes on/off movement functionality, where it moves or freezes depending on on/off switch state.",
+    "latest_version": "smwc-43765-1795996333",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43765,
+        "title": "Mini Thwomp",
+        "version": "smwc-43765-1795996333",
+        "upstream_time": 1795996333,
+        "download_url": "https://dl.smwcentral.net/43765/MiniThwomp.zip",
+        "filename": "MiniThwomp.zip",
+        "size": 6536,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -1363,7 +1402,7 @@
       "sa-1",
       "spiny"
     ],
-    "description": "A winged Spiny which flies in an elliptic range (can also be circular), controlled by the extra bytes.<br>\r\n<br>\r\nDedicated to <span class=\"un-outer\" title=\"Koopster\"><span title=\"Koopster donated $5.00.\" class=\"icon icon-donor\"></span><span title=\"Staff Member\" class=\"icon icon-staff\"></span><a href=\"/?p=profile&amp;id=17663\" style=\"color: #2abc49;\" class=\"un\" rel=\"noopener\">Koopster</a></span> who made the graphics routine (and the original Para-spiny).",
+    "description": "A winged Spiny which flies in an elliptic range (can also be circular), controlled by the extra bytes.<br>\r\n<br>\r\nDedicated to <span class=\"un-outer\" title=\"Koopster\"><span title=\"Koopster donated $5.00.\" class=\"icon icon-donor\"></span><span title=\"Staff Member\" class=\"icon icon-staff\"></span><a href=\"/?p=profile&amp;id=17663\" style=\"color: #95fd61;\" class=\"un\" rel=\"noopener\">Koopster</a></span> who made the graphics routine (and the original Para-spiny).",
     "latest_version": "V1.0.1",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -1432,7 +1471,7 @@
       "pacifist",
       "sa-1"
     ],
-    "description": "This sprite pack includes various variations of Parakoopas, which act depending on the color.<br>\r\n<ul><li>The green one flies in a horizontal range.</li>\n<li>The red one flies up and down in a fixed tile, so, in the Z axis.</li>\n<li>The yellow one flies in a vertical range.</li></ul><br>\r\nGraphics by <span class=\"un-outer\" title=\"Tob\"><a href=\"/?p=profile&amp;id=25442\" style=\"color: var(--user-color-1);\" class=\"un\" rel=\"noopener\">Tob</a></span>.",
+    "description": "This sprite pack includes various variations of Parakoopas, which act depending on the color.<br>\r\n<ul><li>The green one flies in a horizontal range.</li>\n<li>The red one flies up and down in a fixed tile, so, in the Z axis.</li>\n<li>The yellow one flies in a vertical range.</li></ul><br>\r\nGraphics by <span class=\"un-outer\" title=\"Tob\"><a href=\"/?p=profile&amp;id=25442\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Tob</a></span>.",
     "latest_version": "V1.0.1",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -1671,43 +1710,6 @@
     ]
   },
   {
-    "name": "smwsprites-statue-chuck",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42081,
-    "title": "Statue Chuck",
-    "authors": [
-      "Arinsu"
-    ],
-    "tags": [
-      "chuck",
-      "enemy",
-      "lorom",
-      "platform",
-      "sa-1",
-      "solid"
-    ],
-    "description": "This is a Chuck statue, which the player can stand on. After getting close enough to it (determined by the extra byte 1), it begins shaking, and some seconds later (determined by the extra byte 2) it shatters into a Chargin' Chuck  It can have gravity or not, depending on the extra bit.<br>\r\n<br>\r\nUse <a href=\"https://smwc.me/w/213\" rel=\"noopener\">this tweak</a> to have gray shatter particles.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"RobloxNewbie19001\"><a href=\"/?p=profile&amp;id=72749\" style=\"color: var(--user-color-1);\" class=\"un\" rel=\"noopener\">RobloxNewbie19001</a></span>.",
-    "latest_version": "v1.1",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42081,
-        "title": "Statue Chuck",
-        "version": "v1.1",
-        "upstream_time": 1777567687,
-        "download_url": "https://dl.smwcentral.net/42081/Statue%20Chuck%20v1.1.zip",
-        "filename": "Statue Chuck v1.1.zip",
-        "size": 6413,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
     "name": "smwsprites-super-bob-omb",
     "aliases": [],
     "section": "smwsprites",
@@ -1795,7 +1797,7 @@
       "sa-1",
       "spike"
     ],
-    "description": "A critter that is carrying an umbrella. When the umbrella is open, the player will bounce on top of it. When closed, it'll act as a spike, hurts player, but can be spinjumped on. The trigger for toggling its effect can be customized (change on player jump or a flag like On/Off switch status).<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Tob\"><a href=\"/?p=profile&amp;id=25442\" style=\"color: var(--user-color-1);\" class=\"un\" rel=\"noopener\">Tob</a></span> during Summer C3 2026. Graphics also by <span class=\"un-outer\" title=\"Tob\"><a href=\"/?p=profile&amp;id=25442\" style=\"color: var(--user-color-1);\" class=\"un\" rel=\"noopener\">Tob</a></span>.",
+    "description": "A critter that is carrying an umbrella. When the umbrella is open, the player will bounce on top of it. When closed, it'll act as a spike, hurts player, but can be spinjumped on. The trigger for toggling its effect can be customized (change on player jump or a flag like On/Off switch status).<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Tob\"><a href=\"/?p=profile&amp;id=25442\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Tob</a></span> during Summer C3 2026. Graphics also by <span class=\"un-outer\" title=\"Tob\"><a href=\"/?p=profile&amp;id=25442\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Tob</a></span>.",
     "latest_version": "V1.0.1",
     "install_kind": "pixi_sprite",
     "versions": [

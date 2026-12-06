@@ -1,0 +1,36 @@
+{
+  "name": "uberasm-mega-man-styled-scrolling-for-vertical-levels",
+  "aliases": [],
+  "section": "uberasm",
+  "upstream_id": 43525,
+  "title": "Mega Man Styled Scrolling for Vertical Levels",
+  "authors": [
+    "MellyMellouange"
+  ],
+  "tags": [
+    "camera",
+    "lorom",
+    "sa-1",
+    "scroll",
+    "vertical"
+  ],
+  "description": "This code will make the camera in a Vertical Level act like one found<br>\r\nin vertical segments of Mega Man or Super Mario Bros. 2<br>\r\n<br>\r\nFor this feature to work, the level header must indicate either \"No Vertical Scrolling\" or \"No Horizontal or Vertical Scrolling\".<br>\r\n<br>\r\nUses one byte of freeRAM (default $7C).<br>\r\n<br>\r\nNo credit necessary.",
+  "latest_version": "1.0.1",
+  "install_kind": "uber_asm",
+  "versions": [
+    {
+      "upstream_id": 43525,
+      "title": "Mega Man Styled Scrolling for Vertical Levels",
+      "version": "1.0.1",
+      "upstream_time": 1796060132,
+      "download_url": "https://dl.smwcentral.net/43525/Mega%20Man%20Scrolling.zip",
+      "filename": "Mega Man Scrolling.zip",
+      "size": 1379,
+      "sha256": null,
+      "dependencies": [
+        "uberasm-tool"
+      ],
+      "install_kind": "uber_asm"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "smwmusic-gigi-d-agostino-l-amour-toujours",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42928,
+  "title": "Gigi D'Agostino - L'Amour Toujours",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "abstract",
+    "carnival",
+    "sky",
+    "upbeat",
+    "urban"
+  ],
+  "description": "SMW version of n-gen's tracker rendition from Italian DJ Gigi D'Agostino's most famous rave banger in history across the earth.",
+  "latest_version": "smwc-42928-1796056170",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42928,
+      "title": "Gigi D'Agostino - L'Amour Toujours",
+      "version": "smwc-42928-1796056170",
+      "upstream_time": 1796056170,
+      "download_url": "https://dl.smwcentral.net/42928/Gigi%20D%27Agostino%20%20-%20L%27Amour%20Toujours%20%28SMW%29.zip",
+      "filename": "Gigi D%27Agostino  - L%27Amour Toujours (SMW).zip",
+      "size": 33843,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    },
+    {
+      "upstream_id": 42927,
+      "title": "Gigi D'Agostino - L'Amour Toujours",
+      "version": "smwc-42927-1796056166",
+      "upstream_time": 1796056166,
+      "download_url": "https://dl.smwcentral.net/42927/Gigi%20D%27Agostino%20%20-%20L%27Amour%20Toujours.zip",
+      "filename": "Gigi D%27Agostino  - L%27Amour Toujours.zip",
+      "size": 43184,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

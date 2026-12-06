@@ -1,0 +1,35 @@
+{
+  "name": "smwsprites-line-guided-grinder-with-acts-like-fix",
+  "aliases": [],
+  "section": "smwsprites",
+  "upstream_id": 42250,
+  "title": "Line-Guided Grinder With Acts Like Fix",
+  "authors": [
+    "Arinsu"
+  ],
+  "tags": [
+    "enemy",
+    "line-guided",
+    "lorom",
+    "sa-1"
+  ],
+  "description": "A Line-Guided Grinder with the <a href=\"https://smwc.me/s/23847\" rel=\"noopener\">Acts Like fix</a> patch incorporated, meaning it will work out of the box with custom line guides. The jank level can be configured as in the patch.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"GatheringStorm\"><a href=\"/?p=profile&amp;id=72759\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">GatheringStorm</a></span>.",
+  "latest_version": "1.0.1",
+  "install_kind": "pixi_sprite",
+  "versions": [
+    {
+      "upstream_id": 42250,
+      "title": "Line-Guided Grinder With Acts Like Fix",
+      "version": "1.0.1",
+      "upstream_time": 1796041498,
+      "download_url": "https://dl.smwcentral.net/42250/Line-Guided%20Grinder%20%2B%20Acts%20Like%20Fix%20v1.0.1.zip",
+      "filename": "Line-Guided Grinder + Acts Like Fix v1.0.1.zip",
+      "size": 4613,
+      "sha256": null,
+      "dependencies": [
+        "pixi"
+      ],
+      "install_kind": "pixi_sprite"
+    }
+  ]
+}

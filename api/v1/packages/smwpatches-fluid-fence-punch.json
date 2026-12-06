@@ -1,0 +1,35 @@
+{
+  "name": "smwpatches-fluid-fence-punch",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 43541,
+  "title": "Fluid Fence Punch",
+  "authors": [
+    "Steven Atauchi C."
+  ],
+  "tags": [
+    "climbing",
+    "fence",
+    "lorom",
+    "sa-1"
+  ],
+  "description": "Removes the loss of speed that occurs when punching while on a grate. Now, Mario maintains his speed and moves fluidly when throwing punches while climbing on grates.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Final Theory\"><a href=\"/?p=profile&amp;id=22015\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Final Theory</a></span>",
+  "latest_version": "V1.0.1",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 43541,
+      "title": "Fluid Fence Punch",
+      "version": "V1.0.1",
+      "upstream_time": 1796239614,
+      "download_url": "https://dl.smwcentral.net/43541/Fluid%20fence%20punch.zip",
+      "filename": "Fluid fence punch.zip",
+      "size": 638,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

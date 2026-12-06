@@ -1,0 +1,35 @@
+{
+  "name": "smwmusic-gradius-iii-cosmo-plant",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42829,
+  "title": "Gradius III - Cosmo Plant",
+  "authors": [
+    "Mentholeus"
+  ],
+  "tags": [
+    "grassland",
+    "ruins",
+    "space",
+    "upbeat"
+  ],
+  "description": "Requested by <span class=\"un-outer\" title=\"Big Brawler\"><span title=\"Staff Member\" class=\"icon icon-staff\"></span><a href=\"/?p=profile&amp;id=26332\" style=\"color: #93ffdb;\" class=\"un\" rel=\"noopener\">Big Brawler</a></span>. SNES version.<br>\r\nFits space and plant themed levels.",
+  "latest_version": "smwc-42829-1796071873",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42829,
+      "title": "Gradius III - Cosmo Plant",
+      "version": "smwc-42829-1796071873",
+      "upstream_time": 1796071873,
+      "download_url": "https://dl.smwcentral.net/42829/Cosmo%20Plant.zip",
+      "filename": "Cosmo Plant.zip",
+      "size": 94589,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

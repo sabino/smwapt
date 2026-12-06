@@ -1,0 +1,31 @@
+{
+  "name": "smwgraphics-knuckles-chaotix-botanic-base-zone",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 43958,
+  "title": "Knuckles' Chaotix - Botanic Base Zone",
+  "authors": [
+    "playagmes169"
+  ],
+  "tags": [
+    "forest",
+    "jungle"
+  ],
+  "description": "This is the Botanic Base Zone BG and FG from Knuckles' Chaotix on the 32X, I had to reduce the amount of colors on the FG, plus, I had to edit it to fit into the FG3 and BG3 slots, and in Palette Row 2 too.<br>\r\n<br>\r\nAlso, credit to Tiaremoana on TSR for ripping the BG transparent color!<br>\r\n<br>\r\n<a href=\"https://www.spriters-resource.com/sega_32x/knuckleschaotix/asset/133448/\" rel=\"noopener nofollow\">https://www.spriters-resource.com/sega_32x/knuckleschaotix/asset/133448/</a>",
+  "latest_version": "smwc-43958-1796516333",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 43958,
+      "title": "Knuckles' Chaotix - Botanic Base Zone",
+      "version": "smwc-43958-1796516333",
+      "upstream_time": 1796516333,
+      "download_url": "https://dl.smwcentral.net/43958/knuxchaotixbbz.zip",
+      "filename": "knuxchaotixbbz.zip",
+      "size": 16293,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

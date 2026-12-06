@@ -1,0 +1,34 @@
+{
+  "name": "smwpatches-fireball-bounce-limit",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 43892,
+  "title": "Fireball Bounce Limit",
+  "authors": [
+    "MarioE"
+  ],
+  "tags": [
+    "fireball",
+    "lorom",
+    "sa-1"
+  ],
+  "description": "This patch adds a configurable limit to the number of bounces that a fireball can take; the fireball will disappear in a puff of smoke after reaching this limit. ",
+  "latest_version": "V1.0.2",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 43892,
+      "title": "Fireball Bounce Limit",
+      "version": "V1.0.2",
+      "upstream_time": 1796166577,
+      "download_url": "https://dl.smwcentral.net/43892/Fireball%20Bounce%20LimitV1.0.2.zip",
+      "filename": "Fireball Bounce LimitV1.0.2.zip",
+      "size": 686,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

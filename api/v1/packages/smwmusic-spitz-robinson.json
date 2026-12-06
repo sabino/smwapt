@@ -1,0 +1,36 @@
+{
+  "name": "smwmusic-spitz-robinson",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42796,
+  "title": "Spitz - Robinson",
+  "authors": [
+    "Nanako"
+  ],
+  "tags": [
+    "calm",
+    "credits",
+    "night",
+    "overworld",
+    "sad"
+  ],
+  "description": "One of the oldset SMW music, now represented in 2026 standard!<br>\r\n<br>\r\nCould fit with sad overworld theme",
+  "latest_version": "smwc-42796-1795981208",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42796,
+      "title": "Spitz - Robinson",
+      "version": "smwc-42796-1795981208",
+      "upstream_time": 1795981208,
+      "download_url": "https://dl.smwcentral.net/42796/Spitz%20-%20Robinson.zip",
+      "filename": "Spitz - Robinson.zip",
+      "size": 47647,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

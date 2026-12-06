@@ -1,0 +1,36 @@
+{
+  "name": "smwmusic-ghost-trick-dead-line-deadline",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42141,
+  "title": "Ghost Trick - Dead Line Deadline",
+  "authors": [
+    "jneen"
+  ],
+  "tags": [
+    "dark",
+    "industrial",
+    "night",
+    "tense",
+    "urban"
+  ],
+  "description": "\"Dead Line Deadline\", my favourite track from Ghost Trick. Used as a tension booster, for \"the plot thickens\" moments. Uses samples from Chrono Trigger. Incompatible with Blargg/Thunder.",
+  "latest_version": "smwc-42141-1796090096",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42141,
+      "title": "Ghost Trick - Dead Line Deadline",
+      "version": "smwc-42141-1796090096",
+      "upstream_time": 1796090096,
+      "download_url": "https://dl.smwcentral.net/42141/deadline-rev2.zip",
+      "filename": "deadline-rev2.zip",
+      "size": 78185,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

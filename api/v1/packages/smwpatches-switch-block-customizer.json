@@ -1,0 +1,35 @@
+{
+  "name": "smwpatches-switch-block-customizer",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 43844,
+  "title": "Switch Block Customizer",
+  "authors": [
+    "MarioFanGamer",
+    "Roy"
+  ],
+  "tags": [
+    "lorom",
+    "power-up",
+    "sa-1"
+  ],
+  "description": "This patch allows the user to customize Switch Blocks (Exclamation Mark Blocks) to customize their content, change their bounce animation and also place items into the red and blue blocks (by default Fire Flower and Star, respectively).",
+  "latest_version": "v1.4.1",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 43844,
+      "title": "Switch Block Customizer",
+      "version": "v1.4.1",
+      "upstream_time": 1796329761,
+      "download_url": "https://dl.smwcentral.net/43844/swbl.zip",
+      "filename": "swbl.zip",
+      "size": 3083,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

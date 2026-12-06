@@ -1,0 +1,39 @@
+{
+  "name": "smwsprites-mini-thwomp",
+  "aliases": [],
+  "section": "smwsprites",
+  "upstream_id": 43765,
+  "title": "Mini Thwomp",
+  "authors": [
+    "RussianMan",
+    "yoshicookiezeus"
+  ],
+  "tags": [
+    "enemy",
+    "lorom",
+    "on-off",
+    "onoff switch",
+    "sa-1",
+    "thwimp",
+    "thwomp"
+  ],
+  "description": "Alternatively Thwimp, Thwomp Behavior. A Thwimp that acts like a Thwomp.<br>\r\n<br>\r\nAlso includes on/off movement functionality, where it moves or freezes depending on on/off switch state.",
+  "latest_version": "smwc-43765-1795996333",
+  "install_kind": "pixi_sprite",
+  "versions": [
+    {
+      "upstream_id": 43765,
+      "title": "Mini Thwomp",
+      "version": "smwc-43765-1795996333",
+      "upstream_time": 1795996333,
+      "download_url": "https://dl.smwcentral.net/43765/MiniThwomp.zip",
+      "filename": "MiniThwomp.zip",
+      "size": 6536,
+      "sha256": null,
+      "dependencies": [
+        "pixi"
+      ],
+      "install_kind": "pixi_sprite"
+    }
+  ]
+}

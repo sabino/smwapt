@@ -1,0 +1,41 @@
+{
+  "name": "smwmusic-the-jetzons-hard-times",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42954,
+  "title": "The Jetzons - Hard Times",
+  "authors": [
+    "bebn legg"
+  ],
+  "tags": [
+    "abstract",
+    "bonus",
+    "ice",
+    "night",
+    "overworld",
+    "ruins",
+    "sad",
+    "sky",
+    "snow",
+    "water"
+  ],
+  "description": "The music from everybody's favourite ice level in Sonic 3 & Knuckles. It's a little wistful.<br>\r\n<br>\r\nI went the extra mile to include the entire song, and make all the offbeat vocals accurate, and even recreate their occasional rasp! One could say that was quite the hard time. (But it wasn't, because I had fun porting it.)",
+  "latest_version": "smwc-42954-1796068074",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42954,
+      "title": "The Jetzons - Hard Times",
+      "version": "smwc-42954-1796068074",
+      "upstream_time": 1796068074,
+      "download_url": "https://dl.smwcentral.net/42954/hardtimes.zip",
+      "filename": "hardtimes.zip",
+      "size": 34649,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

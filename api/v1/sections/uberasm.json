@@ -49,7 +49,7 @@
       "lorom",
       "sa-1"
     ],
-    "description": "Sequel to \"Yoshi Disappears After Eating Too Much\", this code does exactly what the title says, with a configurable amount of sprites that must be eaten. It also prevents Baby Yoshi from ever growing up, and there's an option so powerups also don't make him grow up instantly (but just count as 1 eat).<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Picayune\"><a href=\"/?p=profile&amp;id=41490\" style=\"color: var(--user-color-2);\" class=\"un\" rel=\"noopener\">Picayune</a></span>.",
+    "description": "Sequel to \"Yoshi Disappears After Eating Too Much\", this code does exactly what the title says, with a configurable amount of sprites that must be eaten. It also prevents Baby Yoshi from ever growing up, and there's an option so powerups also don't make him grow up instantly (but just count as 1 eat).<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Picayune\"><a href=\"/?p=profile&amp;id=41490\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Picayune</a></span>.",
     "latest_version": "V1.1",
     "install_kind": "uber_asm",
     "versions": [
@@ -84,7 +84,7 @@
       "p-balloon",
       "sa-1"
     ],
-    "description": "This LevelASM allows you to enable or disable the P-Balloon state by pressing a configurable button (R or L by default).<br>\r\n<br>\r\n<span style=\"font-size: 8pt;\">Code written by <span class=\"un-outer\" title=\"anonimzwx\"><span title=\"It's anonimzwx's birthday today!\" class=\"icon icon-birthday\"></span><a href=\"/?p=profile&amp;id=20832\" style=\"color: var(--user-color-2);\" class=\"un\" rel=\"noopener\">anonimzwx</a></span> but published by me at his request</span>",
+    "description": "This LevelASM allows you to enable or disable the P-Balloon state by pressing a configurable button (R or L by default).<br>\r\n<br>\r\n<span style=\"font-size: 8pt;\">Code written by <span class=\"un-outer\" title=\"anonimzwx\"><a href=\"/?p=profile&amp;id=20832\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">anonimzwx</a></span> but published by me at his request</span>",
     "latest_version": "V1.1",
     "install_kind": "uber_asm",
     "versions": [
@@ -96,6 +96,41 @@
         "download_url": "https://dl.smwcentral.net/42819/BalloonTriggerV1.1.zip",
         "filename": "BalloonTriggerV1.1.zip",
         "size": 761,
+        "sha256": null,
+        "dependencies": [
+          "uberasm-tool"
+        ],
+        "install_kind": "uber_asm"
+      }
+    ]
+  },
+  {
+    "name": "uberasm-bouncy-mario",
+    "aliases": [],
+    "section": "uberasm",
+    "upstream_id": 43567,
+    "title": "Bouncy Mario",
+    "authors": [
+      "SylvieWylviee"
+    ],
+    "tags": [
+      "abilities",
+      "lorom",
+      "physics",
+      "sa-1"
+    ],
+    "description": "This causes Mario to bounce as if he were a ball; the height of his bounce is determined by the height he falls from and will lessen with subsequent bounces.",
+    "latest_version": "1.1.1",
+    "install_kind": "uber_asm",
+    "versions": [
+      {
+        "upstream_id": 43567,
+        "title": "Bouncy Mario",
+        "version": "1.1.1",
+        "upstream_time": 1796075233,
+        "download_url": "https://dl.smwcentral.net/43567/Bouncy%20Mario.zip",
+        "filename": "Bouncy Mario.zip",
+        "size": 455,
         "sha256": null,
         "dependencies": [
           "uberasm-tool"
@@ -361,7 +396,7 @@
       "lorom",
       "sa-1"
     ],
-    "description": "This UberASM will display the current progress in the hack (as percentage of exits gotten) on the overworld border. It can be paired with <a href=\"https://www.smwcentral.net/?p=section&a=details&id=24677\" rel=\"noopener\">this patch</a> for consistency. Check out the readme for more information.<br>\r\nThis is the second part of <span class=\"un-outer\" title=\"Ondore&#039;s Lies\"><a href=\"/?p=profile&amp;id=25495\" style=\"color: var(--user-color-3);\" class=\"un\" rel=\"noopener\">Ondore&#039;s Lies</a></span>' request for a percentage counter on file select and overworld.",
+    "description": "This UberASM will display the current progress in the hack (as percentage of exits gotten) on the overworld border. It can be paired with <a href=\"https://www.smwcentral.net/?p=section&a=details&id=24677\" rel=\"noopener\">this patch</a> for consistency. Check out the readme for more information.<br>\r\nThis is the second part of <span class=\"un-outer\" title=\"Ondore&#039;s Lies\"><a href=\"/?p=profile&amp;id=25495\" style=\"color: #dbab1a;\" class=\"un\" rel=\"noopener\">Ondore&#039;s Lies</a></span>' request for a percentage counter on file select and overworld.",
     "latest_version": "V1.0.1",
     "install_kind": "uber_asm",
     "versions": [
@@ -373,41 +408,6 @@
         "download_url": "https://dl.smwcentral.net/43457/OWExitPercentageV1.0.1.zip",
         "filename": "OWExitPercentageV1.0.1.zip",
         "size": 3075,
-        "sha256": null,
-        "dependencies": [
-          "uberasm-tool"
-        ],
-        "install_kind": "uber_asm"
-      }
-    ]
-  },
-  {
-    "name": "uberasm-fade-from-title-screen-to-file-select-menu",
-    "aliases": [],
-    "section": "uberasm",
-    "upstream_id": 41705,
-    "title": "Fade from Title Screen to File Select Menu",
-    "authors": [
-      "Arinsu"
-    ],
-    "tags": [
-      "effect",
-      "lorom",
-      "sa-1",
-      "tilemap"
-    ],
-    "description": "This resource allows you to slowly transition from the title screen to the file select menu.<br>\r\n<br>\r\nThere's two files, one of which is meant to be inserted <i>always</i> in game modes 06 and 07, and another you <i>optionally</i> need to insert in game mode 03.",
-    "latest_version": "smwc-41705-1771684464",
-    "install_kind": "uber_asm",
-    "versions": [
-      {
-        "upstream_id": 41705,
-        "title": "Fade from Title Screen to File Select Menu",
-        "version": "smwc-41705-1771684464",
-        "upstream_time": 1771684464,
-        "download_url": "https://dl.smwcentral.net/41705/Fade%20From%20Title%20Screen%20to%20File%20Select%20Menu.zip",
-        "filename": "Fade From Title Screen to File Select Menu.zip",
-        "size": 2079,
         "sha256": null,
         "dependencies": [
           "uberasm-tool"
@@ -531,7 +531,7 @@
       "parachute",
       "sa-1"
     ],
-    "description": "This uberasm adds the ability to use a<br>\r\nparachute while Mario is in the air. By pressing the B button during<br>\r\na fall, Mario will deploy a parachute that slows his descent,<br>\r\nallowing him to glide gently downward.<br>\r\n<br>\r\nThe uberasm is designed to be highly configurable, allowing<br>\r\ncustomization of color palettes, visual effects, sounds, and more.<br>\r\n<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Final Theory\"><a href=\"/?p=profile&amp;id=22015\" style=\"color: var(--user-color-1);\" class=\"un\" rel=\"noopener\">Final Theory</a></span><br>\r\nThis was #30 on Final Theory’s list of ASM challenges",
+    "description": "This uberasm adds the ability to use a<br>\r\nparachute while Mario is in the air. By pressing the B button during<br>\r\na fall, Mario will deploy a parachute that slows his descent,<br>\r\nallowing him to glide gently downward.<br>\r\n<br>\r\nThe uberasm is designed to be highly configurable, allowing<br>\r\ncustomization of color palettes, visual effects, sounds, and more.<br>\r\n<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Final Theory\"><a href=\"/?p=profile&amp;id=22015\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Final Theory</a></span><br>\r\nThis was #30 on Final Theory’s list of ASM challenges",
     "latest_version": "V1.0.1",
     "install_kind": "uber_asm",
     "versions": [
@@ -578,6 +578,42 @@
         "download_url": "https://dl.smwcentral.net/42854/Level%20Timer%20Air%20Meter%20V1.1.1.zip",
         "filename": "Level Timer Air Meter V1.1.1.zip",
         "size": 5227,
+        "sha256": null,
+        "dependencies": [
+          "uberasm-tool"
+        ],
+        "install_kind": "uber_asm"
+      }
+    ]
+  },
+  {
+    "name": "uberasm-mega-man-styled-scrolling-for-vertical-levels",
+    "aliases": [],
+    "section": "uberasm",
+    "upstream_id": 43525,
+    "title": "Mega Man Styled Scrolling for Vertical Levels",
+    "authors": [
+      "MellyMellouange"
+    ],
+    "tags": [
+      "camera",
+      "lorom",
+      "sa-1",
+      "scroll",
+      "vertical"
+    ],
+    "description": "This code will make the camera in a Vertical Level act like one found<br>\r\nin vertical segments of Mega Man or Super Mario Bros. 2<br>\r\n<br>\r\nFor this feature to work, the level header must indicate either \"No Vertical Scrolling\" or \"No Horizontal or Vertical Scrolling\".<br>\r\n<br>\r\nUses one byte of freeRAM (default $7C).<br>\r\n<br>\r\nNo credit necessary.",
+    "latest_version": "1.0.1",
+    "install_kind": "uber_asm",
+    "versions": [
+      {
+        "upstream_id": 43525,
+        "title": "Mega Man Styled Scrolling for Vertical Levels",
+        "version": "1.0.1",
+        "upstream_time": 1796060132,
+        "download_url": "https://dl.smwcentral.net/43525/Mega%20Man%20Scrolling.zip",
+        "filename": "Mega Man Scrolling.zip",
+        "size": 1379,
         "sha256": null,
         "dependencies": [
           "uberasm-tool"
@@ -709,7 +745,7 @@
       "sa-1",
       "secret"
     ],
-    "description": "This UberASM allows you to enter a secret code via a button combination on the Nintendo Presents screen. When the code is entered, it'll either set a configurable RAM address or warp you to a sublevel of your choosing. Can be used for all sorts of purposes.<br>\r\n<br>\r\nHas a hijack to change the timing of when GFX32/GF33 are decompressed, so that doesn't interfere with entering the code.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Gamer collin\"><a href=\"/?p=profile&amp;id=71087\" style=\"color: var(--user-color-1);\" class=\"un\" rel=\"noopener\">Gamer collin</a></span>.",
+    "description": "This UberASM allows you to enter a secret code via a button combination on the Nintendo Presents screen. When the code is entered, it'll either set a configurable RAM address or warp you to a sublevel of your choosing. Can be used for all sorts of purposes.<br>\r\n<br>\r\nHas a hijack to change the timing of when GFX32/GF33 are decompressed, so that doesn't interfere with entering the code.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Gamer collin\"><a href=\"/?p=profile&amp;id=71087\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Gamer collin</a></span>.",
     "latest_version": "1.0.1",
     "install_kind": "uber_asm",
     "versions": [
@@ -777,7 +813,7 @@
       "player",
       "sa-1"
     ],
-    "description": "This ASM switches randomly between the current players (in-game), while also warning them with sound effects, before that happens. It can be inserted into nearly every hack, with no previous UberASM-Gamemode on it. (SA-1 Works!) <br>\r\nIt is meant to be inserted into an already existing hack, but if you're a creator and want to build anything around this, go for it ;)<br>\r\n<br>\r\nIt was highly inspired by <span class=\"un-outer\" title=\"IsoFrieze\"><span title=\"IsoFrieze donated $13.37.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=48\" style=\"color: var(--user-color-2);\" class=\"un unavailable inactive\" rel=\"noopener\">IsoFrieze</a></span>'s 'SMW One Mind' and also uses the same sound effects. (default)<br>\r\n<br>\r\nRefer to readme.txt on how to insert it and for further information ;)<br>\r\n<br>\r\nI made it highly customizable, so that multiple things can be changed (Sound effects, etc.)<br>\r\n<br>\r\nThis ASM is just for fun and is meant for two players and two controllers. (How would you even play it with one? ;) )<br>\r\n<br>\r\nI hope you have fun with it!<br>\r\n<br>\r\n-<span class=\"un-outer\" title=\"badummzi\"><a href=\"/?p=profile&amp;id=35935\" style=\"color: var(--user-color-2);\" class=\"un unavailable inactive\" rel=\"noopener\">badummzi</a></span>",
+    "description": "This ASM switches randomly between the current players (in-game), while also warning them with sound effects, before that happens. It can be inserted into nearly every hack, with no previous UberASM-Gamemode on it. (SA-1 Works!) <br>\r\nIt is meant to be inserted into an already existing hack, but if you're a creator and want to build anything around this, go for it ;)<br>\r\n<br>\r\nIt was highly inspired by <span class=\"un-outer\" title=\"IsoFrieze\"><span title=\"IsoFrieze donated $13.37.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=48\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">IsoFrieze</a></span>'s 'SMW One Mind' and also uses the same sound effects. (default)<br>\r\n<br>\r\nRefer to readme.txt on how to insert it and for further information ;)<br>\r\n<br>\r\nI made it highly customizable, so that multiple things can be changed (Sound effects, etc.)<br>\r\n<br>\r\nThis ASM is just for fun and is meant for two players and two controllers. (How would you even play it with one? ;) )<br>\r\n<br>\r\nI hope you have fun with it!<br>\r\n<br>\r\n-<span class=\"un-outer\" title=\"badummzi\"><a href=\"/?p=profile&amp;id=35935\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">badummzi</a></span>",
     "latest_version": "V1.0.2",
     "install_kind": "uber_asm",
     "versions": [
@@ -942,40 +978,6 @@
     ]
   },
   {
-    "name": "uberasm-peach-s-floating-ability",
-    "aliases": [],
-    "section": "uberasm",
-    "upstream_id": 41563,
-    "title": "Peach's Floating Ability",
-    "authors": [
-      "Ladida"
-    ],
-    "tags": [
-      "ability",
-      "lorom",
-      "sa-1"
-    ],
-    "description": "This will give the player a floaty jump, similar to Peach's own in Super Mario Bros. 2.",
-    "latest_version": "smwc-41563-1770768587",
-    "install_kind": "uber_asm",
-    "versions": [
-      {
-        "upstream_id": 41563,
-        "title": "Peach's Floating Ability",
-        "version": "smwc-41563-1770768587",
-        "upstream_time": 1770768587,
-        "download_url": "https://dl.smwcentral.net/41563/Peach%27s%20Floating%20Ability.zip",
-        "filename": "Peach%27s Floating Ability.zip",
-        "size": 568,
-        "sha256": null,
-        "dependencies": [
-          "uberasm-tool"
-        ],
-        "install_kind": "uber_asm"
-      }
-    ]
-  },
-  {
     "name": "uberasm-player-animated-tiles-exgfx",
     "aliases": [],
     "section": "uberasm",
@@ -990,7 +992,7 @@
       "player",
       "sa-1"
     ],
-    "description": "This UberASM allows you to insert different ExGFX files for GFX32 and 33 (player and animations GFX) on a sublevel, submap and cutscene basis. It's similar to the patch by <span class=\"un-outer\" title=\"Roy\"><a href=\"/?p=profile&amp;id=845\" style=\"color: var(--user-color-2);\" class=\"un unavailable inactive\" rel=\"noopener\">Roy</a></span>, but with a few key differences explained in the README. Mainly, it doesn't have issues on SA-1 (that I know of), and it should have faster loading times in some cases. Additionally you can also change GFX manually with code, if you want to go more advanced. Anyway, make sure to check the README for insertion instructions and whatnot.",
+    "description": "This UberASM allows you to insert different ExGFX files for GFX32 and 33 (player and animations GFX) on a sublevel, submap and cutscene basis. It's similar to the patch by <span class=\"un-outer\" title=\"Roy\"><a href=\"/?p=profile&amp;id=845\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">Roy</a></span>, but with a few key differences explained in the README. Mainly, it doesn't have issues on SA-1 (that I know of), and it should have faster loading times in some cases. Additionally you can also change GFX manually with code, if you want to go more advanced. Anyway, make sure to check the README for insertion instructions and whatnot.",
     "latest_version": "v1.2",
     "install_kind": "uber_asm",
     "versions": [
@@ -1062,7 +1064,7 @@
       "player",
       "sa-1"
     ],
-    "description": "This will switch the player from Mario to Luigi and back when Pressing the R button on the overworld during a Single Player game while leaving the 2 Player option intact.<br>\r\n<br>\r\nIt will take Mario's Score, Bonus Stars, Powerups, Yoshi's, overworld position and completely allows you to swap players without any odd behaviors like some of the other versions of \"Switch Characters\" blocks or patches.<br>\r\n<br>\r\nThis will work with <span class=\"un-outer\" title=\"Smallhacker\"><span title=\"Smallhacker donated $80.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=75\" style=\"color: var(--user-color-2);\" class=\"un unavailable inactive\" rel=\"noopener\">Smallhacker</a></span>'s Separate Player graphics patch to give Luigi separate graphics from Mario. Instructions in the UberASM.<br>\r\n<br>\r\nNote: Does require a patch for asar that is included. It fixes the lives system so that you won't get weird behaviors when you get a game over as Luigi.",
+    "description": "This will switch the player from Mario to Luigi and back when Pressing the R button on the overworld during a Single Player game while leaving the 2 Player option intact.<br>\r\n<br>\r\nIt will take Mario's Score, Bonus Stars, Powerups, Yoshi's, overworld position and completely allows you to swap players without any odd behaviors like some of the other versions of \"Switch Characters\" blocks or patches.<br>\r\n<br>\r\nThis will work with <span class=\"un-outer\" title=\"Smallhacker\"><span title=\"Smallhacker donated $80.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=75\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">Smallhacker</a></span>'s Separate Player graphics patch to give Luigi separate graphics from Mario. Instructions in the UberASM.<br>\r\n<br>\r\nNote: Does require a patch for asar that is included. It fixes the lives system so that you won't get weird behaviors when you get a game over as Luigi.",
     "latest_version": "1.1",
     "install_kind": "uber_asm",
     "versions": [
@@ -1103,7 +1105,7 @@
       "sa-1",
       "smb2"
     ],
-    "description": "This UberASM allows the player to have the skills Peach had back in SMB2, including the Peach Bomber from SSB, the SMB2 Hi-Jump (Charged Jump) and the Floating Ability from SMB2.<br>\r\n<br>\r\nOriginally an Asar patch made by <span class=\"un-outer\" title=\"Ladida\"><span title=\"Ladida donated $6.01.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=4842\" style=\"color: var(--user-color-3);\" class=\"un unavailable inactive\" rel=\"noopener\">Ladida</a></span> (<span class=\"un-outer\" title=\"Noobish Noobsicle\"><a href=\"/?p=profile&amp;id=4297\" style=\"color: var(--user-color-3);\" class=\"un unavailable inactive\" rel=\"noopener\">Noobish Noobsicle</a></span> and <span class=\"un-outer\" title=\"scepile3\"><a href=\"/?p=profile&amp;id=2889\" style=\"color: var(--user-color-1);\" class=\"un unavailable inactive\" rel=\"noopener\">scepile3</a></span> are credited too), now unified, reconverted and reorganized into an unique UberASM for a better use by <span class=\"un-outer\" title=\"Black Goku\"><a href=\"/?p=profile&amp;id=48112\" style=\"color: var(--user-color-2);\" class=\"un\" rel=\"noopener\">Black Goku</a></span>... the changes were:<br>\r\n<br>\r\n- Added additional customization and timers.<br>\r\n- Added a flag for the players in case they want to have only a player with the skills.<br>\r\n- Fixed the Cape bug from the Asar patch (and the ones that triggered restricting the skills in the powerups).<br>\r\n<br>\r\nNotes of the original readme made by <span class=\"un-outer\" title=\"Ladida\"><span title=\"Ladida donated $6.01.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=4842\" style=\"color: var(--user-color-3);\" class=\"un unavailable inactive\" rel=\"noopener\">Ladida</a></span>:<br>\r\n- Originally, the hi-jump was coded by <span class=\"un-outer\" title=\"Noobish Noobsicle\"><a href=\"/?p=profile&amp;id=4297\" style=\"color: var(--user-color-3);\" class=\"un unavailable inactive\" rel=\"noopener\">Noobish Noobsicle</a></span> and I just tweaked it. but now its been coded it from scratch.<br>\r\n- Originally, the float was a Yoshi Flutter by <span class=\"un-outer\" title=\"scepile3\"><a href=\"/?p=profile&amp;id=2889\" style=\"color: var(--user-color-1);\" class=\"un unavailable inactive\" rel=\"noopener\">scepile3</a></span>and I just edited it. but now its been coded it from scratch.<br>\r\n<br>\r\nCredit to me is optional.<br>\r\n<br>\r\nThis is my first ASM conversion, so any suggestions are welcome.<br>\r\n<br>\r\nSMW Styled Peach shown here belongs to <span class=\"un-outer\" title=\"LinkstormZ\"><a href=\"/?p=profile&amp;id=45312\" style=\"color: var(--user-color-1);\" class=\"un\" rel=\"noopener\">LinkstormZ</a></span>.",
+    "description": "This UberASM allows the player to have the skills Peach had back in SMB2, including the Peach Bomber from SSB, the SMB2 Hi-Jump (Charged Jump) and the Floating Ability from SMB2.<br>\r\n<br>\r\nOriginally an Asar patch made by <span class=\"un-outer\" title=\"Ladida\"><span title=\"Ladida donated $6.01.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=4842\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Ladida</a></span> (<span class=\"un-outer\" title=\"Noobish Noobsicle\"><a href=\"/?p=profile&amp;id=4297\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Noobish Noobsicle</a></span> and <span class=\"un-outer\" title=\"scepile3\"><a href=\"/?p=profile&amp;id=2889\" style=\"color: #d91e00;\" class=\"un unavailable inactive\" rel=\"noopener\">scepile3</a></span> are credited too), now unified, reconverted and reorganized into an unique UberASM for a better use by <span class=\"un-outer\" title=\"Black Goku\"><a href=\"/?p=profile&amp;id=48112\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Black Goku</a></span>... the changes were:<br>\r\n<br>\r\n- Added additional customization and timers.<br>\r\n- Added a flag for the players in case they want to have only a player with the skills.<br>\r\n- Fixed the Cape bug from the Asar patch (and the ones that triggered restricting the skills in the powerups).<br>\r\n<br>\r\nNotes of the original readme made by <span class=\"un-outer\" title=\"Ladida\"><span title=\"Ladida donated $6.01.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=4842\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Ladida</a></span>:<br>\r\n- Originally, the hi-jump was coded by <span class=\"un-outer\" title=\"Noobish Noobsicle\"><a href=\"/?p=profile&amp;id=4297\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Noobish Noobsicle</a></span> and I just tweaked it. but now its been coded it from scratch.<br>\r\n- Originally, the float was a Yoshi Flutter by <span class=\"un-outer\" title=\"scepile3\"><a href=\"/?p=profile&amp;id=2889\" style=\"color: #d91e00;\" class=\"un unavailable inactive\" rel=\"noopener\">scepile3</a></span>and I just edited it. but now its been coded it from scratch.<br>\r\n<br>\r\nCredit to me is optional.<br>\r\n<br>\r\nThis is my first ASM conversion, so any suggestions are welcome.<br>\r\n<br>\r\nSMW Styled Peach shown here belongs to <span class=\"un-outer\" title=\"LinkstormZ\"><a href=\"/?p=profile&amp;id=45312\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">LinkstormZ</a></span>.",
     "latest_version": "smwc-42483-1782085948",
     "install_kind": "uber_asm",
     "versions": [
@@ -1175,7 +1177,7 @@
       "sa-1",
       "save"
     ],
-    "description": "This is the modern Retry System that extends and improves the <a href=\"https://smwc.me/1657727\" rel=\"noopener\">original patch</a> by <span class=\"un-outer\" title=\"worldpeace\"><a href=\"/?p=profile&amp;id=1250\" style=\"color: var(--user-color-2);\" class=\"un unavailable inactive\" rel=\"noopener\">worldpeace</a></span>. Its base features are the same as the old patch, but there's a lot of new functionalities and customizations available, which make it an useful tool also for projects where a retry system is not needed. Additionally, being implemented as an UberASM project, it features much less hijacks than the original patch, making it compatible with more resources. UberASM Tool version 2.1 or higher is required.<br>\r\n<br>\r\nThe main features implemented are:<br>\r\n- Level respawn on death without going to the Overworld (with prompt or instant)<br>\r\n- Customizable Retry prompt appearance (box/bar/minimal)<br>\r\n- Multiple midways per level<br>\r\n- Automatic midways when entering a sublevel<br>\r\n- Customizable sprite status bar that replaces the vanilla one<br>\r\n- Death counter<br>\r\n- Integrated save system to retain checkpoints and other things in SRAM<br>\r\n- Title screen death fix<br>\r\n- Counterbreak (state reset when respawning or going to the Overworld)<br>\r\n- Miscellaneous bug fixes<br>\r\n<br>\r\nSee <a href=\"https://kkevinm.github.io/retry-system/\" rel=\"noopener nofollow\">Documentation</a> for more details.<br>\r\n<br>\r\nYou can check out the repository <a href=\"https://github.com/kkevinm/retry-system\" rel=\"noopener nofollow\">here</a>.<br>\r\n<br>\r\nYou can see the changelog <a href=\"https://kkevinm.github.io/retry-system/changelog.html\" rel=\"noopener nofollow\">here</a>.",
+    "description": "This is the modern Retry System that extends and improves the <a href=\"https://smwc.me/1657727\" rel=\"noopener\">original patch</a> by <span class=\"un-outer\" title=\"worldpeace\"><a href=\"/?p=profile&amp;id=1250\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">worldpeace</a></span>. Its base features are the same as the old patch, but there's a lot of new functionalities and customizations available, which make it an useful tool also for projects where a retry system is not needed. Additionally, being implemented as an UberASM project, it features much less hijacks than the original patch, making it compatible with more resources. UberASM Tool version 2.1 or higher is required.<br>\r\n<br>\r\nThe main features implemented are:<br>\r\n- Level respawn on death without going to the Overworld (with prompt or instant)<br>\r\n- Customizable Retry prompt appearance (box/bar/minimal)<br>\r\n- Multiple midways per level<br>\r\n- Automatic midways when entering a sublevel<br>\r\n- Customizable sprite status bar that replaces the vanilla one<br>\r\n- Death counter<br>\r\n- Integrated save system to retain checkpoints and other things in SRAM<br>\r\n- Title screen death fix<br>\r\n- Counterbreak (state reset when respawning or going to the Overworld)<br>\r\n- Miscellaneous bug fixes<br>\r\n<br>\r\nSee <a href=\"https://kkevinm.github.io/retry-system/\" rel=\"noopener nofollow\">Documentation</a> for more details.<br>\r\n<br>\r\nYou can check out the repository <a href=\"https://github.com/kkevinm/retry-system\" rel=\"noopener nofollow\">here</a>.<br>\r\n<br>\r\nYou can see the changelog <a href=\"https://kkevinm.github.io/retry-system/changelog.html\" rel=\"noopener nofollow\">here</a>.",
     "latest_version": "2.2.0",
     "install_kind": "uber_asm",
     "versions": [
@@ -1253,7 +1255,7 @@
       "save",
       "tile"
     ],
-    "description": "This handy UberASM gives you a couple different options for allowing you to save the game at any time on the overworld:<br>\r\n<br>\r\n- Autosave when you move on the overworld and when exiting a level.<br>\r\n- Bring up the save prompt with a configurable button.<br>\r\n- Save upon pressing a configurable button.<br>\r\n<br>\r\nIt'll also optionally display an icon to indicate the game has saved.<br>\r\n<br>\r\nThis has two small hijacks that enable the save icon to appear when using the save prompt and when the intro march finishes for consistency.<br>\r\n<br>\r\nInsert on all your overworld maps using *. Also, use <a href=\"https://smwc.me/w/327\" rel=\"noopener\">this tweak</a> to fix an edge case where the game will not autosave after clearing an event if both Mario doesn't move afterwards and the level is not a \"No-Auto-Move\" level. Also insert <a href=\"https://smwc.me/s/43119\" rel=\"noopener\">this patch</a> to fix a vanilla quirk that can prevent the save icon from displaying.<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: var(--user-color-2);\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
+    "description": "This handy UberASM gives you a couple different options for allowing you to save the game at any time on the overworld:<br>\r\n<br>\r\n- Autosave when you move on the overworld and when exiting a level.<br>\r\n- Bring up the save prompt with a configurable button.<br>\r\n- Save upon pressing a configurable button.<br>\r\n<br>\r\nIt'll also optionally display an icon to indicate the game has saved.<br>\r\n<br>\r\nThis has two small hijacks that enable the save icon to appear when using the save prompt and when the intro march finishes for consistency.<br>\r\n<br>\r\nInsert on all your overworld maps using *. Also, use <a href=\"https://smwc.me/w/327\" rel=\"noopener\">this tweak</a> to fix an edge case where the game will not autosave after clearing an event if both Mario doesn't move afterwards and the level is not a \"No-Auto-Move\" level. Also insert <a href=\"https://smwc.me/s/43119\" rel=\"noopener\">this patch</a> to fix a vanilla quirk that can prevent the save icon from displaying.<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
     "latest_version": "V1.0",
     "install_kind": "uber_asm",
     "versions": [
@@ -1614,7 +1616,7 @@
       "sa-1",
       "tile"
     ],
-    "description": "<span class=\"un-outer\" title=\"MellyMellouange\"><a href=\"/?p=profile&amp;id=565\" style=\"color: var(--user-color-2);\" class=\"un\" rel=\"noopener\">MellyMellouange</a></span>'s old Wing Cap sprite, cleaned up, optimized, made LM3 compatible, bugfixed and converted to UberASM by <span class=\"un-outer\" title=\"Arinsu\"><span title=\"Arinsu donated $6.00.\" class=\"icon icon-donor\"></span><span title=\"Team Leader\" class=\"icon icon-leader\"></span><a href=\"/?p=profile&amp;id=17672\" style=\"color: #fdadf4;\" class=\"un\" rel=\"noopener\">Arinsu</a></span>. <br>\r\n<br>\r\nGives the player the ability to fly: also includes an optional spinjump drill down and glide ability.",
+    "description": "<span class=\"un-outer\" title=\"MellyMellouange\"><a href=\"/?p=profile&amp;id=565\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">MellyMellouange</a></span>'s old Wing Cap sprite, cleaned up, optimized, made LM3 compatible, bugfixed and converted to UberASM by <span class=\"un-outer\" title=\"Arinsu\"><span title=\"Arinsu donated $6.00.\" class=\"icon icon-donor\"></span><span title=\"Team Leader\" class=\"icon icon-leader\"></span><a href=\"/?p=profile&amp;id=17672\" style=\"color: #b543f1;\" title=\"Jollyrinsu\" class=\"un\" rel=\"noopener\">Arinsu</a></span>. <br>\r\n<br>\r\nGives the player the ability to fly: also includes an optional spinjump drill down and glide ability.",
     "latest_version": "1.1.1",
     "install_kind": "uber_asm",
     "versions": [
@@ -1648,7 +1650,7 @@
       "sa-1",
       "spotlight"
     ],
-    "description": "This UberASM changes the spotlight sprite so instead of lighting up the area under it, it instead reveals layer 1 under it. Based on <a href=\"https://www.youtube.com/watch?v=kEXjCsuUnt0\" rel=\"noopener nofollow\">this level</a> from my hack, MYSQ.<br>\r\n<br>\r\nNote that this requires a small hijack to fix a visual bug that would occur on SA-1.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"ILoveSMW\"><a href=\"/?p=profile&amp;id=71290\" style=\"color: var(--user-color-3);\" class=\"un unavailable inactive\" rel=\"noopener\">ILoveSMW</a></span>.",
+    "description": "This UberASM changes the spotlight sprite so instead of lighting up the area under it, it instead reveals layer 1 under it. Based on <a href=\"https://www.youtube.com/watch?v=kEXjCsuUnt0\" rel=\"noopener nofollow\">this level</a> from my hack, MYSQ.<br>\r\n<br>\r\nNote that this requires a small hijack to fix a visual bug that would occur on SA-1.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"ILoveSMW\"><a href=\"/?p=profile&amp;id=71290\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">ILoveSMW</a></span>.",
     "latest_version": "smwc-41600-1773623195",
     "install_kind": "uber_asm",
     "versions": [
@@ -1756,7 +1758,7 @@
       "teleport",
       "yoshi"
     ],
-    "description": "This code will make the player get immediately teleported to the Yoshi wings stage when riding Yoshi. Might be best used with <a href=\"https://smwc.me/s/39698\" rel=\"noopener\">this patch</a>.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Knight of Time\"><a href=\"/?p=profile&amp;id=146\" style=\"color: var(--user-color-2);\" class=\"un\" rel=\"noopener\">Knight of Time</a></span>.",
+    "description": "This code will make the player get immediately teleported to the Yoshi wings stage when riding Yoshi. Might be best used with <a href=\"https://smwc.me/s/39698\" rel=\"noopener\">this patch</a>.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Knight of Time\"><a href=\"/?p=profile&amp;id=146\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Knight of Time</a></span>.",
     "latest_version": "V1.0.1",
     "install_kind": "uber_asm",
     "versions": [

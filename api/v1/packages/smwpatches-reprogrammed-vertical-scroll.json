@@ -1,0 +1,36 @@
+{
+  "name": "smwpatches-reprogrammed-vertical-scroll",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 43884,
+  "title": "Reprogrammed Vertical Scroll",
+  "authors": [
+    "Blind Devil"
+  ],
+  "tags": [
+    "camera",
+    "lorom",
+    "sa-1",
+    "screen scrolling",
+    "scrolling"
+  ],
+  "description": "This patch rewrites SMW's vertical scrolling code to make it move smoother, also allowing the player to pan the camera up or down when looking up or ducking if this behavior is set.<br>\r\n<br>\r\nIncludes defines to enable/disable free vertical scrolling (a.k.a. <a href=\"https://smwc.me/w/179\" rel=\"noopener\">This tweak</a>), configure camera panning speeds, and configure camera moving range areas.",
+  "latest_version": "v1.2.1",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 43884,
+      "title": "Reprogrammed Vertical Scroll",
+      "version": "v1.2.1",
+      "upstream_time": 1796138297,
+      "download_url": "https://dl.smwcentral.net/43884/VScrollReprogrammed-v1.2.1.zip",
+      "filename": "VScrollReprogrammed-v1.2.1.zip",
+      "size": 3782,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

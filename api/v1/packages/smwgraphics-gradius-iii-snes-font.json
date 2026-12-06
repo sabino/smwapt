@@ -1,0 +1,31 @@
+{
+  "name": "smwgraphics-gradius-iii-snes-font",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 43109,
+  "title": "Gradius III (SNES) - Font",
+  "authors": [
+    "15Tails"
+  ],
+  "tags": [
+    "2bpp",
+    "sans serif"
+  ],
+  "description": "Font used in Gradius III for Super Nintendo. <br>\r\n<br>\r\nUses custom palette.<br>\r\n<br>\r\nNOTE: Much like the Previous Parodius Non-sense Fantasy Font Port I done. the Palettes will need to be Tweaked a bit for use in OW",
+  "latest_version": "smwc-43109-1796174006",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 43109,
+      "title": "Gradius III (SNES) - Font",
+      "version": "smwc-43109-1796174006",
+      "upstream_time": 1796174006,
+      "download_url": "https://dl.smwcentral.net/43109/Gradius3Font.zip",
+      "filename": "Gradius3Font.zip",
+      "size": 2085,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

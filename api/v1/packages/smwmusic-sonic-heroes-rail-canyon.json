@@ -1,0 +1,36 @@
+{
+  "name": "smwmusic-sonic-heroes-rail-canyon",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42715,
+  "title": "Sonic Heroes - Rail Canyon",
+  "authors": [
+    "Switch-E-Roo"
+  ],
+  "tags": [
+    "athletic",
+    "chase",
+    "desert",
+    "industrial",
+    "sky"
+  ],
+  "description": "A high-octane song for an intense, death-defying, rail-infested level!<br>\r\n<br>\r\nWorks best with desert-themed, industrial-themed, and even certain sky-themed levels. It also works quite well with chase-centric levels.<br>\r\n<br>\r\n<b>NOTE:</b> This song be set to the original E Minor as well as Shadow Generations' version that's in B Minor. Just set the value at the very top of the file from \"0\" to \"1\".",
+  "latest_version": "smwc-42715-1796138864",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42715,
+      "title": "Sonic Heroes - Rail Canyon",
+      "version": "smwc-42715-1796138864",
+      "upstream_time": 1796138864,
+      "download_url": "https://dl.smwcentral.net/42715/RailCanyonZone.zip",
+      "filename": "RailCanyonZone.zip",
+      "size": 134154,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

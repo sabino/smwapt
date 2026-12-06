@@ -1,0 +1,35 @@
+{
+  "name": "smwpatches-toggle-debug-codes-with-flags",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 43564,
+  "title": "Toggle Debug Codes with Flags",
+  "authors": [
+    "Arinsu"
+  ],
+  "tags": [
+    "cheat",
+    "debug",
+    "lorom",
+    "sa-1"
+  ],
+  "description": "Allows you to have a RAM flag with individual toggles for eight debug/cheat codes, namely:<br>\r\n<ul><li>Flipping between powerups.</li>\n<li>Infinite star power.</li>\n<li>Frame advancing or slowdown when paused.</li>\n<li>Free roaming in levels.</li>\n<li>Beat a level with Start+Select.</li>\n<li>Flipping between Yoshi colors in the overworld.</li>\n<li>Free roaming in the overworld.</li>\n<li>Make Yoshi's house tile act like a Star Road when pressing Select.</li></ul><br>\r\n<br>\r\nUseful for testing, or to hide certain rewards.",
+  "latest_version": "1.0.1",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 43564,
+      "title": "Toggle Debug Codes with Flags",
+      "version": "1.0.1",
+      "upstream_time": 1796311287,
+      "download_url": "https://dl.smwcentral.net/43564/Debug%20Flag%20Toggle.zip",
+      "filename": "Debug Flag Toggle.zip",
+      "size": 1783,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

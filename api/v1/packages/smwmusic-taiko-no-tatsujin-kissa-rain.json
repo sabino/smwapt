@@ -1,0 +1,44 @@
+{
+  "name": "smwmusic-taiko-no-tatsujin-kissa-rain",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42955,
+  "title": "Taiko no Tatsujin - KISSA Rain",
+  "authors": [
+    "bebn legg"
+  ],
+  "tags": [
+    "abstract",
+    "ambient",
+    "bonus",
+    "carnival",
+    "ghost house",
+    "ice",
+    "jungle",
+    "mountain",
+    "night",
+    "ruins",
+    "sewer",
+    "town",
+    "urban"
+  ],
+  "description": "A calm and quirky song from the Taiko no Tatsujin series. If the title's anything to go by, it's for drinking tea in the rain!<br>\r\n<br>\r\nI took some liberties with the instrumentation to make it work with SMW instruments. It took a while to land on this instrumentation.",
+  "latest_version": "smwc-42955-1796067704",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42955,
+      "title": "Taiko no Tatsujin - KISSA Rain",
+      "version": "smwc-42955-1796067704",
+      "upstream_time": 1796067704,
+      "download_url": "https://dl.smwcentral.net/42955/kissame.zip",
+      "filename": "kissame.zip",
+      "size": 35235,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

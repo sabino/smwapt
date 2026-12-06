@@ -1,0 +1,42 @@
+{
+  "name": "smwmusic-trisha-everytime-you-want",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42953,
+  "title": "Trisha - Everytime You Want",
+  "authors": [
+    "bebn legg"
+  ],
+  "tags": [
+    "abstract",
+    "athletic",
+    "bonus",
+    "carnival",
+    "credits",
+    "cutscene",
+    "sky",
+    "title",
+    "town",
+    "upbeat",
+    "urban"
+  ],
+  "description": "A catchy Eurobeat song from 1990 that's quite special to me. Includes both the Mix Version (which is much longer) and the Radio Version (which is shorter).<br>\r\n<br>\r\nThe listed duration and insert size are for the Radio Version. For the mix version, the insert size is 0x163B bytes, and the duration is 4:28.<br>\r\n<br>\r\nA dream is all the things we gonna live!",
+  "latest_version": "smwc-42953-1796068399",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42953,
+      "title": "Trisha - Everytime You Want",
+      "version": "smwc-42953-1796068399",
+      "upstream_time": 1796068399,
+      "download_url": "https://dl.smwcentral.net/42953/etyw.zip",
+      "filename": "etyw.zip",
+      "size": 71290,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "smwmusic-touhou-hakujinki-white-names-spoiled-past-recollections-of-gravel-and-dust-vanishing-memories",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42959,
+  "title": "Touhou Hakujinki ~ White Names Spoiled Past - Recollections of Gravel and Dust ~ Vanishing memories",
+  "authors": [
+    "bebn legg"
+  ],
+  "tags": [
+    "abstract",
+    "athletic",
+    "boss",
+    "castle",
+    "final",
+    "night",
+    "tense",
+    "upbeat"
+  ],
+  "description": "The stage 3 boss theme from White Names Spoiled Past, a Touhou fangame.<br>\r\n<br>\r\nIt's tense and builds up to a very energetic climax. It has that final boss vibe, with a sort of uncertain vibe fitting with the game's plot.",
+  "latest_version": "smwc-42959-1796066212",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42959,
+      "title": "Touhou Hakujinki ~ White Names Spoiled Past - Recollections of Gravel and Dust ~ Vanishing memories",
+      "version": "smwc-42959-1796066212",
+      "upstream_time": 1796066212,
+      "download_url": "https://dl.smwcentral.net/42959/rogad.zip",
+      "filename": "rogad.zip",
+      "size": 36870,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

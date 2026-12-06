@@ -1,0 +1,37 @@
+{
+  "name": "smwpatches-optimized-volcano-lotus-gfx-routine-pokey-tweaker-palette-dependence",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 43855,
+  "title": "Optimized Volcano Lotus GFX Routine & Pokey Tweaker Palette Dependence",
+  "authors": [
+    "DrAnas"
+  ],
+  "tags": [
+    "lotus",
+    "oam",
+    "pokey",
+    "sprite",
+    "sprite palette",
+    "volcano lotus"
+  ],
+  "description": "This simple patch optimizes the volcano lotus's GFX routine for both space and speed! As a small bonus, you can now change the palette for its bud directly with Tweaker and the tip's priority will be consistent with the bud! You could consider this a bugfix for the volcano lotus, as in vanilla SMW, its tip will go <i>in front of</i> FG where most sprites will otherwise go <i>behind</i> it, which is just plain inconsistent.<br>\r\n<br>\r\nYou can also change the pokey's palette normally via Tweaker, which makes more sense considering how the pokey segment on Yoshi's tongue technically <i>does</i> use the Tweaker palette, which would otherwise be inconsistent also.<br>\r\n<br>\r\n<b>Zero freespace required</b>, as the remaining space from optimizing the lotus's GFX code is used to setup the pokey's palette properly.",
+  "latest_version": "V1.0.1",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 43855,
+      "title": "Optimized Volcano Lotus GFX Routine & Pokey Tweaker Palette Dependence",
+      "version": "V1.0.1",
+      "upstream_time": 1796520015,
+      "download_url": "https://dl.smwcentral.net/43855/optimized_lotus_gfx_and_pokey_tweaker_pal.zip",
+      "filename": "optimized_lotus_gfx_and_pokey_tweaker_pal.zip",
+      "size": 2164,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}
