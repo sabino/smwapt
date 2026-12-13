@@ -1,0 +1,40 @@
+{
+  "name": "smwpatches-upside-down-thwomp-thwimp",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 43084,
+  "title": "Upside-Down Thwomp & Thwimp",
+  "authors": [
+    "DrAnas",
+    "Moltz",
+    "RussianMan"
+  ],
+  "tags": [
+    "lorom",
+    "reverse gravity",
+    "sa-1",
+    "sprites",
+    "thwimp",
+    "thwomp",
+    "upside-down"
+  ],
+  "description": "This patch makes the vanilla thwomp & thwimp upside-down with the extra bit set to 0x1, complete with basic reverse gravity! Requires PIXI for this functionality to work, and automatically comes with RussianMan's thwomp ceiling interaction & Moltz's thwomp landing smoke patches!",
+  "latest_version": "V1.0.1",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 43084,
+      "title": "Upside-Down Thwomp & Thwimp",
+      "version": "V1.0.1",
+      "upstream_time": 1796938532,
+      "download_url": "https://dl.smwcentral.net/43084/upside_down_thwomp_and_thwimp.zip",
+      "filename": "upside_down_thwomp_and_thwimp.zip",
+      "size": 7635,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

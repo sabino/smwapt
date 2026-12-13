@@ -1,0 +1,34 @@
+{
+  "name": "smwmusic-farm-heroes-saga-in-game-levels",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42926,
+  "title": "Farm Heroes Saga - In-Game Levels",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "calm",
+    "grassland",
+    "overworld"
+  ],
+  "description": "Fields music heard throughout each mainline level in Farm Heroes Saga.",
+  "latest_version": "smwc-42926-1796996258",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42926,
+      "title": "Farm Heroes Saga - In-Game Levels",
+      "version": "smwc-42926-1796996258",
+      "upstream_time": 1796996258,
+      "download_url": "https://dl.smwcentral.net/42926/Farm%20Heroes%20Saga%20-%20In-Game%20Levels.zip",
+      "filename": "Farm Heroes Saga - In-Game Levels.zip",
+      "size": 68779,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

@@ -176,32 +176,30 @@
     ]
   },
   {
-    "name": "smwpatches-better-random-number-generator",
+    "name": "smwpatches-black-background-in-overworld-transitions",
     "aliases": [],
     "section": "smwpatches",
-    "upstream_id": 41249,
-    "title": "Better Random Number Generator",
+    "upstream_id": 42733,
+    "title": "Black Background in Overworld Transitions",
     "authors": [
-      "wiiqwertyuiop"
+      "spooonsss"
     ],
     "tags": [
       "lorom",
-      "random",
-      "rng",
       "sa-1"
     ],
-    "description": "This patch will replace SMW's RNG with a faster, shorter, and more random number generator. It will also let you use $148B and $148C as freeram. Requires no freespace.<br>\r\n<br>\r\nNote: <a href=\"https://smwc.me/1648667\" rel=\"noopener\">Here are some optional routines that let you do a few advanced things with the RNG function</a>.",
-    "latest_version": "V1.3.1",
+    "description": "Makes the background black when moving between overworld main-/sub- maps. Useful if you have a background HDMA and some transparency in layer 2.<br>\r\n<br>\r\n<a href=\"https://www.smwcentral.net/?p=tweaks&a=details&id=39\" rel=\"noopener\">HDMA Break Fix</a> is suggested.",
+    "latest_version": "V1.0",
     "install_kind": "asar_patch",
     "versions": [
       {
-        "upstream_id": 41249,
-        "title": "Better Random Number Generator",
-        "version": "V1.3.1",
-        "upstream_time": 1778633797,
-        "download_url": "https://dl.smwcentral.net/41249/RNG_3_1_1.zip",
-        "filename": "RNG_3_1_1.zip",
-        "size": 3011,
+        "upstream_id": 42733,
+        "title": "Black Background in Overworld Transitions",
+        "version": "V1.0",
+        "upstream_time": 1796657461,
+        "download_url": "https://dl.smwcentral.net/42733/black_bg_ow_transitions.zip",
+        "filename": "black_bg_ow_transitions.zip",
+        "size": 866,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -245,6 +243,43 @@
     ]
   },
   {
+    "name": "smwpatches-brown-swinging-platform-optimization",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 43555,
+    "title": "Brown Swinging Platform Optimization",
+    "authors": [
+      "flips_bad"
+    ],
+    "tags": [
+      "lorom",
+      "oam",
+      "optimize",
+      "platform",
+      "sa-1",
+      "sprite"
+    ],
+    "description": "This is a patch that optimizes the brown swinging platform (sprite 5F). This should help reduce slowdown in levels that use them. <br>\r\n<br>\r\nThere are two options in the patch which further optimize performance, but they are off by default due to very slightly changing the platform's vanilla behavior. With them off, the sprite's behavior is completely identical to vanilla. More information on those options is in the readme and the patch itself. One of the options uses a single byte of freeram if on.<br>\r\n<br>\r\nThis uses up a very small chunk of freecode, but also frees up a handful of bytes in bank 01. It also frees up 4 bytes of ram which are used only by this platform and Iggy/Larry koopa, so they can be used in any level that doesn't involve those fights.<br>\r\n<br>\r\nThis is a hybrid patch so it technically works with SA-1, but there's little point since the time saved is almost completely insignificant on an SA-1 rom. The effect is much more significant with a lorom hack.<br>\r\n<br>\r\nBased on the <a href=\"https://www.smwcentral.net/?p=section&a=details&id=3666\" rel=\"noopener\">disassembly by imamelia</a>.<br>\r\n<br>\r\nUpdate:<br>\r\nPer a request, I've added an option to make the platform get its palette from $15F6,x instead of being hard-coded to use palette 8. If you use this setting, you can easily modify the sprite's palette using Tweaker.<br>\r\n<br>\r\nI also added an option that fixes the swinging platform's pattern when in the castle tileset, adapted from <a href=\"https://www.smwcentral.net/?p=section&a=details&id=43200\" rel=\"noopener\">koopster's patch</a> that does this for all applicable platforms, as consolation for the fact that the two patches are incompatible. This requires the modified GFX file that is included with the patch, but that file isn't necessary if this setting is off.",
+    "latest_version": "1.1",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 43555,
+        "title": "Brown Swinging Platform Optimization",
+        "version": "1.1",
+        "upstream_time": 1796837213,
+        "download_url": "https://dl.smwcentral.net/43555/5F_optimized.zip",
+        "filename": "5F_optimized.zip",
+        "size": 16357,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
     "name": "smwpatches-castle-platform-pattern-adjuster",
     "aliases": [],
     "section": "smwpatches",
@@ -270,6 +305,42 @@
         "download_url": "https://dl.smwcentral.net/43200/castle_platform_pattern.zip",
         "filename": "castle_platform_pattern.zip",
         "size": 3634,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
+    "name": "smwpatches-directional-quake",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 43095,
+    "title": "Directional Quake",
+    "authors": [
+      "HammerBrother"
+    ],
+    "tags": [
+      "earthquake",
+      "lorom",
+      "sa-1",
+      "shake",
+      "shaking effect"
+    ],
+    "description": "This patch adds a second dimension of shaking the level (rather than straight up and down) as well as shaking at random positions when you set $1887.<br>\r\n<br>\r\nNote that there may be some small garbage tiles if the screen goes beyond the left edge of the level. Not much of a problem unless you make it displace further left and right and move the screen up and down while past the left edge of the level (which causes more garbage tiles appearing WITHIN the level). Since in the original SMW, garbage tiles appear at the top of the level.",
+    "latest_version": "2.0.2",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 43095,
+        "title": "Directional Quake",
+        "version": "2.0.2",
+        "upstream_time": 1796607973,
+        "download_url": "https://dl.smwcentral.net/43095/SMW_DirectionalQauke_v2_0_2.zip",
+        "filename": "SMW_DirectionalQauke_v2_0_2.zip",
+        "size": 71153,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -350,43 +421,10 @@
     ]
   },
   {
-    "name": "smwpatches-dry-bones-and-bony-beetle-suboffscreen-fix",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 42569,
-    "title": "Dry Bones and Bony Beetle SubOffScreen Fix",
-    "authors": [
-      "HammerBrother"
-    ],
-    "tags": [
-      "lorom",
-      "sa-1"
-    ],
-    "description": "Fixes an oversight that caused Dry Bones and Bony Beetle to not despawn offscreen if they're in their crumbled state, until they revive. This is because such subroutine is only called in their \"normal\" state.",
-    "latest_version": "V1.0.1",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 42569,
-        "title": "Dry Bones and Bony Beetle SubOffScreen Fix",
-        "version": "V1.0.1",
-        "upstream_time": 1782681050,
-        "download_url": "https://dl.smwcentral.net/42569/DryBonesBonyBeetleOffScrnFix.zip",
-        "filename": "DryBonesBonyBeetleOffScrnFix.zip",
-        "size": 1862,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
     "name": "smwpatches-enemy-credit-sprite-changer-with-graphical-fix",
     "aliases": [],
     "section": "smwpatches",
-    "upstream_id": 42372,
+    "upstream_id": 42672,
     "title": "Enemy Credit Sprite Changer (With Graphical Fix)",
     "authors": [
       "Hamtaro126"
@@ -397,17 +435,17 @@
       "sa-1"
     ],
     "description": "Added a bit more documentation, Thank <span class=\"un-outer\" title=\"lx5\"><a href=\"/?p=profile&amp;id=12344\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">lx5</a></span> for that.<br>\r\n<br>\r\nDo you want to change some of the original ending's enemy sprite data without fuss? This should be the patch for the job, Included is a oversight fix regarding palette and tile data in the original enemy ending data.<br>\r\n<br>\r\nEnjoy.",
-    "latest_version": "0.031",
+    "latest_version": "0.04",
     "install_kind": "asar_patch",
     "versions": [
       {
-        "upstream_id": 42372,
+        "upstream_id": 42672,
         "title": "Enemy Credit Sprite Changer (With Graphical Fix)",
-        "version": "0.031",
-        "upstream_time": 1782670695,
-        "download_url": "https://dl.smwcentral.net/42372/endsprfix%200.031.zip",
-        "filename": "endsprfix 0.031.zip",
-        "size": 5506,
+        "version": "0.04",
+        "upstream_time": 1796588449,
+        "download_url": "https://dl.smwcentral.net/42672/endsprfix%200.04.zip",
+        "filename": "endsprfix 0.04.zip",
+        "size": 5979,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -445,42 +483,6 @@
         "download_url": "https://dl.smwcentral.net/43246/OW%20Tile%20Sounds%20v1.1.1.zip",
         "filename": "OW Tile Sounds v1.1.1.zip",
         "size": 966,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
-    "name": "smwpatches-fade-in-pack",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 42701,
-    "title": "Fade-in Pack",
-    "authors": [
-      "MarioE"
-    ],
-    "tags": [
-      "fadein",
-      "hdma",
-      "lorom",
-      "sa-1",
-      "window"
-    ],
-    "description": "These two patches change the game's default mosaic fade-in to either a circle that zooms into or out from the player or a \"horizontally convex\" shape that zooms into or out from the center of the screen.<br>\r\n<br>\r\nMod Note: If you happen to be using HDMA that messes with the layer 1 X/Y position ($210D-$210E), the shape fade, and you're <i>not</i> using the SA-1 patch, the HDMA will mess with random scanlines of the fade effect. This is minor and likely won't affect most SMW hacks, but will be mentioned here in the rare case it comes up.",
-    "latest_version": "V1.1.1",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 42701,
-        "title": "Fade-in Pack",
-        "version": "V1.1.1",
-        "upstream_time": 1784243152,
-        "download_url": "https://dl.smwcentral.net/42701/fadein_v1.1.1.zip",
-        "filename": "fadein_v1.1.1.zip",
-        "size": 60333,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -592,42 +594,6 @@
     ]
   },
   {
-    "name": "smwpatches-free-roaming-overworld",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 42743,
-    "title": "Free Roaming Overworld",
-    "authors": [
-      "TheBiob"
-    ],
-    "tags": [
-      "free",
-      "lorom",
-      "movement",
-      "overworld",
-      "sa-1"
-    ],
-    "description": "This patch will allow the player to move freely on the overworld originally inspired by the Super Mario 3D world overworld.<br>\r\n<br>\r\nI made this patch about 5-6 months ago and since someone requested it I decided to actually upload this.<br>\r\n<br>\r\nNote that layer 1 path tiles (Including warp tiles) are removed. Use pipes and stars to warp between maps.<br>\r\nAlso note that star warps need to have a level other than 0 or they won't work. (Yes that's intentional)<br>\r\n<br>\r\nUpdate:<br>\r\n- Fixed save prompts<br>\r\n- Fixed issues with second player<br>\r\n<br>\r\n(Requested by <span class=\"un-outer\" title=\"TrashCan64\"><a href=\"/?p=profile&amp;id=29268\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">TrashCan64</a></span>)",
-    "latest_version": "V1.0.1",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 42743,
-        "title": "Free Roaming Overworld",
-        "version": "V1.0.1",
-        "upstream_time": 1785188426,
-        "download_url": "https://dl.smwcentral.net/42743/FreeOWV1.0.1.zip",
-        "filename": "FreeOWV1.0.1.zip",
-        "size": 5237,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
     "name": "smwpatches-kirby-styled-running",
     "aliases": [],
     "section": "smwpatches",
@@ -663,77 +629,33 @@
     ]
   },
   {
-    "name": "smwpatches-koopaling-palette-changer",
+    "name": "smwpatches-koopa-goomba-buzzy-beetle-spiny-and-bob-omb-sprites-0-to",
     "aliases": [],
     "section": "smwpatches",
-    "upstream_id": 42405,
-    "title": "Koopaling Palette Changer",
+    "upstream_id": 43174,
+    "title": "Koopa, Goomba, Buzzy Beetle, Spiny and Bob-omb (Sprites 0 to 13) Speed Modifier",
     "authors": [
-      "Moltz"
+      "Arinsu"
     ],
     "tags": [
-      "iggy koopa",
-      "koopalings",
-      "larry koopa",
-      "lemmy koopa",
+      "enemy",
       "lorom",
-      "luwdig von koopa",
-      "morton koopa jr",
-      "palette",
-      "roy koopa",
       "sa-1",
-      "wendy o koopa"
+      "speed",
+      "sprites"
     ],
-    "description": "This patch allows the user to easily change the palette all seven Koopalings use.<br>\r\n<br>\r\nCredit is not required.",
-    "latest_version": "V1.1",
+    "description": "Allows you to modify the speed of vanilla sprites 0 to 13 individually. Namely, you can set the speed for:<br>\r\n<ul><li>Shell-less Koopas</li>\n<li>Koopas</li>\n<li>Para-Koopas</li>\n<li>Goombas</li>\n<li>Bouncing Goombas</li>\n<li>Bob-ombs</li>\n<li>Spinies</li>\n<li>Buzzy Beetles</li></ul><br>\r\nThis is as opposed to the vanilla game, where you can only set two speeds.<br>\r\n<br>\r\nYou can do this two ways:<br>\r\n<ul><li>With a fixed table, in which every sprite gets their own speed.</li>\n<li>With extra bytes. This allows individual sprites of the same type to have their own speeds. This requires PIXI to work.</li></ul>",
+    "latest_version": "1.0.1",
     "install_kind": "asar_patch",
     "versions": [
       {
-        "upstream_id": 42405,
-        "title": "Koopaling Palette Changer",
-        "version": "V1.1",
-        "upstream_time": 1782747899,
-        "download_url": "https://dl.smwcentral.net/42405/SMW%20Koopaling%20Palette%20Changer%20Patch%20V1.1.zip",
-        "filename": "SMW Koopaling Palette Changer Patch V1.1.zip",
-        "size": 2407,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
-    "name": "smwpatches-limited-yoshi-flying",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 42608,
-    "title": "Limited Yoshi Flying",
-    "authors": [
-      "SkywinDragoon"
-    ],
-    "tags": [
-      "abilities",
-      "flight",
-      "fly",
-      "limit",
-      "lorom",
-      "sa-1",
-      "yoshi"
-    ],
-    "description": "This patch will prevent yoshi with blue shell from flying forever and ever.<br>\r\n<br>\r\nlimitation of flight is configurable.<br>\r\n<br>\r\nfixed bugs and with SA-1 support.",
-    "latest_version": "smwc-42608-1782629978",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 42608,
-        "title": "Limited Yoshi Flying",
-        "version": "smwc-42608-1782629978",
-        "upstream_time": 1782629978,
-        "download_url": "https://dl.smwcentral.net/42608/LYF.zip",
-        "filename": "LYF.zip",
-        "size": 882,
+        "upstream_id": 43174,
+        "title": "Koopa, Goomba, Buzzy Beetle, Spiny and Bob-omb (Sprites 0 to 13) Speed Modifier",
+        "version": "1.0.1",
+        "upstream_time": 1797092944,
+        "download_url": "https://dl.smwcentral.net/43174/Sprites%200%20to%2013%20Speed%20Modifier.zip",
+        "filename": "Sprites 0 to 13 Speed Modifier.zip",
+        "size": 2487,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -944,7 +866,7 @@
       "lorom",
       "sa-1"
     ],
-    "description": "Ever want to use SMW's castle destruction cutscenes or credits, but didn't want to have Mario fight a boss to trigger them? Or you wanted more bosses that trigger the secret exit? This patch enables both of those. With this, you can trigger the vanilla cutscenes from any exit and have up to 128 levels that trigger a secret exit when defeating a boss.<br>\r\n<br>\r\nCredit not required, but appreciated!<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
+    "description": "Ever want to use SMW's castle destruction cutscenes or credits, but didn't want to have Mario fight a boss to trigger them? Or you wanted more bosses that trigger the secret exit? This patch enables both of those. With this, you can trigger the vanilla cutscenes from any exit and have up to 128 levels that trigger a secret exit when defeating a boss.<br>\r\n<br>\r\nCredit not required, but appreciated!<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #219431;\" title=\"Felix Navidad\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
     "latest_version": "V1.0",
     "install_kind": "asar_patch",
     "versions": [
@@ -965,34 +887,33 @@
     ]
   },
   {
-    "name": "smwpatches-morton-roy-ludwig-tilemap-editor",
+    "name": "smwpatches-optimized-finishoamwrite",
     "aliases": [],
     "section": "smwpatches",
-    "upstream_id": 42384,
-    "title": "Morton, Roy & Ludwig Tilemap Editor",
+    "upstream_id": 43877,
+    "title": "Optimized 'FinishOAMWrite'",
     "authors": [
-      "Moltz"
+      "Akaginite"
     ],
     "tags": [
       "lorom",
-      "ludwig",
-      "mode7",
-      "morton",
-      "roy",
-      "sa-1"
+      "oam",
+      "optimization",
+      "sa-1",
+      "sprite"
     ],
-    "description": "This patch provides users an easy way to edit and remap Super Mario World's Morton, Roy and Ludwig's tilemap per pose, a troublesome endeavor normally due to theirs being rendered in Mode 7.<br>\r\n<br>\r\nIt also comes with two extra options that can be toggled on if the user wishes so:<br>\r\n1. The means to repurpose one of Ludwig's unused poses into a potential fourth shell pose.<br>\r\n2. An optional hijack that makes Morton & Roy switch poses when landing on the ground for their earthquake attack (requires freespace!).<br>\r\n<br>\r\nCredit's not necessary, but very much appreciated.",
-    "latest_version": "1.11",
+    "description": "For some reason, nobody's ever made a patch to optimize the original 'FinishOAMWrite' at $01B7BB, despite a significantly more optimized version of it by <span class=\"un-outer\" title=\"Akaginite\"><a href=\"/?p=profile&amp;id=8691\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Akaginite</a></span> being included with PIXI, so I, <span class=\"un-outer\" title=\"DrAnas\"><a href=\"/?p=profile&amp;id=25222\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">DrAnas</a></span>, decided to simply port the code in patch form here!<br>\r\n<br>\r\nI quickly tested it in a vanilla ROM and saw no major issues, but noticed a far better performance, particular in the area in 'Groovy' where there's two volcano lotuses and four pokeys, all 5 tiles long with Yoshi on-screen. Of course, this will alleviate a lot of the slowdown from 'No More Sprite Tile Limits' constantly scanning for free OAM slots. However, I would recommend FastROM for possibly better perf as well!<br>\r\n<br>\r\nPlease don't credit me for this patch, but credit <span class=\"un-outer\" title=\"Akaginite\"><a href=\"/?p=profile&amp;id=8691\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Akaginite</a></span> instead as they're responsible for the original optimized code; I simply commented whatever I could understand.",
+    "latest_version": "V1.0.2",
     "install_kind": "asar_patch",
     "versions": [
       {
-        "upstream_id": 42384,
-        "title": "Morton, Roy & Ludwig Tilemap Editor",
-        "version": "1.11",
-        "upstream_time": 1782772581,
-        "download_url": "https://dl.smwcentral.net/42384/MortonRoyLudwigTilemap%20Editor%201.11.zip",
-        "filename": "MortonRoyLudwigTilemap Editor 1.11.zip",
-        "size": 82105,
+        "upstream_id": 43877,
+        "title": "Optimized 'FinishOAMWrite'",
+        "version": "V1.0.2",
+        "upstream_time": 1796844390,
+        "download_url": "https://dl.smwcentral.net/43877/optimized_finish_oam_write.zip",
+        "filename": "optimized_finish_oam_write.zip",
+        "size": 1858,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -1100,6 +1021,41 @@
         "download_url": "https://dl.smwcentral.net/43338/Pipe%20in%20Boundary%20Fix.zip",
         "filename": "Pipe in Boundary Fix.zip",
         "size": 571,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
+    "name": "smwpatches-pipe-lakitu-tweaker-dependence-customizable-priority",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 43857,
+    "title": "Pipe Lakitu Tweaker Dependence & Customizable Priority",
+    "authors": [
+      "DrAnas"
+    ],
+    "tags": [
+      "lakitu",
+      "oam",
+      "pipe lakitu",
+      "sprite"
+    ],
+    "description": "This patch rewrites part of the pipe Lakitu's GFX routine to allow you to change the palette via Tweaker/$15F6,x & also customize his priority against normal FG... with <b>zero freespace!</b>",
+    "latest_version": "V1.0",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 43857,
+        "title": "Pipe Lakitu Tweaker Dependence & Customizable Priority",
+        "version": "V1.0",
+        "upstream_time": 1796586420,
+        "download_url": "https://dl.smwcentral.net/43857/pipe_lakitu_tweaker_dependence.zip",
+        "filename": "pipe_lakitu_tweaker_dependence.zip",
+        "size": 1438,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -1221,43 +1177,6 @@
     ]
   },
   {
-    "name": "smwpatches-replace-cape-with-raccoon",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 41197,
-    "title": "Replace Cape With Raccoon",
-    "authors": [
-      "Blargg",
-      "Neosz"
-    ],
-    "tags": [
-      "lorom",
-      "raccoon",
-      "sa-1",
-      "smb3",
-      "super leaf"
-    ],
-    "description": "An old patch which replaces Cape Mario for the Raccoon Power-Up through a collection of hex edits and a hijack. <br>\r\n<br>\r\nNow properly documented for user-friendlyness' sake, and with fixes to various SFX and visual oversights present in the original version.<br>\r\n<br>\r\nCredit to Blargg if used.",
-    "latest_version": "V1.2",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 41197,
-        "title": "Replace Cape With Raccoon",
-        "version": "V1.2",
-        "upstream_time": 1780345589,
-        "download_url": "https://dl.smwcentral.net/41197/Replace%20Cape%20with%20Raccoon%20Patch.zip",
-        "filename": "Replace Cape with Raccoon Patch.zip",
-        "size": 32303,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
     "name": "smwpatches-reprogrammed-vertical-scroll",
     "aliases": [],
     "section": "smwpatches",
@@ -1294,43 +1213,6 @@
     ]
   },
   {
-    "name": "smwpatches-reznor-fireball-fix-smoke-effect-patch",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 42318,
-    "title": "Reznor Fireball Fix + Smoke Effect Patch",
-    "authors": [
-      "Arinsu",
-      "Moltz",
-      "Sonikku"
-    ],
-    "tags": [
-      "fireball",
-      "lorom",
-      "reznor",
-      "sa-1"
-    ],
-    "description": "This patch allows Reznor to always breathe big fireballs regardless if fought inside a Mode 7 room or not, while also fixing the big fireball's hitbox so it matches its actual size unlike the vanilla game. As a side effect, Jumping Fire-Spitting Piranha Plants can no longer spit huge fireballs under any conditions.<br>\r\n<br>\r\n<a href=\"https://smwc.me/s/40575\" rel=\"noopener\">This patch is meant to be a less invasive take to Sonikku's original concept</a>, should you want to fix Reznor's fireballs when used in normal levels and avoid everything else that might cause resource incompatibilities.<br>\r\n<br>\r\nAs a bonus, it can also add a fancy smoke effect whenever Reznor breathes fire, should the user wish so.",
-    "latest_version": "1.2.1",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 42318,
-        "title": "Reznor Fireball Fix + Smoke Effect Patch",
-        "version": "1.2.1",
-        "upstream_time": 1778454255,
-        "download_url": "https://dl.smwcentral.net/42318/Reznor%20Fireball%20Fix%2B%2B%2B.zip",
-        "filename": "Reznor Fireball Fix+++.zip",
-        "size": 3267,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
     "name": "smwpatches-running-sfx",
     "aliases": [],
     "section": "smwpatches",
@@ -1358,6 +1240,39 @@
         "download_url": "https://dl.smwcentral.net/43414/runsfx_V1.1.zip",
         "filename": "runsfx_V1.1.zip",
         "size": 535,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
+    "name": "smwpatches-screen-scroll-to-last-block",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 41081,
+    "title": "Screen Scroll to Last Block",
+    "authors": [
+      "spooonsss"
+    ],
+    "tags": [
+      "lorom",
+      "sa-1"
+    ],
+    "description": "Limits the screen scroll to the last block, instead of screen boundary.<br>\r\n<br>\r\nWarranty void if Change Properties in Header&gt;Number of Screens is set strangely.<br>\r\n<br>\r\nFor very tall levels, loading may take several frames longer.",
+    "latest_version": "V1.0.1",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 41081,
+        "title": "Screen Scroll to Last Block",
+        "version": "V1.0.1",
+        "upstream_time": 1796945621,
+        "download_url": "https://dl.smwcentral.net/41081/screen-scroll-to-blockV1.0.1.zip",
+        "filename": "screen-scroll-to-blockV1.0.1.zip",
+        "size": 1243,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -1474,6 +1389,45 @@
     ]
   },
   {
+    "name": "smwpatches-smw-paragoomba-bomber",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 42968,
+    "title": "SMW Paragoomba Bomber",
+    "authors": [
+      "DrAnas",
+      "Sonikku"
+    ],
+    "tags": [
+      "goomba",
+      "lorom",
+      "para-goomba",
+      "paragoomba",
+      "sa-1",
+      "smb3",
+      "winged goomba"
+    ],
+    "description": "This patch makes it so that when the extra bit of the winged goomba (sprite 0x10) is set, it acts like the paragoomba bomber from SMB3 who drops micro-goombas on the player that hinder their movement! See the .asm file for more info, and credit to <span class=\"un-outer\" title=\"Sonikku\"><span title=\"Sonikku donated $5.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=1291\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Sonikku</a></span> for the base code!",
+    "latest_version": "V1.0.1",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 42968,
+        "title": "SMW Paragoomba Bomber",
+        "version": "V1.0.1",
+        "upstream_time": 1796857795,
+        "download_url": "https://dl.smwcentral.net/42968/smw_paragoomba_bomber_patch.zip",
+        "filename": "smw_paragoomba_bomber_patch.zip",
+        "size": 10267,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
     "name": "smwpatches-super-mario-maker-keys-pink-coin",
     "aliases": [],
     "section": "smwpatches",
@@ -1560,7 +1514,7 @@
       "switch blocks",
       "switch palace"
     ],
-    "description": "Inspired by <span class=\"un-outer\" title=\"Ragey\"><a href=\"/?p=profile&amp;id=232\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Ragey</a></span>'s <a href=\"https://smwc.me/s/35347\" rel=\"noopener\">Six Pack</a>, this patch adds a custom prompt for toggling the switch palace switches. You can have the switches available from the beginning, or you can make them unlockable for toggling based on an event.<br>\r\n<br>\r\nUseful for contest collabs, debugging purposes, or hacks that want to play around with the possibilities togglable switch blocks provide.<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
+    "description": "Inspired by <span class=\"un-outer\" title=\"Ragey\"><a href=\"/?p=profile&amp;id=232\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Ragey</a></span>'s <a href=\"https://smwc.me/s/35347\" rel=\"noopener\">Six Pack</a>, this patch adds a custom prompt for toggling the switch palace switches. You can have the switches available from the beginning, or you can make them unlockable for toggling based on an event.<br>\r\n<br>\r\nUseful for contest collabs, debugging purposes, or hacks that want to play around with the possibilities togglable switch blocks provide.<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #219431;\" title=\"Felix Navidad\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
     "latest_version": "V1.0.1",
     "install_kind": "asar_patch",
     "versions": [
@@ -1642,6 +1596,46 @@
         "download_url": "https://dl.smwcentral.net/42574/OW%20to%20Submaps.zip",
         "filename": "OW to Submaps.zip",
         "size": 3432,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
+    "name": "smwpatches-upside-down-thwomp-thwimp",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 43084,
+    "title": "Upside-Down Thwomp & Thwimp",
+    "authors": [
+      "DrAnas",
+      "Moltz",
+      "RussianMan"
+    ],
+    "tags": [
+      "lorom",
+      "reverse gravity",
+      "sa-1",
+      "sprites",
+      "thwimp",
+      "thwomp",
+      "upside-down"
+    ],
+    "description": "This patch makes the vanilla thwomp & thwimp upside-down with the extra bit set to 0x1, complete with basic reverse gravity! Requires PIXI for this functionality to work, and automatically comes with RussianMan's thwomp ceiling interaction & Moltz's thwomp landing smoke patches!",
+    "latest_version": "V1.0.1",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 43084,
+        "title": "Upside-Down Thwomp & Thwimp",
+        "version": "V1.0.1",
+        "upstream_time": 1796938532,
+        "download_url": "https://dl.smwcentral.net/43084/upside_down_thwomp_and_thwimp.zip",
+        "filename": "upside_down_thwomp_and_thwimp.zip",
+        "size": 7635,
         "sha256": null,
         "dependencies": [
           "asar"

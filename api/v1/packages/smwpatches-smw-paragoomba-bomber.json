@@ -1,0 +1,39 @@
+{
+  "name": "smwpatches-smw-paragoomba-bomber",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 42968,
+  "title": "SMW Paragoomba Bomber",
+  "authors": [
+    "DrAnas",
+    "Sonikku"
+  ],
+  "tags": [
+    "goomba",
+    "lorom",
+    "para-goomba",
+    "paragoomba",
+    "sa-1",
+    "smb3",
+    "winged goomba"
+  ],
+  "description": "This patch makes it so that when the extra bit of the winged goomba (sprite 0x10) is set, it acts like the paragoomba bomber from SMB3 who drops micro-goombas on the player that hinder their movement! See the .asm file for more info, and credit to <span class=\"un-outer\" title=\"Sonikku\"><span title=\"Sonikku donated $5.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=1291\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Sonikku</a></span> for the base code!",
+  "latest_version": "V1.0.1",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 42968,
+      "title": "SMW Paragoomba Bomber",
+      "version": "V1.0.1",
+      "upstream_time": 1796857795,
+      "download_url": "https://dl.smwcentral.net/42968/smw_paragoomba_bomber_patch.zip",
+      "filename": "smw_paragoomba_bomber_patch.zip",
+      "size": 10267,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

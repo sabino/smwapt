@@ -1,0 +1,36 @@
+{
+  "name": "smwpatches-koopa-goomba-buzzy-beetle-spiny-and-bob-omb-sprites-0-to",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 43174,
+  "title": "Koopa, Goomba, Buzzy Beetle, Spiny and Bob-omb (Sprites 0 to 13) Speed Modifier",
+  "authors": [
+    "Arinsu"
+  ],
+  "tags": [
+    "enemy",
+    "lorom",
+    "sa-1",
+    "speed",
+    "sprites"
+  ],
+  "description": "Allows you to modify the speed of vanilla sprites 0 to 13 individually. Namely, you can set the speed for:<br>\r\n<ul><li>Shell-less Koopas</li>\n<li>Koopas</li>\n<li>Para-Koopas</li>\n<li>Goombas</li>\n<li>Bouncing Goombas</li>\n<li>Bob-ombs</li>\n<li>Spinies</li>\n<li>Buzzy Beetles</li></ul><br>\r\nThis is as opposed to the vanilla game, where you can only set two speeds.<br>\r\n<br>\r\nYou can do this two ways:<br>\r\n<ul><li>With a fixed table, in which every sprite gets their own speed.</li>\n<li>With extra bytes. This allows individual sprites of the same type to have their own speeds. This requires PIXI to work.</li></ul>",
+  "latest_version": "1.0.1",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 43174,
+      "title": "Koopa, Goomba, Buzzy Beetle, Spiny and Bob-omb (Sprites 0 to 13) Speed Modifier",
+      "version": "1.0.1",
+      "upstream_time": 1797092944,
+      "download_url": "https://dl.smwcentral.net/43174/Sprites%200%20to%2013%20Speed%20Modifier.zip",
+      "filename": "Sprites 0 to 13 Speed Modifier.zip",
+      "size": 2487,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

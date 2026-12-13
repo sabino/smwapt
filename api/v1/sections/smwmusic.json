@@ -1,5 +1,40 @@
 [
   {
+    "name": "smwmusic-ambientjungle-mod",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42353,
+    "title": "ambientjungle.mod",
+    "authors": [
+      "lordlydumbass"
+    ],
+    "tags": [
+      "abstract",
+      "calm",
+      "night",
+      "urban"
+    ],
+    "description": "<div class=\"code\"><div class=\"codeHead\"><span>Code</span></div><pre class=\"codeInner filter-noemote filter-nobr\">_--== the fox ii ==--\r\n__reality & mono '97\r\n\r\n\r\nambient jungle tune</pre></div><br>\r\n<br>\r\nTracker music of a titular genre and vibe. Yes, the musical genre, not the type of forest. Not originally mine, and I can't really deduce the author of the module.<br>\r\n<br>\r\nNot compatible with Bonus End, P-Switch, Yoshi mount or Thunder/Firework/Blargg despite considerable optimization of samples.<br>\r\n<br>\r\nOriginal: <a href=\"https://modarchive.org/index.php?request=view_by_moduleid&query=123907\" rel=\"noopener nofollow\">https://modarchive.org/index.php?request=view_by_moduleid&query=123907</a>",
+    "latest_version": "smwc-42353-1796745376",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42353,
+        "title": "ambientjungle.mod",
+        "version": "smwc-42353-1796745376",
+        "upstream_time": 1796745376,
+        "download_url": "https://dl.smwcentral.net/42353/Ambientjungle.zip",
+        "filename": "Ambientjungle.zip",
+        "size": 108455,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
     "name": "smwmusic-angine-de-poitrine-sarniezz",
     "aliases": [],
     "section": "smwmusic",
@@ -233,56 +268,6 @@
     ]
   },
   {
-    "name": "smwmusic-deltarune-shop",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 42558,
-    "title": "Deltarune - Shop 3",
-    "authors": [
-      "PolyPlayer"
-    ],
-    "tags": [
-      "calm",
-      "cutscene",
-      "menu",
-      "night",
-      "town"
-    ],
-    "description": "(This version is Unsampled)<br>\r\nShop 3 from Deltarune Chapter 5<br>\r\n<br>\r\nit was revealed in a newsletter in December 2025. <br>\r\nCould work in night or town levels<br>\r\n<br>\r\nSpoilers for Chapter 5:<br>\r\n<div class=\"spoiler\"><input type=\"checkbox\" class=\"spoiler-reveal\"><div class=\"spoilerInner\">The song plays when you enter Pink's shop near the cliffs</div></div>",
-    "latest_version": "smwc-42558-1793040652",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 42558,
-        "title": "Deltarune - Shop 3",
-        "version": "smwc-42558-1793040652",
-        "upstream_time": 1793040652,
-        "download_url": "https://dl.smwcentral.net/42558/Shop%203%20%28Unsampled%29%20.zip",
-        "filename": "Shop 3 (Unsampled) .zip",
-        "size": 30973,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      },
-      {
-        "upstream_id": 42557,
-        "title": "Deltarune - Shop 3",
-        "version": "smwc-42557-1793040651",
-        "upstream_time": 1793040651,
-        "download_url": "https://dl.smwcentral.net/42557/Shop%203%20%28Sampled%29%20.zip",
-        "filename": "Shop 3 (Sampled) .zip",
-        "size": 42159,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
     "name": "smwmusic-earthbound-battle-against-a-machine",
     "aliases": [],
     "section": "smwmusic",
@@ -309,6 +294,40 @@
         "download_url": "https://dl.smwcentral.net/43203/Earthbound%20-%20Battle%20Against%20a%20Machine.zip",
         "filename": "Earthbound - Battle Against a Machine.zip",
         "size": 41353,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-farm-heroes-saga-in-game-levels",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42926,
+    "title": "Farm Heroes Saga - In-Game Levels",
+    "authors": [
+      "Fullcannon"
+    ],
+    "tags": [
+      "calm",
+      "grassland",
+      "overworld"
+    ],
+    "description": "Fields music heard throughout each mainline level in Farm Heroes Saga.",
+    "latest_version": "smwc-42926-1796996258",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42926,
+        "title": "Farm Heroes Saga - In-Game Levels",
+        "version": "smwc-42926-1796996258",
+        "upstream_time": 1796996258,
+        "download_url": "https://dl.smwcentral.net/42926/Farm%20Heroes%20Saga%20-%20In-Game%20Levels.zip",
+        "filename": "Farm Heroes Saga - In-Game Levels.zip",
+        "size": 68779,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -549,6 +568,40 @@
     ]
   },
   {
+    "name": "smwmusic-is-sound-emulator-se-snddat-bin",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 43050,
+    "title": "IS Sound Emulator SE - SNDDAT.BIN",
+    "authors": [
+      "Fullcannon"
+    ],
+    "tags": [
+      "calm",
+      "overworld",
+      "title"
+    ],
+    "description": "One of the included demo tunes recovered from IS Sound Emulator SE.",
+    "latest_version": "smwc-43050-1796658053",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 43050,
+        "title": "IS Sound Emulator SE - SNDDAT.BIN",
+        "version": "smwc-43050-1796658053",
+        "upstream_time": 1796658053,
+        "download_url": "https://dl.smwcentral.net/43050/IS%20Sound%20Emulator%20SE%20-%20SNDDAT.BIN.zip",
+        "filename": "IS Sound Emulator SE - SNDDAT.BIN.zip",
+        "size": 35810,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
     "name": "smwmusic-jojo-s-bizarre-adventure-golden-wind-il-vento-d-oro-star-mix",
     "aliases": [],
     "section": "smwmusic",
@@ -659,29 +712,32 @@
     ]
   },
   {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-mutation",
+    "name": "smwmusic-kalachnikov-mental-delivrance",
     "aliases": [],
     "section": "smwmusic",
-    "upstream_id": 43035,
-    "title": "Lufia II: Rise of the Sinistrals - Mutation",
+    "upstream_id": 42929,
+    "title": "kalachnikov - Mental delivrance",
     "authors": [
-      "Ahrion"
+      "Fullcannon"
     ],
     "tags": [
-      "abstract"
+      "abstract",
+      "dark",
+      "sky",
+      "space"
     ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43035-1792790675",
+    "description": "Felt chiptune track with filtered string pads using GAIN envelopes.",
+    "latest_version": "smwc-42929-1796996260",
     "install_kind": "add_music_k_music",
     "versions": [
       {
-        "upstream_id": 43035,
-        "title": "Lufia II: Rise of the Sinistrals - Mutation",
-        "version": "smwc-43035-1792790675",
-        "upstream_time": 1792790675,
-        "download_url": "https://dl.smwcentral.net/43035/Mutation.zip",
-        "filename": "Mutation.zip",
-        "size": 44657,
+        "upstream_id": 42929,
+        "title": "kalachnikov - Mental delivrance",
+        "version": "smwc-42929-1796996260",
+        "upstream_time": 1796996260,
+        "download_url": "https://dl.smwcentral.net/42929/kalachnikov%20-%20Mental%20delivrance.zip",
+        "filename": "kalachnikov - Mental delivrance.zip",
+        "size": 35990,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -691,100 +747,32 @@
     ]
   },
   {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-prisphea-flowers",
+    "name": "smwmusic-kaoma-lambada",
     "aliases": [],
     "section": "smwmusic",
-    "upstream_id": 43033,
-    "title": "Lufia II: Rise of the Sinistrals - Prisphea Flowers",
+    "upstream_id": 42930,
+    "title": "Kaoma - Lambada",
     "authors": [
-      "Ahrion"
+      "Fullcannon"
     ],
     "tags": [
-      "calm",
-      "credits",
-      "cutscene",
-      "town"
+      "beach",
+      "jungle",
+      "town",
+      "urban"
     ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43033-1792790247",
+    "description": "Tony Fonager's tracker rendition of brazilian dance hit Lambad.",
+    "latest_version": "smwc-42930-1796996262",
     "install_kind": "add_music_k_music",
     "versions": [
       {
-        "upstream_id": 43033,
-        "title": "Lufia II: Rise of the Sinistrals - Prisphea Flowers",
-        "version": "smwc-43033-1792790247",
-        "upstream_time": 1792790247,
-        "download_url": "https://dl.smwcentral.net/43033/Prisphea%20Flowers.zip",
-        "filename": "Prisphea Flowers.zip",
-        "size": 36034,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-theme-of-daos",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43034,
-    "title": "Lufia II: Rise of the Sinistrals - Theme of Daos",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "boss",
-      "castle",
-      "final"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43034-1792790612",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43034,
-        "title": "Lufia II: Rise of the Sinistrals - Theme of Daos",
-        "version": "smwc-43034-1792790612",
-        "upstream_time": 1792790612,
-        "download_url": "https://dl.smwcentral.net/43034/Theme%20of%20Daos.zip",
-        "filename": "Theme of Daos.zip",
-        "size": 61925,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-lufia-ii-rise-of-the-sinistrals-to-the-future",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 43032,
-    "title": "Lufia II: Rise of the Sinistrals - To the Future",
-    "authors": [
-      "Ahrion"
-    ],
-    "tags": [
-      "calm",
-      "credits",
-      "cutscene"
-    ],
-    "description": "Lufia II music",
-    "latest_version": "smwc-43032-1792789973",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 43032,
-        "title": "Lufia II: Rise of the Sinistrals - To the Future",
-        "version": "smwc-43032-1792789973",
-        "upstream_time": 1792789973,
-        "download_url": "https://dl.smwcentral.net/43032/To%20the%20Future.zip",
-        "filename": "To the Future.zip",
-        "size": 125677,
+        "upstream_id": 42930,
+        "title": "Kaoma - Lambada",
+        "version": "smwc-42930-1796996262",
+        "upstream_time": 1796996262,
+        "download_url": "https://dl.smwcentral.net/42930/Kaoma%20-%20Lambada.zip",
+        "filename": "Kaoma - Lambada.zip",
+        "size": 70328,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -830,32 +818,65 @@
     ]
   },
   {
-    "name": "smwmusic-mega-man-star-force-moving-scene-star-mix",
+    "name": "smwmusic-nice-de-shot-classics",
     "aliases": [],
     "section": "smwmusic",
-    "upstream_id": 42145,
-    "title": "Mega Man Star Force - Moving Scene (Star-mix)",
+    "upstream_id": 42962,
+    "title": "Nice de Shot - Classics",
     "authors": [
-      "Hooded Edge"
+      "Fullcannon"
     ],
     "tags": [
-      "cutscene",
-      "p-switch",
-      "star",
-      "upbeat"
+      "calm",
+      "grassland",
+      "overworld"
     ],
-    "description": "Did a short arrangement of <b><a href=\"https://youtu.be/tbo_ToDleNY\" rel=\"noopener nofollow\">Moving Scene</a></b> from <i>Mega Man Star Force</i> (which is basically a shortened variation of the game's <a href=\"https://youtu.be/ftj-S6QUcD4\" rel=\"noopener nofollow\">Title theme</a>). The Mega Man Star Force Legacy Collection came out recently, and I thought I'd do a short mix for now (before doing an actual remix in the future) 'cuz Star Force 1 deserves it!!! SERIOUSLY, GO PLAY IT!!!<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. B Minor (Original Pitch)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span><br>\r\nㅤ2. A# Minor (Custom Pitch 1)<br>\r\nㅤ3. C Minor (Custom Pitch 2)<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. Enables the Intro (INTRO Enabled)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span><br>\r\nㅤ2. Shortens the Intro (INTRO Shortened)<br>\r\nㅤ3. Skips the Intro (INTRO Skipped)<br>\r\n<br>\r\n<center><img src=\"https://media1.tenor.com/m/-QCvYNBuWr4AAAAC/lock-in-mega-man-star-force.gif\" alt=\"\"></center>",
-    "latest_version": "smwc-42145-1793040998",
+    "description": "Some bright, relaxing calm music playing at the 8 classic golf courses of Nice de Shot (SFC).",
+    "latest_version": "smwc-42962-1797011791",
     "install_kind": "add_music_k_music",
     "versions": [
       {
-        "upstream_id": 42145,
-        "title": "Mega Man Star Force - Moving Scene (Star-mix)",
-        "version": "smwc-42145-1793040998",
-        "upstream_time": 1793040998,
-        "download_url": "https://dl.smwcentral.net/42145/Mega%20Man%20Star%20Force%20%28Star-mix%29.zip",
-        "filename": "Mega Man Star Force (Star-mix).zip",
-        "size": 278814,
+        "upstream_id": 42962,
+        "title": "Nice de Shot - Classics",
+        "version": "smwc-42962-1797011791",
+        "upstream_time": 1797011791,
+        "download_url": "https://dl.smwcentral.net/42962/Nice%20de%20Shot%20-%20Classics.zip",
+        "filename": "Nice de Shot - Classics.zip",
+        "size": 46160,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-pachio-kun-special",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 43052,
+    "title": "Pachio-kun Special 2 - The End",
+    "authors": [
+      "Fullcannon"
+    ],
+    "tags": [
+      "credits",
+      "overworld",
+      "space"
+    ],
+    "description": "The ending cutscenes/staff roll after completing Pachio-kun Special 2.",
+    "latest_version": "smwc-43052-1797074200",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 43052,
+        "title": "Pachio-kun Special 2 - The End",
+        "version": "smwc-43052-1797074200",
+        "upstream_time": 1797074200,
+        "download_url": "https://dl.smwcentral.net/43052/Pachio-kun%20Special%202%20-%20The%20End.zip",
+        "filename": "Pachio-kun Special 2 - The End.zip",
+        "size": 28847,
         "sha256": null,
         "dependencies": [
           "addmusick"

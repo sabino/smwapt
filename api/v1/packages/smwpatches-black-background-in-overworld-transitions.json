@@ -1,0 +1,33 @@
+{
+  "name": "smwpatches-black-background-in-overworld-transitions",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 42733,
+  "title": "Black Background in Overworld Transitions",
+  "authors": [
+    "spooonsss"
+  ],
+  "tags": [
+    "lorom",
+    "sa-1"
+  ],
+  "description": "Makes the background black when moving between overworld main-/sub- maps. Useful if you have a background HDMA and some transparency in layer 2.<br>\r\n<br>\r\n<a href=\"https://www.smwcentral.net/?p=tweaks&a=details&id=39\" rel=\"noopener\">HDMA Break Fix</a> is suggested.",
+  "latest_version": "V1.0",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 42733,
+      "title": "Black Background in Overworld Transitions",
+      "version": "V1.0",
+      "upstream_time": 1796657461,
+      "download_url": "https://dl.smwcentral.net/42733/black_bg_ow_transitions.zip",
+      "filename": "black_bg_ow_transitions.zip",
+      "size": 866,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "smwmusic-kalachnikov-mental-delivrance",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42929,
+  "title": "kalachnikov - Mental delivrance",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "abstract",
+    "dark",
+    "sky",
+    "space"
+  ],
+  "description": "Felt chiptune track with filtered string pads using GAIN envelopes.",
+  "latest_version": "smwc-42929-1796996260",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42929,
+      "title": "kalachnikov - Mental delivrance",
+      "version": "smwc-42929-1796996260",
+      "upstream_time": 1796996260,
+      "download_url": "https://dl.smwcentral.net/42929/kalachnikov%20-%20Mental%20delivrance.zip",
+      "filename": "kalachnikov - Mental delivrance.zip",
+      "size": 35990,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

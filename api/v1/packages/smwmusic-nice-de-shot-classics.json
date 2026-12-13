@@ -1,0 +1,34 @@
+{
+  "name": "smwmusic-nice-de-shot-classics",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42962,
+  "title": "Nice de Shot - Classics",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "calm",
+    "grassland",
+    "overworld"
+  ],
+  "description": "Some bright, relaxing calm music playing at the 8 classic golf courses of Nice de Shot (SFC).",
+  "latest_version": "smwc-42962-1797011791",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42962,
+      "title": "Nice de Shot - Classics",
+      "version": "smwc-42962-1797011791",
+      "upstream_time": 1797011791,
+      "download_url": "https://dl.smwcentral.net/42962/Nice%20de%20Shot%20-%20Classics.zip",
+      "filename": "Nice de Shot - Classics.zip",
+      "size": 46160,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

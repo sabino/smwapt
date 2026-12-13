@@ -745,7 +745,7 @@
       "sa-1",
       "secret"
     ],
-    "description": "This UberASM allows you to enter a secret code via a button combination on the Nintendo Presents screen. When the code is entered, it'll either set a configurable RAM address or warp you to a sublevel of your choosing. Can be used for all sorts of purposes.<br>\r\n<br>\r\nHas a hijack to change the timing of when GFX32/GF33 are decompressed, so that doesn't interfere with entering the code.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Gamer collin\"><a href=\"/?p=profile&amp;id=71087\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Gamer collin</a></span>.",
+    "description": "This UberASM allows you to enter a secret code via a button combination on the Nintendo Presents screen. When the code is entered, it'll either set a configurable RAM address or warp you to a sublevel of your choosing. Can be used for all sorts of purposes.<br>\r\n<br>\r\nHas a hijack to change the timing of when GFX32/GF33 are decompressed, so that doesn't interfere with entering the code.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Gamer collin\"><a href=\"/?p=profile&amp;id=71087\" style=\"color: #d91e00;\" title=\"Snowy CollinGamer\" class=\"un\" rel=\"noopener\">Gamer collin</a></span>.",
     "latest_version": "1.0.1",
     "install_kind": "uber_asm",
     "versions": [
@@ -1255,7 +1255,7 @@
       "save",
       "tile"
     ],
-    "description": "This handy UberASM gives you a couple different options for allowing you to save the game at any time on the overworld:<br>\r\n<br>\r\n- Autosave when you move on the overworld and when exiting a level.<br>\r\n- Bring up the save prompt with a configurable button.<br>\r\n- Save upon pressing a configurable button.<br>\r\n<br>\r\nIt'll also optionally display an icon to indicate the game has saved.<br>\r\n<br>\r\nThis has two small hijacks that enable the save icon to appear when using the save prompt and when the intro march finishes for consistency.<br>\r\n<br>\r\nInsert on all your overworld maps using *. Also, use <a href=\"https://smwc.me/w/327\" rel=\"noopener\">this tweak</a> to fix an edge case where the game will not autosave after clearing an event if both Mario doesn't move afterwards and the level is not a \"No-Auto-Move\" level. Also insert <a href=\"https://smwc.me/s/43119\" rel=\"noopener\">this patch</a> to fix a vanilla quirk that can prevent the save icon from displaying.<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
+    "description": "This handy UberASM gives you a couple different options for allowing you to save the game at any time on the overworld:<br>\r\n<br>\r\n- Autosave when you move on the overworld and when exiting a level.<br>\r\n- Bring up the save prompt with a configurable button.<br>\r\n- Save upon pressing a configurable button.<br>\r\n<br>\r\nIt'll also optionally display an icon to indicate the game has saved.<br>\r\n<br>\r\nThis has two small hijacks that enable the save icon to appear when using the save prompt and when the intro march finishes for consistency.<br>\r\n<br>\r\nInsert on all your overworld maps using *. Also, use <a href=\"https://smwc.me/w/327\" rel=\"noopener\">this tweak</a> to fix an edge case where the game will not autosave after clearing an event if both Mario doesn't move afterwards and the level is not a \"No-Auto-Move\" level. Also insert <a href=\"https://smwc.me/s/43119\" rel=\"noopener\">this patch</a> to fix a vanilla quirk that can prevent the save icon from displaying.<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #219431;\" title=\"Felix Navidad\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
     "latest_version": "V1.0",
     "install_kind": "uber_asm",
     "versions": [
@@ -1758,7 +1758,7 @@
       "teleport",
       "yoshi"
     ],
-    "description": "This code will make the player get immediately teleported to the Yoshi wings stage when riding Yoshi. Might be best used with <a href=\"https://smwc.me/s/39698\" rel=\"noopener\">this patch</a>.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Knight of Time\"><a href=\"/?p=profile&amp;id=146\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Knight of Time</a></span>.",
+    "description": "This code will make the player get immediately teleported to the Yoshi wings stage when riding Yoshi. Might be best used with <a href=\"https://smwc.me/s/39698\" rel=\"noopener\">this patch</a>.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Knight of Time\"><a href=\"/?p=profile&amp;id=146\" style=\"color: #219431;\" title=\"Knight of Christmas\" class=\"un\" rel=\"noopener\">Knight of Time</a></span>.",
     "latest_version": "V1.0.1",
     "install_kind": "uber_asm",
     "versions": [

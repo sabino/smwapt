@@ -1079,7 +1079,7 @@
       "sa-1",
       "sprite needed"
     ],
-    "description": "A version of Donut Block that spawns a sideway donut, which gravitates left or right.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Samantha\"><span title=\"Samantha donated $5.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=24030\" style=\"color: #dbab1a;\" class=\"un\" rel=\"noopener\">Samantha</a></span> during Summer C3 2026.",
+    "description": "A version of Donut Block that spawns a sideway donut, which gravitates left or right.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Samantha\"><span title=\"Samantha donated $5.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=24030\" style=\"color: #dbab1a;\" title=\"peanut butter thug\" class=\"un\" rel=\"noopener\">Samantha</a></span> during Summer C3 2026.",
     "latest_version": "smwc-43100-1795854607",
     "install_kind": "gps_block",
     "versions": [

@@ -1,0 +1,35 @@
+{
+  "name": "smwmusic-kaoma-lambada",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42930,
+  "title": "Kaoma - Lambada",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "beach",
+    "jungle",
+    "town",
+    "urban"
+  ],
+  "description": "Tony Fonager's tracker rendition of brazilian dance hit Lambad.",
+  "latest_version": "smwc-42930-1796996262",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42930,
+      "title": "Kaoma - Lambada",
+      "version": "smwc-42930-1796996262",
+      "upstream_time": 1796996262,
+      "download_url": "https://dl.smwcentral.net/42930/Kaoma%20-%20Lambada.zip",
+      "filename": "Kaoma - Lambada.zip",
+      "size": 70328,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

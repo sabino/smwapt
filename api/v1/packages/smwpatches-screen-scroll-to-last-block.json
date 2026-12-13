@@ -1,0 +1,33 @@
+{
+  "name": "smwpatches-screen-scroll-to-last-block",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 41081,
+  "title": "Screen Scroll to Last Block",
+  "authors": [
+    "spooonsss"
+  ],
+  "tags": [
+    "lorom",
+    "sa-1"
+  ],
+  "description": "Limits the screen scroll to the last block, instead of screen boundary.<br>\r\n<br>\r\nWarranty void if Change Properties in Header&gt;Number of Screens is set strangely.<br>\r\n<br>\r\nFor very tall levels, loading may take several frames longer.",
+  "latest_version": "V1.0.1",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 41081,
+      "title": "Screen Scroll to Last Block",
+      "version": "V1.0.1",
+      "upstream_time": 1796945621,
+      "download_url": "https://dl.smwcentral.net/41081/screen-scroll-to-blockV1.0.1.zip",
+      "filename": "screen-scroll-to-blockV1.0.1.zip",
+      "size": 1243,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "smwpatches-brown-swinging-platform-optimization",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 43555,
+  "title": "Brown Swinging Platform Optimization",
+  "authors": [
+    "flips_bad"
+  ],
+  "tags": [
+    "lorom",
+    "oam",
+    "optimize",
+    "platform",
+    "sa-1",
+    "sprite"
+  ],
+  "description": "This is a patch that optimizes the brown swinging platform (sprite 5F). This should help reduce slowdown in levels that use them. <br>\r\n<br>\r\nThere are two options in the patch which further optimize performance, but they are off by default due to very slightly changing the platform's vanilla behavior. With them off, the sprite's behavior is completely identical to vanilla. More information on those options is in the readme and the patch itself. One of the options uses a single byte of freeram if on.<br>\r\n<br>\r\nThis uses up a very small chunk of freecode, but also frees up a handful of bytes in bank 01. It also frees up 4 bytes of ram which are used only by this platform and Iggy/Larry koopa, so they can be used in any level that doesn't involve those fights.<br>\r\n<br>\r\nThis is a hybrid patch so it technically works with SA-1, but there's little point since the time saved is almost completely insignificant on an SA-1 rom. The effect is much more significant with a lorom hack.<br>\r\n<br>\r\nBased on the <a href=\"https://www.smwcentral.net/?p=section&a=details&id=3666\" rel=\"noopener\">disassembly by imamelia</a>.<br>\r\n<br>\r\nUpdate:<br>\r\nPer a request, I've added an option to make the platform get its palette from $15F6,x instead of being hard-coded to use palette 8. If you use this setting, you can easily modify the sprite's palette using Tweaker.<br>\r\n<br>\r\nI also added an option that fixes the swinging platform's pattern when in the castle tileset, adapted from <a href=\"https://www.smwcentral.net/?p=section&a=details&id=43200\" rel=\"noopener\">koopster's patch</a> that does this for all applicable platforms, as consolation for the fact that the two patches are incompatible. This requires the modified GFX file that is included with the patch, but that file isn't necessary if this setting is off.",
+  "latest_version": "1.1",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 43555,
+      "title": "Brown Swinging Platform Optimization",
+      "version": "1.1",
+      "upstream_time": 1796837213,
+      "download_url": "https://dl.smwcentral.net/43555/5F_optimized.zip",
+      "filename": "5F_optimized.zip",
+      "size": 16357,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

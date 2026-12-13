@@ -1,0 +1,35 @@
+{
+  "name": "smwmusic-ambientjungle-mod",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42353,
+  "title": "ambientjungle.mod",
+  "authors": [
+    "lordlydumbass"
+  ],
+  "tags": [
+    "abstract",
+    "calm",
+    "night",
+    "urban"
+  ],
+  "description": "<div class=\"code\"><div class=\"codeHead\"><span>Code</span></div><pre class=\"codeInner filter-noemote filter-nobr\">_--== the fox ii ==--\r\n__reality & mono '97\r\n\r\n\r\nambient jungle tune</pre></div><br>\r\n<br>\r\nTracker music of a titular genre and vibe. Yes, the musical genre, not the type of forest. Not originally mine, and I can't really deduce the author of the module.<br>\r\n<br>\r\nNot compatible with Bonus End, P-Switch, Yoshi mount or Thunder/Firework/Blargg despite considerable optimization of samples.<br>\r\n<br>\r\nOriginal: <a href=\"https://modarchive.org/index.php?request=view_by_moduleid&query=123907\" rel=\"noopener nofollow\">https://modarchive.org/index.php?request=view_by_moduleid&query=123907</a>",
+  "latest_version": "smwc-42353-1796745376",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42353,
+      "title": "ambientjungle.mod",
+      "version": "smwc-42353-1796745376",
+      "upstream_time": 1796745376,
+      "download_url": "https://dl.smwcentral.net/42353/Ambientjungle.zip",
+      "filename": "Ambientjungle.zip",
+      "size": 108455,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

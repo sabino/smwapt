@@ -1,9 +1,9 @@
 {
-  "name": "smwgraphics-silent-dragon-scene",
+  "name": "smwgraphics-silent-dragon-stage",
   "aliases": [],
   "section": "smwgraphics",
   "upstream_id": 43957,
-  "title": "Silent Dragon - Scene 3 (City)",
+  "title": "Silent Dragon - Stage 2 (City)",
   "authors": [
     "Roberto zampari"
   ],
@@ -16,7 +16,7 @@
   "versions": [
     {
       "upstream_id": 43957,
-      "title": "Silent Dragon - Scene 3 (City)",
+      "title": "Silent Dragon - Stage 2 (City)",
       "version": "smwc-43957-1796516683",
       "upstream_time": 1796516683,
       "download_url": "https://dl.smwcentral.net/43957/Silent-DragonScene3-1City.zip",

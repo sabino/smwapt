@@ -1,0 +1,34 @@
+{
+  "name": "smwmusic-is-sound-emulator-se-snddat-bin",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 43050,
+  "title": "IS Sound Emulator SE - SNDDAT.BIN",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "calm",
+    "overworld",
+    "title"
+  ],
+  "description": "One of the included demo tunes recovered from IS Sound Emulator SE.",
+  "latest_version": "smwc-43050-1796658053",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 43050,
+      "title": "IS Sound Emulator SE - SNDDAT.BIN",
+      "version": "smwc-43050-1796658053",
+      "upstream_time": 1796658053,
+      "download_url": "https://dl.smwcentral.net/43050/IS%20Sound%20Emulator%20SE%20-%20SNDDAT.BIN.zip",
+      "filename": "IS Sound Emulator SE - SNDDAT.BIN.zip",
+      "size": 35810,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

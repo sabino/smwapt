@@ -1,0 +1,36 @@
+{
+  "name": "smwpatches-directional-quake",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 43095,
+  "title": "Directional Quake",
+  "authors": [
+    "HammerBrother"
+  ],
+  "tags": [
+    "earthquake",
+    "lorom",
+    "sa-1",
+    "shake",
+    "shaking effect"
+  ],
+  "description": "This patch adds a second dimension of shaking the level (rather than straight up and down) as well as shaking at random positions when you set $1887.<br>\r\n<br>\r\nNote that there may be some small garbage tiles if the screen goes beyond the left edge of the level. Not much of a problem unless you make it displace further left and right and move the screen up and down while past the left edge of the level (which causes more garbage tiles appearing WITHIN the level). Since in the original SMW, garbage tiles appear at the top of the level.",
+  "latest_version": "2.0.2",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 43095,
+      "title": "Directional Quake",
+      "version": "2.0.2",
+      "upstream_time": 1796607973,
+      "download_url": "https://dl.smwcentral.net/43095/SMW_DirectionalQauke_v2_0_2.zip",
+      "filename": "SMW_DirectionalQauke_v2_0_2.zip",
+      "size": 71153,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

@@ -1070,6 +1070,36 @@
     ]
   },
   {
+    "name": "smwgraphics-papyrus",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 43981,
+    "title": "Papyrus",
+    "authors": [
+      "7 up"
+    ],
+    "tags": [
+      "serif"
+    ],
+    "description": "Submission for the Day 7 challenge of SMW Central's Advent 2026. The objective was to create your own font.<br>\r\n<br>\r\nThis submission might be not 100% consistent, but... well, I tried.",
+    "latest_version": "smwc-43981-1797188796",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 43981,
+        "title": "Papyrus",
+        "version": "smwc-43981-1797188796",
+        "upstream_time": 1797188796,
+        "download_url": "https://dl.smwcentral.net/43981/Papyrus.zip",
+        "filename": "Papyrus.zip",
+        "size": 1134,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
     "name": "smwgraphics-redrawn-styled-porcupos",
     "aliases": [],
     "section": "smwgraphics",
@@ -1094,39 +1124,6 @@
         "download_url": "https://dl.smwcentral.net/43256/smb2%20Porcupos%20Redrawn.zip",
         "filename": "smb2 Porcupos Redrawn.zip",
         "size": 10679,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
-    "name": "smwgraphics-ribbon-toyland",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 42922,
-    "title": "Ribbon Toyland",
-    "authors": [
-      "Dispace"
-    ],
-    "tags": [
-      "bonus",
-      "house",
-      "interior",
-      "toy"
-    ],
-    "description": "Back to school themed toyland interior level, possible mario house or bonus rooms...<br>\r\nincluding 4 palette variants:<br>\r\nDaytime - Golden<br>\r\nMorning/Evening - Pink<br>\r\nNight - White/Purple<br>\r\nDusk/Dawn - Blue",
-    "latest_version": "smwc-42922-1787462415",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 42922,
-        "title": "Ribbon Toyland",
-        "version": "smwc-42922-1787462415",
-        "upstream_time": 1787462415,
-        "download_url": "https://dl.smwcentral.net/42922/SMWGFX-toyland.zip",
-        "filename": "SMWGFX-toyland.zip",
-        "size": 14075,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"
@@ -1164,11 +1161,11 @@
     ]
   },
   {
-    "name": "smwgraphics-silent-dragon-scene",
+    "name": "smwgraphics-silent-dragon-stage",
     "aliases": [],
     "section": "smwgraphics",
     "upstream_id": 43957,
-    "title": "Silent Dragon - Scene 3 (City)",
+    "title": "Silent Dragon - Stage 2 (City)",
     "authors": [
       "Roberto zampari"
     ],
@@ -1181,7 +1178,7 @@
     "versions": [
       {
         "upstream_id": 43957,
-        "title": "Silent Dragon - Scene 3 (City)",
+        "title": "Silent Dragon - Stage 2 (City)",
         "version": "smwc-43957-1796516683",
         "upstream_time": 1796516683,
         "download_url": "https://dl.smwcentral.net/43957/Silent-DragonScene3-1City.zip",

@@ -1,0 +1,35 @@
+{
+  "name": "smwpatches-pipe-lakitu-tweaker-dependence-customizable-priority",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 43857,
+  "title": "Pipe Lakitu Tweaker Dependence & Customizable Priority",
+  "authors": [
+    "DrAnas"
+  ],
+  "tags": [
+    "lakitu",
+    "oam",
+    "pipe lakitu",
+    "sprite"
+  ],
+  "description": "This patch rewrites part of the pipe Lakitu's GFX routine to allow you to change the palette via Tweaker/$15F6,x & also customize his priority against normal FG... with <b>zero freespace!</b>",
+  "latest_version": "V1.0",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 43857,
+      "title": "Pipe Lakitu Tweaker Dependence & Customizable Priority",
+      "version": "V1.0",
+      "upstream_time": 1796586420,
+      "download_url": "https://dl.smwcentral.net/43857/pipe_lakitu_tweaker_dependence.zip",
+      "filename": "pipe_lakitu_tweaker_dependence.zip",
+      "size": 1438,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

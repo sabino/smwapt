@@ -1,0 +1,34 @@
+{
+  "name": "smwmusic-pachio-kun-special",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 43052,
+  "title": "Pachio-kun Special 2 - The End",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "credits",
+    "overworld",
+    "space"
+  ],
+  "description": "The ending cutscenes/staff roll after completing Pachio-kun Special 2.",
+  "latest_version": "smwc-43052-1797074200",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 43052,
+      "title": "Pachio-kun Special 2 - The End",
+      "version": "smwc-43052-1797074200",
+      "upstream_time": 1797074200,
+      "download_url": "https://dl.smwcentral.net/43052/Pachio-kun%20Special%202%20-%20The%20End.zip",
+      "filename": "Pachio-kun Special 2 - The End.zip",
+      "size": 28847,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}
