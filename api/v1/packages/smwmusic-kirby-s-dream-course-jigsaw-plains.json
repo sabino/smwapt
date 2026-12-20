@@ -1,0 +1,35 @@
+{
+  "name": "smwmusic-kirby-s-dream-course-jigsaw-plains",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42972,
+  "title": "Kirby's Dream Course - Jigsaw Plains",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "athletic",
+    "grassland",
+    "mountain",
+    "upbeat"
+  ],
+  "description": "Course 4 of Kirby's Dream Course, taking place at fantasy hills and puzzle pipes.",
+  "latest_version": "smwc-42972-1797281876",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42972,
+      "title": "Kirby's Dream Course - Jigsaw Plains",
+      "version": "smwc-42972-1797281876",
+      "upstream_time": 1797281876,
+      "download_url": "https://dl.smwcentral.net/42972/Kirby%27s%20Dream%20Course%20-%20Jigsaw%20Plains_.zip",
+      "filename": "Kirby%27s Dream Course - Jigsaw Plains_.zip",
+      "size": 69391,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

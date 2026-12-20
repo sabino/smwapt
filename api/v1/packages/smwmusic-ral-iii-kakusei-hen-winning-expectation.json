@@ -1,0 +1,35 @@
+{
+  "name": "smwmusic-ral-iii-kakusei-hen-winning-expectation",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 43170,
+  "title": "Ral III: Kakusei-hen - Winning Expectation",
+  "authors": [
+    "Ahrion"
+  ],
+  "tags": [
+    "final",
+    "fire",
+    "retro",
+    "tense"
+  ],
+  "description": "This was my entry for Super Famicompo 8, which got 4th place in the Cover category.",
+  "latest_version": "smwc-43170-1797284049",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 43170,
+      "title": "Ral III: Kakusei-hen - Winning Expectation",
+      "version": "smwc-43170-1797284049",
+      "upstream_time": 1797284049,
+      "download_url": "https://dl.smwcentral.net/43170/Wining_Expectation.zip",
+      "filename": "Wining_Expectation.zip",
+      "size": 83879,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

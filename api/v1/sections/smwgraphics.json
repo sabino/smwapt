@@ -63,37 +63,6 @@
     ]
   },
   {
-    "name": "smwgraphics-brambles",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43038,
-    "title": "Brambles",
-    "authors": [
-      "Teyla"
-    ],
-    "tags": [
-      "jungle",
-      "sky"
-    ],
-    "description": "Brambles I made for my QLDC 2021 level, Curse of the Keys. They're GBA/DS styled-ish and blend well with my other tilesets. Since they only take 1 slot I would suggest mixing them with the wood/bridge tiles from my <a href=\"https://smwc.me/s/37476\" rel=\"noopener\">Radished Cliffside</a> set.<br>\r\n<br>\r\nNote that the sloped tiles are set to act like normal slopes (the upside-down ones as tileset-specifics). They need some kind of patch (Like <a href=\"https://smwc.me/s/27989\" rel=\"noopener\">This UberASM</a>) or custom block to achieve the effect.",
-    "latest_version": "smwc-43038-1787609487",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43038,
-        "title": "Brambles",
-        "version": "smwc-43038-1787609487",
-        "upstream_time": 1787609487,
-        "download_url": "https://dl.smwcentral.net/43038/Brambles-Fix.zip",
-        "filename": "Brambles-Fix.zip",
-        "size": 5566,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
     "name": "smwgraphics-burnt-luigi",
     "aliases": [],
     "section": "smwgraphics",
@@ -686,37 +655,6 @@
         "download_url": "https://dl.smwcentral.net/43070/Goemon%20New%20Age%20Shutsudou%21%20-%20Ice%20Tower%20%28Boss%20Room%29.zip",
         "filename": "Goemon New Age Shutsudou%21 - Ice Tower (Boss Room).zip",
         "size": 4521,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
-    "name": "smwgraphics-goemon-new-age-shutsudou-winter-withered-water-veil-front",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43058,
-    "title": "Goemon: New Age Shutsudou! - Winter-Withered Water Veil (Front)",
-    "authors": [
-      "Anorakun"
-    ],
-    "tags": [
-      "castle",
-      "eastern"
-    ],
-    "description": "The front portion image of the underwater stages from Goemon: New Age Shutsudou!.  Combine it with a layer 3 background for some amazing results.<br>\r\n<br>\r\nA good fit for temple levels.",
-    "latest_version": "smwc-43058-1787609707",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43058,
-        "title": "Goemon: New Age Shutsudou! - Winter-Withered Water Veil (Front)",
-        "version": "smwc-43058-1787609707",
-        "upstream_time": 1787609707,
-        "download_url": "https://dl.smwcentral.net/43058/Goemon%20New%20Age%20Shutsudou%21%20-%20Winter-Withered%20Water%20Veil%20%28Front%29.zip",
-        "filename": "Goemon New Age Shutsudou%21 - Winter-Withered Water Veil (Front).zip",
-        "size": 4449,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"
@@ -1559,6 +1497,68 @@
         "download_url": "https://dl.smwcentral.net/43501/WarioNWaluigiGFX.zip",
         "filename": "WarioNWaluigiGFX.zip",
         "size": 2331,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
+    "name": "smwgraphics-wild-woody-broadside-battle",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 43979,
+    "title": "Wild Woody - Broadside Battle",
+    "authors": [
+      "Roberto zampari"
+    ],
+    "tags": [
+      "ocean",
+      "ship"
+    ],
+    "description": "This is the background of the first level from the <b>Wild Woody</b> Sega CD game.<br>\r\nWhat do you think about this?",
+    "latest_version": "smwc-43979-1797200838",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 43979,
+        "title": "Wild Woody - Broadside Battle",
+        "version": "smwc-43979-1797200838",
+        "upstream_time": 1797200838,
+        "download_url": "https://dl.smwcentral.net/43979/WildWoody-Stage1Sea.zip",
+        "filename": "WildWoody-Stage1Sea.zip",
+        "size": 3964,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
+    "name": "smwgraphics-wye-s-font",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 43974,
+    "title": "wye's font 3",
+    "authors": [
+      "wye"
+    ],
+    "tags": [
+      "sans serif",
+      "script"
+    ],
+    "description": "A font I made for the <a href=\"https://www.smwcentral.net/?p=viewthread&t=133700\" rel=\"noopener\">2026 SMWC Advent</a>. It's bold, slanted (though not 100% consistently), and has occasional gaps that give it a bit of a chalkboard feel.<br>\r\n<br>\r\nI suggest using this font over<a href=\"https://www.smwcentral.net/?p=section&a=details&id=8929\" rel=\"noopener\"> the similar-looking one I made ages ago</a> (must have been around 2008 although the submission date now says 2014), but I'm submitting this as its own thing rather than an update.",
+    "latest_version": "smwc-43974-1797189009",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 43974,
+        "title": "wye's font 3",
+        "version": "smwc-43974-1797189009",
+        "upstream_time": 1797189009,
+        "download_url": "https://dl.smwcentral.net/43974/wyes-font-3.zip",
+        "filename": "wyes-font-3.zip",
+        "size": 1014,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"

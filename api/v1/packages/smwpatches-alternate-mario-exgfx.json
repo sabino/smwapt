@@ -1,0 +1,38 @@
+{
+  "name": "smwpatches-alternate-mario-exgfx",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 44085,
+  "title": "Alternate Mario ExGFX",
+  "authors": [
+    "Alcaro",
+    "Arinsu",
+    "MarioFanGamer",
+    "Thomas"
+  ],
+  "tags": [
+    "graphics",
+    "lorom",
+    "player",
+    "sa-1"
+  ],
+  "description": "This patch allows swapping Mario's graphics in a per-address basis, even while a level is running.<br>\r\nThis patch leaves GFX32 unused, so you can replace it with a 0KB graphics file to save space. It also frees its RAM area, giving you 24KiB of free RAM at $7E2000-$7ECFFF.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Tahixham\"><span title=\"Tahixham donated $25.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=5315\" style=\"color: #e2e78b;\" class=\"un\" rel=\"noopener\">Tahixham</a></span>.",
+  "latest_version": "2.0.1",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 44085,
+      "title": "Alternate Mario ExGFX",
+      "version": "2.0.1",
+      "upstream_time": 1797259454,
+      "download_url": "https://dl.smwcentral.net/44085/Alternate%20Mario%20ExGFX%20v2.0.1.zip",
+      "filename": "Alternate Mario ExGFX v2.0.1.zip",
+      "size": 25651,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

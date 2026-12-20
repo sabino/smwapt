@@ -1,0 +1,34 @@
+{
+  "name": "smwpatches-fix-unnecessary-overworld-tilemap-reload",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 44045,
+  "title": "Fix Unnecessary Overworld Tilemap Reload",
+  "authors": [
+    "yoshifanatic"
+  ],
+  "tags": [
+    "lorom",
+    "optimize",
+    "sa-1"
+  ],
+  "description": "Did you know that SMW reloads some of the overworld tilemaps when loading a level immediately after a No-Yoshi intro? Well, it does, so it wastes several frames worth of processing just so it can read a single byte of <a href=\"https://smwc.me/m/smw/ram/7EC800\" rel=\"noopener\">$7ED000</a> to store into <a href=\"https://smwc.me/m/smw/ram/7E13BF\" rel=\"noopener\">$13BF</a> after $7ED000 was overwritten by loading the No-Yoshi intro. Why doesn't it just store $13BF as soon as you try to load a level on the overworld, while $7ED000 still contains the correct data, I hear you ask? Because where's the Fun™ in that? But, for those of you that don't like unnecessarily extended load times, here is a patch for you.<br>\r\n<br>\r\nRequires no freespace, since this patch just uses part of the level load routine made useless by this patch.",
+  "latest_version": "1.0",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 44045,
+      "title": "Fix Unnecessary Overworld Tilemap Reload",
+      "version": "1.0",
+      "upstream_time": 1797360961,
+      "download_url": "https://dl.smwcentral.net/44045/NoReloadOWTilemapAfterNoYoshiIntro.zip",
+      "filename": "NoReloadOWTilemapAfterNoYoshiIntro.zip",
+      "size": 1681,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

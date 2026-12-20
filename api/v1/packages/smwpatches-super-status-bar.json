@@ -1,0 +1,38 @@
+{
+  "name": "smwpatches-super-status-bar",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 41589,
+  "title": "Super Status Bar",
+  "authors": [
+    "HammerBrother",
+    "Kaijyuu"
+  ],
+  "tags": [
+    "expansion",
+    "hud",
+    "lorom",
+    "sa-1",
+    "status bar",
+    "tile"
+  ],
+  "description": "This is a status bar hack that does the following:<br>\r\n<br>\r\n<ul>\r\n<li>Allows a non-ASM programmer to modify each and every tile in the 5 lines comprising the status bar. You can change any tile not modified by <span class=\"un-outer\" title=\"Smallhacker\"><span title=\"Smallhacker donated $80.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=75\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">Smallhacker</a></span>'s Status Bar editor tool or using the provided hex-edit patch <kbd>ModifySMWVanillaTiles.asm</kbd>.</li>\r\n<li>(advanced version only) Allows a non-ASM programmer to move the various counters (time, score, lives, coins, ect) anywhere on the status bar with ease. Also allows one to move the item box item anywhere on the screen (does not affect where it drops).</li>\r\n<li>Allows ASM programmers to change the tiles (and properties of those tiles) in their own custom sprites/patches/ect much more easily. No longer are you limited to the old 55 tiles; now it's 160 (a 32x5 grid of 8x8 tiles)</li>\r\n</ul><br>\r\n<br>\r\nComes with a compatibility and an advanced version. The compatibility version uses the old RAM addresses in addition to the new, so stuff like the newbie's custom boss should still work.<br>\r\nThe advanced version completely bypasses the old ram addresses and a few routines along with being much faster.<br>\r\n<br>\r\nSee readme for updates.",
+  "latest_version": "2.2.2",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 41589,
+      "title": "Super Status Bar",
+      "version": "2.2.2",
+      "upstream_time": 1797449831,
+      "download_url": "https://dl.smwcentral.net/41589/SuperStatusBar_v2_2_2.zip",
+      "filename": "SuperStatusBar_v2_2_2.zip",
+      "size": 341359,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "name": "uberasm-bouncy-mario",
   "aliases": [],
   "section": "uberasm",
-  "upstream_id": 43567,
+  "upstream_id": 43907,
   "title": "Bouncy Mario",
   "authors": [
     "SylvieWylviee"
@@ -14,17 +14,17 @@
     "sa-1"
   ],
   "description": "This causes Mario to bounce as if he were a ball; the height of his bounce is determined by the height he falls from and will lessen with subsequent bounces.",
-  "latest_version": "1.1.1",
+  "latest_version": "v2.0.2",
   "install_kind": "uber_asm",
   "versions": [
     {
-      "upstream_id": 43567,
+      "upstream_id": 43907,
       "title": "Bouncy Mario",
-      "version": "1.1.1",
-      "upstream_time": 1796075233,
-      "download_url": "https://dl.smwcentral.net/43567/Bouncy%20Mario.zip",
-      "filename": "Bouncy Mario.zip",
-      "size": 455,
+      "version": "v2.0.2",
+      "upstream_time": 1797717372,
+      "download_url": "https://dl.smwcentral.net/43907/BouncyMario.zip",
+      "filename": "BouncyMario.zip",
+      "size": 726,
       "sha256": null,
       "dependencies": [
         "uberasm-tool"

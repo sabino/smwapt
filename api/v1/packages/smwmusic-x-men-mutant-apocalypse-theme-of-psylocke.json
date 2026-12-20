@@ -1,0 +1,37 @@
+{
+  "name": "smwmusic-x-men-mutant-apocalypse-theme-of-psylocke",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 43166,
+  "title": "X-Men: Mutant Apocalypse - Theme of Psylocke",
+  "authors": [
+    "SiameseTwins"
+  ],
+  "tags": [
+    "abstract",
+    "night",
+    "sky",
+    "space",
+    "upbeat",
+    "urban"
+  ],
+  "description": "Plays during Psylocke's first mission in the game.",
+  "latest_version": "smwc-43166-1797288314",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 43166,
+      "title": "X-Men: Mutant Apocalypse - Theme of Psylocke",
+      "version": "smwc-43166-1797288314",
+      "upstream_time": 1797288314,
+      "download_url": "https://dl.smwcentral.net/43166/X-Men%20-%20Mutant%20Apocalypse%20~%20Theme%20of%20Psylocke.zip",
+      "filename": "X-Men - Mutant Apocalypse ~ Theme of Psylocke.zip",
+      "size": 61999,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

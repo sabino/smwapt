@@ -1,0 +1,34 @@
+{
+  "name": "smwmusic-cory-in-the-house-ds-boss-fight",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42960,
+  "title": "Cory in the House (DS) - Boss Fight",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "boss",
+    "chase",
+    "tense"
+  ],
+  "description": "Plays during boss fights.",
+  "latest_version": "smwc-42960-1797288638",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42960,
+      "title": "Cory in the House (DS) - Boss Fight",
+      "version": "smwc-42960-1797288638",
+      "upstream_time": 1797288638,
+      "download_url": "https://dl.smwcentral.net/42960/Cory%20in%20the%20House%20-%20Boss%20Fight.zip",
+      "filename": "Cory in the House - Boss Fight.zip",
+      "size": 70336,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

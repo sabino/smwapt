@@ -1,0 +1,35 @@
+{
+  "name": "smwmusic-neon-genesis-evangelion-a-cruel-angel-s-thesis",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 43177,
+  "title": "Neon Genesis Evangelion - A Cruel Angel's Thesis",
+  "authors": [
+    "Segment1Zone2"
+  ],
+  "tags": [
+    "menu",
+    "overworld",
+    "title",
+    "upbeat"
+  ],
+  "description": "A Cruel Angel's Thesis from Neon Genesis Evangelion ported on request for <span class=\"un-outer\" title=\"rottenangle\"><a href=\"/?p=profile&amp;id=54421\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">rottenangle</a></span>'s hack, <a href=\"https://smwc.me/s/43073\" rel=\"noopener\">Cruel Angel World</a>.<br>\r\n<br>\r\nContains has two version:<br>\r\n<b>Lower Echo</b> - Omits Thunder, Yoshi and Bonus End.<br>\r\n<b>Original</b> - Omits the above, as well as Miss and Stage Clear.",
+  "latest_version": "smwc-43177-1797287463",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 43177,
+      "title": "Neon Genesis Evangelion - A Cruel Angel's Thesis",
+      "version": "smwc-43177-1797287463",
+      "upstream_time": 1797287463,
+      "download_url": "https://dl.smwcentral.net/43177/Neon%20Genesis%20Evangelion%20-%20A%20Cruel%20Angel%27s%20Thesis%20%28RS3%29.zip",
+      "filename": "Neon Genesis Evangelion - A Cruel Angel%27s Thesis (RS3).zip",
+      "size": 140095,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

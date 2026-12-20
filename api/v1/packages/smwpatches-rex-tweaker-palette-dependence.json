@@ -1,0 +1,37 @@
+{
+  "name": "smwpatches-rex-tweaker-palette-dependence",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 44129,
+  "title": "Rex Tweaker Palette Dependence",
+  "authors": [
+    "DrAnas"
+  ],
+  "tags": [
+    "lorom",
+    "oam",
+    "rex",
+    "sa-1",
+    "sprite",
+    "tweaker"
+  ],
+  "description": "This patch rewrites the end of the rex's GFX routine to sneak in the Tweaker palette/sprite page setting so that you cannot <i>only</i> freely change the palette with Tweaker, but you can also freely control his palette via external means such as UberASM!<br>\r\n<br>\r\n<b>Zero freespace required</b>, as the rewrite fits perfectly within the original space.",
+  "latest_version": "smwc-44129-1797538449",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 44129,
+      "title": "Rex Tweaker Palette Dependence",
+      "version": "smwc-44129-1797538449",
+      "upstream_time": 1797538449,
+      "download_url": "https://dl.smwcentral.net/44129/rex_tweaker_pal.zip",
+      "filename": "rex_tweaker_pal.zip",
+      "size": 1487,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

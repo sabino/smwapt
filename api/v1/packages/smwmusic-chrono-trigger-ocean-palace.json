@@ -1,0 +1,45 @@
+{
+  "name": "smwmusic-chrono-trigger-ocean-palace",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 43097,
+  "title": "Chrono Trigger - Ocean Palace",
+  "authors": [
+    "MercuryPenny"
+  ],
+  "tags": [
+    "airship",
+    "castle",
+    "cave",
+    "cutscene",
+    "final",
+    "fire",
+    "industrial",
+    "mysterious",
+    "ruins",
+    "sad",
+    "sky",
+    "temple",
+    "tense",
+    "water"
+  ],
+  "description": "A climactic and melancholy piece of music from the Ocean Palace in Chrono Trigger.",
+  "latest_version": "smwc-43097-1797283450",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 43097,
+      "title": "Chrono Trigger - Ocean Palace",
+      "version": "smwc-43097-1797283450",
+      "upstream_time": 1797283450,
+      "download_url": "https://dl.smwcentral.net/43097/oceanpalace.zip",
+      "filename": "oceanpalace.zip",
+      "size": 32125,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

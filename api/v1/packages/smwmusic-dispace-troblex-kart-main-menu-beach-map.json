@@ -1,0 +1,40 @@
+{
+  "name": "smwmusic-dispace-troblex-kart-main-menu-beach-map",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 43056,
+  "title": "Dispace Troblex Kart - Main Menu (Beach Map)",
+  "authors": [
+    "Dispace"
+  ],
+  "tags": [
+    "abstract",
+    "beach",
+    "ice",
+    "overworld",
+    "sky",
+    "snow",
+    "town",
+    "urban",
+    "water"
+  ],
+  "description": "My original racing menu music but beach overworld map remix, also other theme may fit: Abstract, Ice, Sky, City, \"Mario Kart Circuits\", etc",
+  "latest_version": "smwc-43056-1797276207",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 43056,
+      "title": "Dispace Troblex Kart - Main Menu (Beach Map)",
+      "version": "smwc-43056-1797276207",
+      "upstream_time": 1797276207,
+      "download_url": "https://dl.smwcentral.net/43056/beach%20circuit%20map.zip",
+      "filename": "beach circuit map.zip",
+      "size": 26060,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

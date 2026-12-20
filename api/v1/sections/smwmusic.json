@@ -72,45 +72,6 @@
     ]
   },
   {
-    "name": "smwmusic-blastar-boss",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 42794,
-    "title": "Blastar - Boss 5",
-    "authors": [
-      "Margulan"
-    ],
-    "tags": [
-      "boss",
-      "cave",
-      "chaotic",
-      "chase",
-      "dark",
-      "industrial",
-      "sewer",
-      "tense"
-    ],
-    "description": "Boss 5 or music 14 from technical hardcore amiga game.<br>\r\nGood for underground and hardcore levels.",
-    "latest_version": "smwc-42794-1793372720",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 42794,
-        "title": "Blastar - Boss 5",
-        "version": "smwc-42794-1793372720",
-        "upstream_time": 1793372720,
-        "download_url": "https://dl.smwcentral.net/42794/Blastar_Boss_5.zip",
-        "filename": "Blastar_Boss_5.zip",
-        "size": 61426,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
     "name": "smwmusic-bourbon-town",
     "aliases": [],
     "section": "smwmusic",
@@ -152,7 +113,7 @@
     "upstream_id": 42766,
     "title": "Chrono Trigger - Ayla's Theme",
     "authors": [
-      "monkey03297"
+      "Culicidae653"
     ],
     "tags": [
       "boss"
@@ -178,52 +139,147 @@
     ]
   },
   {
-    "name": "smwmusic-cldc",
+    "name": "smwmusic-chrono-trigger-ocean-palace",
     "aliases": [],
     "section": "smwmusic",
-    "upstream_id": 42759,
-    "title": "CLDC '13: Yoshi's Treasure Hunt - Ruins",
+    "upstream_id": 43097,
+    "title": "Chrono Trigger - Ocean Palace",
     "authors": [
-      "Moose"
+      "MercuryPenny"
     ],
     "tags": [
+      "airship",
       "castle",
       "cave",
-      "dark",
-      "forest",
-      "jungle",
+      "cutscene",
+      "final",
+      "fire",
+      "industrial",
       "mysterious",
       "ruins",
-      "swamp",
+      "sad",
+      "sky",
       "temple",
+      "tense",
       "water"
     ],
-    "description": "one of two pieces written for Gregor's chocolate level design entry. this plays in the interior ruins section",
-    "latest_version": "smwc-42759-1793208440",
+    "description": "A climactic and melancholy piece of music from the Ocean Palace in Chrono Trigger.",
+    "latest_version": "smwc-43097-1797283450",
     "install_kind": "add_music_k_music",
     "versions": [
       {
-        "upstream_id": 42759,
-        "title": "CLDC '13: Yoshi's Treasure Hunt - Ruins",
-        "version": "smwc-42759-1793208440",
-        "upstream_time": 1793208440,
-        "download_url": "https://dl.smwcentral.net/42759/cldc13-descent.zip",
-        "filename": "cldc13-descent.zip",
-        "size": 32600,
+        "upstream_id": 43097,
+        "title": "Chrono Trigger - Ocean Palace",
+        "version": "smwc-43097-1797283450",
+        "upstream_time": 1797283450,
+        "download_url": "https://dl.smwcentral.net/43097/oceanpalace.zip",
+        "filename": "oceanpalace.zip",
+        "size": 32125,
         "sha256": null,
         "dependencies": [
           "addmusick"
         ],
         "install_kind": "add_music_k_music"
-      },
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-cool-spot-genesis-rave-dancetune",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 43124,
+    "title": "Cool Spot (Genesis) - Rave Dancetune",
+    "authors": [
+      "Dzing"
+    ],
+    "tags": [
+      "athletic",
+      "bonus",
+      "chase",
+      "tense"
+    ],
+    "description": "Requested by <span class=\"un-outer\" title=\"Zavok\"><span title=\"It's Zavok's 8-year anniversary today!\" class=\"icon icon-anniversary\"></span><a href=\"/?p=profile&amp;id=36942\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Zavok</a></span>.<br>\r\nIntro can be turned on and off by setting the INTRO setting in the MML.",
+    "latest_version": "smwc-43124-1797288020",
+    "install_kind": "add_music_k_music",
+    "versions": [
       {
-        "upstream_id": 42758,
-        "title": "CLDC '13: Yoshi's Treasure Hunt - Jungle",
-        "version": "smwc-42758-1793208434",
-        "upstream_time": 1793208434,
-        "download_url": "https://dl.smwcentral.net/42758/cldc13-bongos.zip",
-        "filename": "cldc13-bongos.zip",
-        "size": 31698,
+        "upstream_id": 43124,
+        "title": "Cool Spot (Genesis) - Rave Dancetune",
+        "version": "smwc-43124-1797288020",
+        "upstream_time": 1797288020,
+        "download_url": "https://dl.smwcentral.net/43124/ravedancetune.zip",
+        "filename": "ravedancetune.zip",
+        "size": 67220,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-cory-in-the-house-ds-boss-fight",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42960,
+    "title": "Cory in the House (DS) - Boss Fight",
+    "authors": [
+      "Fullcannon"
+    ],
+    "tags": [
+      "boss",
+      "chase",
+      "tense"
+    ],
+    "description": "Plays during boss fights.",
+    "latest_version": "smwc-42960-1797288638",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42960,
+        "title": "Cory in the House (DS) - Boss Fight",
+        "version": "smwc-42960-1797288638",
+        "upstream_time": 1797288638,
+        "download_url": "https://dl.smwcentral.net/42960/Cory%20in%20the%20House%20-%20Boss%20Fight.zip",
+        "filename": "Cory in the House - Boss Fight.zip",
+        "size": 70336,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-daily-wind",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42925,
+    "title": "Daily Wind",
+    "authors": [
+      "Fullcannon"
+    ],
+    "tags": [
+      "athletic",
+      "cutscene",
+      "grassland",
+      "snow",
+      "town"
+    ],
+    "description": "An updated version to one of my lost hourly tunes in fresh paint and new overall mixing, adding more expression to the winds and improving the quality of drums and rhythm guitars to keep up playing with the moving chords.",
+    "latest_version": "smwc-42925-1797282199",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42925,
+        "title": "Daily Wind",
+        "version": "smwc-42925-1797282199",
+        "upstream_time": 1797282199,
+        "download_url": "https://dl.smwcentral.net/42925/Super%20Famicompo%208%20-%20Daily%20Wind_.zip",
+        "filename": "Super Famicompo 8 - Daily Wind_.zip",
+        "size": 67918,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -268,6 +324,46 @@
     ]
   },
   {
+    "name": "smwmusic-dispace-troblex-kart-main-menu-beach-map",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 43056,
+    "title": "Dispace Troblex Kart - Main Menu (Beach Map)",
+    "authors": [
+      "Dispace"
+    ],
+    "tags": [
+      "abstract",
+      "beach",
+      "ice",
+      "overworld",
+      "sky",
+      "snow",
+      "town",
+      "urban",
+      "water"
+    ],
+    "description": "My original racing menu music but beach overworld map remix, also other theme may fit: Abstract, Ice, Sky, City, \"Mario Kart Circuits\", etc",
+    "latest_version": "smwc-43056-1797276207",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 43056,
+        "title": "Dispace Troblex Kart - Main Menu (Beach Map)",
+        "version": "smwc-43056-1797276207",
+        "upstream_time": 1797276207,
+        "download_url": "https://dl.smwcentral.net/43056/beach%20circuit%20map.zip",
+        "filename": "beach circuit map.zip",
+        "size": 26060,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
     "name": "smwmusic-earthbound-battle-against-a-machine",
     "aliases": [],
     "section": "smwmusic",
@@ -294,6 +390,44 @@
         "download_url": "https://dl.smwcentral.net/43203/Earthbound%20-%20Battle%20Against%20a%20Machine.zip",
         "filename": "Earthbound - Battle Against a Machine.zip",
         "size": 41353,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-f-zero-port-town-castle-styled",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 43057,
+    "title": "F-Zero - Port Town (Castle Styled)",
+    "authors": [
+      "Dispace"
+    ],
+    "tags": [
+      "castle",
+      "dark",
+      "final",
+      "haunted",
+      "overworld",
+      "ruins",
+      "spooky"
+    ],
+    "description": "I gotta remixed from F-Zero SNES but SMAS Style castle remix but i use sample \"Dong!!!\" for impact sfx, Could fit on Castle/Fortress Levels or Bowser/Dark Overworld Map",
+    "latest_version": "smwc-43057-1797276209",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 43057,
+        "title": "F-Zero - Port Town (Castle Styled)",
+        "version": "smwc-43057-1797276209",
+        "upstream_time": 1797276209,
+        "download_url": "https://dl.smwcentral.net/43057/port%20town%20castle.zip",
+        "filename": "port town castle.zip",
+        "size": 48428,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -532,42 +666,6 @@
     ]
   },
   {
-    "name": "smwmusic-harukanaru-augusta-for-windows-course-bgm",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 42912,
-    "title": "Harukanaru Augusta for Windows - Course BGM 1",
-    "authors": [
-      "Fullcannon"
-    ],
-    "tags": [
-      "forest",
-      "grassland",
-      "sea",
-      "sky",
-      "upbeat"
-    ],
-    "description": "First of the three chronological in-game themes heard during the Augusta golf course of Harukanaru Augusta for Windows (PC).",
-    "latest_version": "smwc-42912-1793208652",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 42912,
-        "title": "Harukanaru Augusta for Windows - Course BGM 1",
-        "version": "smwc-42912-1793208652",
-        "upstream_time": 1793208652,
-        "download_url": "https://dl.smwcentral.net/42912/Harukanaru%20Augusta%20for%20Windows%20-%20Course%20BGM%201.zip",
-        "filename": "Harukanaru Augusta for Windows - Course BGM 1.zip",
-        "size": 84209,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
     "name": "smwmusic-is-sound-emulator-se-snddat-bin",
     "aliases": [],
     "section": "smwmusic",
@@ -593,42 +691,6 @@
         "download_url": "https://dl.smwcentral.net/43050/IS%20Sound%20Emulator%20SE%20-%20SNDDAT.BIN.zip",
         "filename": "IS Sound Emulator SE - SNDDAT.BIN.zip",
         "size": 35810,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-jojo-s-bizarre-adventure-golden-wind-il-vento-d-oro-star-mix",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 42303,
-    "title": "JoJo's Bizarre Adventure: Golden Wind - il vento d'oro (Star-mix)",
-    "authors": [
-      "Hooded Edge"
-    ],
-    "tags": [
-      "cutscene",
-      "p-switch",
-      "star",
-      "tense",
-      "upbeat"
-    ],
-    "description": "<center><img src=\"https://media1.tenor.com/m/-5Lpvgh3MAAAAAAC/giorno-tea.gif\" alt=\"\"></center><br>\r\n<br>\r\nDid a short star-mix of <b><a href=\"https://youtu.be/U0TXIXTzJEY\" rel=\"noopener nofollow\">il vento d'oro</a></b> from <i>JoJo's Bizarre Adventure: Golden Wind</i>. Look, I already did Steel Ball Run's theme, so I had to do Golden Wind's theme too!!<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. Lead is @1 (Default Version)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span><br>\r\nㅤ2. Lead is @7 (Funny Version)<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. Skips the Intro (INTRO Skipped)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span> <br>\r\nㅤ2. Enables the Intro (INTRO Enabled)",
-    "latest_version": "smwc-42303-1793041066",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 42303,
-        "title": "JoJo's Bizarre Adventure: Golden Wind - il vento d'oro (Star-mix)",
-        "version": "smwc-42303-1793041066",
-        "upstream_time": 1793041066,
-        "download_url": "https://dl.smwcentral.net/42303/il%20vento%20d%27oro%20%28Star-mix%29.zip",
-        "filename": "il vento d%27oro (Star-mix).zip",
-        "size": 125589,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -782,6 +844,76 @@
     ]
   },
   {
+    "name": "smwmusic-kirby-s-dream-course-jigsaw-plains",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42972,
+    "title": "Kirby's Dream Course - Jigsaw Plains",
+    "authors": [
+      "Fullcannon"
+    ],
+    "tags": [
+      "athletic",
+      "grassland",
+      "mountain",
+      "upbeat"
+    ],
+    "description": "Course 4 of Kirby's Dream Course, taking place at fantasy hills and puzzle pipes.",
+    "latest_version": "smwc-42972-1797281876",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42972,
+        "title": "Kirby's Dream Course - Jigsaw Plains",
+        "version": "smwc-42972-1797281876",
+        "upstream_time": 1797281876,
+        "download_url": "https://dl.smwcentral.net/42972/Kirby%27s%20Dream%20Course%20-%20Jigsaw%20Plains_.zip",
+        "filename": "Kirby%27s Dream Course - Jigsaw Plains_.zip",
+        "size": 69391,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-mario-pinball-land-cheep-cheep-pufferfish-battle",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 44094,
+    "title": "Mario Pinball Land - Cheep Cheep Pufferfish Battle",
+    "authors": [
+      "Dzing"
+    ],
+    "tags": [
+      "boss",
+      "upbeat",
+      "urban",
+      "water"
+    ],
+    "description": "Annual Mario Pinball Land port.<br>\r\nTo celebrate 10 000 songs on the site we brought in the famous singer Delay Lama for this one.<br>\r\n(Breaks slightly with tradition as this uses some samples)",
+    "latest_version": "smwc-44094-1797288646",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 44094,
+        "title": "Mario Pinball Land - Cheep Cheep Pufferfish Battle",
+        "version": "smwc-44094-1797288646",
+        "upstream_time": 1797288646,
+        "download_url": "https://dl.smwcentral.net/44094/cheepcheep.zip",
+        "filename": "cheepcheep.zip",
+        "size": 60011,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
     "name": "smwmusic-masters-98-harukanaru-augusta-course-bgm",
     "aliases": [],
     "section": "smwmusic",
@@ -809,6 +941,41 @@
         "download_url": "https://dl.smwcentral.net/42914/Masters%20%2798%20Harukanaru%20Augusta%20-%20Course%20BGM%203.zip",
         "filename": "Masters %2798 Harukanaru Augusta - Course BGM 3.zip",
         "size": 82953,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-neon-genesis-evangelion-a-cruel-angel-s-thesis",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 43177,
+    "title": "Neon Genesis Evangelion - A Cruel Angel's Thesis",
+    "authors": [
+      "Segment1Zone2"
+    ],
+    "tags": [
+      "menu",
+      "overworld",
+      "title",
+      "upbeat"
+    ],
+    "description": "A Cruel Angel's Thesis from Neon Genesis Evangelion ported on request for <span class=\"un-outer\" title=\"rottenangle\"><a href=\"/?p=profile&amp;id=54421\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">rottenangle</a></span>'s hack, <a href=\"https://smwc.me/s/43073\" rel=\"noopener\">Cruel Angel World</a>.<br>\r\n<br>\r\nContains has two version:<br>\r\n<b>Lower Echo</b> - Omits Thunder, Yoshi and Bonus End.<br>\r\n<b>Original</b> - Omits the above, as well as Miss and Stage Clear.",
+    "latest_version": "smwc-43177-1797287463",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 43177,
+        "title": "Neon Genesis Evangelion - A Cruel Angel's Thesis",
+        "version": "smwc-43177-1797287463",
+        "upstream_time": 1797287463,
+        "download_url": "https://dl.smwcentral.net/43177/Neon%20Genesis%20Evangelion%20-%20A%20Cruel%20Angel%27s%20Thesis%20%28RS3%29.zip",
+        "filename": "Neon Genesis Evangelion - A Cruel Angel%27s Thesis (RS3).zip",
+        "size": 140095,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -962,6 +1129,41 @@
     ]
   },
   {
+    "name": "smwmusic-ral-iii-kakusei-hen-winning-expectation",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 43170,
+    "title": "Ral III: Kakusei-hen - Winning Expectation",
+    "authors": [
+      "Ahrion"
+    ],
+    "tags": [
+      "final",
+      "fire",
+      "retro",
+      "tense"
+    ],
+    "description": "This was my entry for Super Famicompo 8, which got 4th place in the Cover category.",
+    "latest_version": "smwc-43170-1797284049",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 43170,
+        "title": "Ral III: Kakusei-hen - Winning Expectation",
+        "version": "smwc-43170-1797284049",
+        "upstream_time": 1797284049,
+        "download_url": "https://dl.smwcentral.net/43170/Wining_Expectation.zip",
+        "filename": "Wining_Expectation.zip",
+        "size": 83879,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
     "name": "smwmusic-rhythm-heaven-groove-disc-dog",
     "aliases": [],
     "section": "smwmusic",
@@ -1026,39 +1228,6 @@
         "download_url": "https://dl.smwcentral.net/42367/Trade%20Off.zip",
         "filename": "Trade Off.zip",
         "size": 33019,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-rudra-no-hihou-dance-with-the-zombie",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 42659,
-    "title": "Rudra no Hihou - Dance with the Zombie",
-    "authors": [
-      "NamyX"
-    ],
-    "tags": [
-      "ghost house",
-      "night"
-    ],
-    "description": "Dance with the Zombie from Rudra no Hihou",
-    "latest_version": "smwc-42659-1793307537",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 42659,
-        "title": "Rudra no Hihou - Dance with the Zombie",
-        "version": "smwc-42659-1793307537",
-        "upstream_time": 1793307537,
-        "download_url": "https://dl.smwcentral.net/42659/RnH%20Dance%20with%20the%20Zombie.zip",
-        "filename": "RnH Dance with the Zombie.zip",
-        "size": 69174,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -1174,66 +1343,34 @@
     ]
   },
   {
-    "name": "smwmusic-steel-ball-run-jojo-s-bizarre-adventure-dance-with-steel-ball-run-star-mix",
+    "name": "smwmusic-super-adventure-island-ice-groove",
     "aliases": [],
     "section": "smwmusic",
-    "upstream_id": 42297,
-    "title": "Steel Ball Run: JoJo's Bizarre Adventure - Dance with STEEL BALL RUN (Star-mix)",
+    "upstream_id": 43169,
+    "title": "Super Adventure Island - Ice Groove",
     "authors": [
-      "Hooded Edge"
+      "SiameseTwins"
     ],
     "tags": [
-      "cutscene",
-      "p-switch",
-      "star",
-      "tense",
-      "upbeat"
+      "athletic",
+      "beach",
+      "jungle",
+      "mountain",
+      "snow",
+      "urban"
     ],
-    "description": "<center><img src=\"https://media1.tenor.com/m/fbBOQI9UqgoAAAAd/gyro-zeppeli-jojo%27s-bizarre-adventure.gif\" alt=\"\"></center><br>\r\n<br>\r\nDid a short star-mix of <b><a href=\"https://youtu.be/AFZFhMyiSZ8\" rel=\"noopener nofollow\">Dance with STEEL BALL RUN</a></b> from <i>Steel Ball Run: JoJo's Bizarre Adventure</i> because I haven't done anything Jojo related in a while, and I thought I'd shit this one out before I get to doing real stuff with the series again.<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. C (Original Pitch)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span><br>\r\nㅤ2. B Minor (Custom Pitch 1)<br>\r\nㅤ3. C# Minor (Custom Pitch 2)<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. Skips the Intro (INTRO Skipped)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span> <br>\r\nㅤ2. Enables the Intro (INTRO Enabled)",
-    "latest_version": "smwc-42297-1793041049",
+    "description": "Plays during the snow mountain level in Super Adventure Island.",
+    "latest_version": "smwc-43169-1797288629",
     "install_kind": "add_music_k_music",
     "versions": [
       {
-        "upstream_id": 42297,
-        "title": "Steel Ball Run: JoJo's Bizarre Adventure - Dance with STEEL BALL RUN (Star-mix)",
-        "version": "smwc-42297-1793041049",
-        "upstream_time": 1793041049,
-        "download_url": "https://dl.smwcentral.net/42297/Dance%20with%20STEEL%20BALL%20RUN%20%28Star-mix%29.zip",
-        "filename": "Dance with STEEL BALL RUN (Star-mix).zip",
-        "size": 186863,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-super-mario-sunshine-shadow-mario",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 42685,
-    "title": "Super Mario Sunshine - Shadow Mario",
-    "authors": [
-      "NamyX"
-    ],
-    "tags": [
-      "boss",
-      "tense"
-    ],
-    "description": "The song that plays when you chase Shadow Mario in SMS.<br>\r\n<br>\r\nNote: Incompatible with Bonus End.",
-    "latest_version": "smwc-42685-1793115260",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 42685,
-        "title": "Super Mario Sunshine - Shadow Mario",
-        "version": "smwc-42685-1793115260",
-        "upstream_time": 1793115260,
-        "download_url": "https://dl.smwcentral.net/42685/Shadow%20Mario.zip",
-        "filename": "Shadow Mario.zip",
-        "size": 103597,
+        "upstream_id": 43169,
+        "title": "Super Adventure Island - Ice Groove",
+        "version": "smwc-43169-1797288629",
+        "upstream_time": 1797288629,
+        "download_url": "https://dl.smwcentral.net/43169/Super%20Adventure%20Island%20-%20Ice%20Groove.zip",
+        "filename": "Super Adventure Island - Ice Groove.zip",
+        "size": 73167,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -1372,45 +1509,6 @@
     ]
   },
   {
-    "name": "smwmusic-the-legend-of-zelda-ocarina-of-time-bring-the-heat-in-gerudo-valley-remix",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 42782,
-    "title": "The Legend of Zelda: Ocarina of Time - Bring the Heat in!! 🔥 ~ Gerudo Valley (Remix)",
-    "authors": [
-      "Hooded Edge"
-    ],
-    "tags": [
-      "bonus",
-      "credits",
-      "desert",
-      "mountain",
-      "ruins",
-      "temple",
-      "tense",
-      "upbeat"
-    ],
-    "description": "<center><span style=\"font-size: 18pt;\"><a href=\"https://youtu.be/TqoJAyt4NQ4?t=6\" rel=\"noopener nofollow\">❝ 𝙄 𝘽𝙐𝙏𝙏𝙀𝙍 𝙄𝙏 𝙐𝙋 𝙐𝙋<b><i>!!</i></b> 𝙄 𝘽𝙐𝙏𝙏𝙀𝙍 𝙄𝙏 𝙐𝙋 𝙐𝙋<b><i>!!</i></b> ❞</a></span><br>\r\nㅤ<span style=\"font-size: 8pt;\">- Smooth McGroove (2013)</span><br>\r\n<a href=\"https://cardsagaswars.wordpress.com/\" rel=\"noopener nofollow\"><img src=\"https://bin.smwcentral.net/u/23547/Link%2B%255BCard%2BSaga%2BWars%255D.webp\" alt=\"\"></a></center><br>\r\nDid a special arrangement of <b><a href=\"https://youtu.be/0hEYvdMoF2g\" rel=\"noopener nofollow\">THE WORLD'S</a> <a href=\"https://youtu.be/X0_wnfI5ey4\" rel=\"noopener nofollow\">GREATEST ZELDA</a> <a href=\"https://youtu.be/8cuv2fXQ9_M\" rel=\"noopener nofollow\">/ DESERT</a> <a href=\"https://youtu.be/y1TUzRxSPwg\" rel=\"noopener nofollow\">THEME</a></b> from <i>The Legend of Zelda: Ocarina of Time</i>. This was one of the few songs I've been holding off doing until the moment was right because I really wanted to make this remix something else. Gerudo Valley is one of my favorite songs of all-time, despite mostly hearing it in games outside of its original source material (i.e. Nintendo Land, Smash 4, Cadence of Hyrule, etc.).<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. Original Echo Delay, but sacrifices SMW-Compatibility (OG Echo)ㅤ<span style=\"color: #C291EB;\">[Listening-Only]</span><br>\r\nㅤ2. Decreased Echo Delay (LOWER Echo)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span><br>\r\nㅤㅤ ♠  What's disabled:<br>\r\nㅤㅤㅤ  -  \"Bonus End\" (@7)<br>\r\nㅤㅤㅤ  -  \"P-Switch\" (@12) <span style=\"color: #3DDA8D;\">← (\"SBM2 Synth Brass.brr\" is in its place in case you really need it)</span><br>\r\nㅤㅤㅤ  -  Thunder SFX<br>\r\nㅤ3. Decreased Echo Delay & Cut Intro (INTRO Cut)<br>\r\nㅤㅤ ♠  What's disabled:<br>\r\nㅤㅤㅤ  -  \"Bonus End\" (@7)<br>\r\nㅤㅤㅤ  -  \"P-Switch\" (@12) <span style=\"color: #3DDA8D;\">← (\"SBM2 Synth Brass.brr\" is in its place in case you really need it)</span><br>\r\nㅤㅤㅤ  -  Thunder SFX<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable pitches for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. F# Minor w/ Slight Detune (Remix Pitch)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span><br>\r\nㅤ2. F# Minor (Original Pitch)<br>\r\nㅤ3. G Minor (Custom Pitch 1)<br>\r\nㅤ4. E Minor (Custom Pitch 2)<br>\r\nㅤ5. F Minor (Custom Pitch 2)",
-    "latest_version": "smwc-42782-1793113618",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 42782,
-        "title": "The Legend of Zelda: Ocarina of Time - Bring the Heat in!! 🔥 ~ Gerudo Valley (Remix)",
-        "version": "smwc-42782-1793113618",
-        "upstream_time": 1793113618,
-        "download_url": "https://dl.smwcentral.net/42782/Bring%20the%20Heat%20in%21%21.zip",
-        "filename": "Bring the Heat in%21%21.zip",
-        "size": 753883,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
     "name": "smwmusic-tiger-mission-high-score",
     "aliases": [],
     "section": "smwmusic",
@@ -1439,47 +1537,6 @@
         "download_url": "https://dl.smwcentral.net/42575/Tiger%20Mission%20High%20Score.zip",
         "filename": "Tiger Mission High Score.zip",
         "size": 22447,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-touhou-gouyoku-ibun-sunken-fossil-world-the-great-pillars-of-war-the-venerable-ancient-battlefield-remix",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 42485,
-    "title": "Touhou Gouyoku Ibun ~ Sunken Fossil World - The Great Pillars of War 🍁 ~ The Venerable Ancient Battlefield (Remix)",
-    "authors": [
-      "Hooded Edge"
-    ],
-    "tags": [
-      "athletic",
-      "boss",
-      "chaotic",
-      "chase",
-      "dark",
-      "final",
-      "fire",
-      "mountain",
-      "tense",
-      "upbeat"
-    ],
-    "description": "<center><span style=\"font-size: 18pt;\"><span style=\"color: #DF4C4F;\">❝ 𝐀 𝐠𝐨𝐝 𝐦𝐮𝐬𝐭 𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐭𝐞 𝐚𝐥𝐥 𝐰𝐡𝐨 𝐨𝐩𝐩𝐨𝐬𝐞 𝐭𝐡𝐞𝐢𝐫 𝐬𝐭𝐫𝐮𝐠𝐠𝐥𝐞 𝐟𝐨𝐫 𝐟𝐚𝐢𝐭𝐡, 𝐨𝐧𝐞 𝐛𝐲 𝐨𝐧𝐞. ❞</span></span><br>\r\nㅤ<span style=\"font-size: 8pt;\">- Kanako Yasaka, <i>東方風神録 ~ Mountain of Faith</i> (2007)</span><br>\r\n<br>\r\nㅤㅤ<img src=\"https://bin.smwcentral.net/u/23547/Kanako%2BYasaka.webp\" alt=\"\"></center><br>\r\n<br>\r\nDid an arrangement of Kanako Yasaka's theme, <b><a href=\"https://youtu.be/ssh_Ufp1AKw\" rel=\"noopener nofollow\">The Venerable Ancient Battlefield ~</a> <a href=\"https://youtu.be/uXlqR94K0sM\" rel=\"noopener nofollow\">Suwa Foughten Field</a></b>, from <i>Touhou 17.5 Gouyoku Ibun ~ Sunken Fossil World</i> (originally from <i>Touhou 10 Fuujinroku ~ Mountain of Faith</i>). It's been a hot minute since my last Touhou remix (which is crazy given how addicted I am to Touhou music). I'm in the mood for some intense (and I mean <b><i>INTENSE</i></b>) final boss music, and Kanako Yasaka has me covered in that regard. I did her <a href=\"https://smwc.me/s/27106\" rel=\"noopener\">stage theme</a> <a href=\"https://youtu.be/Halo5fZxgd0\" rel=\"noopener nofollow\">five years ago</a>, and now it's time to do her actual theme song.<br>\r\n<br>\r\nI've always been a huge fan of her SFW theme. It's way more sinister and intense than the original and feels more fitting for the ruthless Pillar Woman.<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. Original Echo Delay, but sacrifices SMW-Compatibility (OG Echo)ㅤ<span style=\"color: #C291EB;\">[Listening-Only]</span><br>\r\nㅤ2. Decreased Echo Delay (LOWER Echo)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span><br>\r\nㅤㅤ ♠  What's disabled:<br>\r\nㅤㅤㅤ  -  \"Bonus End\" (@7) <span style=\"color: #3DDA8D;\">← (\"JV-1080 Creamy Guitar Lead.brr\" is in its place in case you really need it)</span> <br>\r\nㅤㅤㅤ  -  \"P-Switch\" (@12) <span style=\"color: #3DDA8D;\">← (\"S-550 LA Tom.brr\" is in its place in case you really need it)</span> <br>\r\nㅤㅤㅤ  -  Yoshi SFX (@15)<br>\r\nㅤㅤㅤ  -  Thunder SFX<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable pitches for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. C Minor (<a href=\"https://youtu.be/ssh_Ufp1AKw\" rel=\"noopener nofollow\">Gouyoku Ibun</a> Pitch)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span> <br>\r\nㅤ2. C# Minor (<a href=\"https://youtu.be/uXlqR94K0sM\" rel=\"noopener nofollow\">Mountain of Faith</a> Pitch)<br>\r\nㅤ3. B Minor (Custom Pitch 1)<br>\r\nㅤ4. D Minor (Custom Pitch 2)",
-    "latest_version": "smwc-42485-1793114088",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 42485,
-        "title": "Touhou Gouyoku Ibun ~ Sunken Fossil World - The Great Pillars of War 🍁 ~ The Venerable Ancient Battlefield (Remix)",
-        "version": "smwc-42485-1793114088",
-        "upstream_time": 1793114088,
-        "download_url": "https://dl.smwcentral.net/42485/Great%20Pillars%20of%20Wars%2C%20The.zip",
-        "filename": "Great Pillars of Wars%2C The.zip",
-        "size": 370403,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -1688,66 +1745,34 @@
     ]
   },
   {
-    "name": "smwmusic-umamusume-pretty-derby-girls-legend-u-star-mix",
+    "name": "smwmusic-x-men-mutant-apocalypse-theme-of-psylocke",
     "aliases": [],
     "section": "smwmusic",
-    "upstream_id": 42778,
-    "title": "Umamusume: Pretty Derby - Girls' Legend U (Star-mix)",
+    "upstream_id": 43166,
+    "title": "X-Men: Mutant Apocalypse - Theme of Psylocke",
     "authors": [
-      "Hooded Edge"
+      "SiameseTwins"
     ],
     "tags": [
-      "p-switch",
-      "star"
+      "abstract",
+      "night",
+      "sky",
+      "space",
+      "upbeat",
+      "urban"
     ],
-    "description": "Did a short arrangement of <b><a href=\"https://youtu.be/xekWhWOjQDU?t=4\" rel=\"noopener nofollow\">Girls' Legend U</a></b> from <i>Umamusume: Pretty Derby</i>. Found out this song could be shortened to be used PERFECTLY with SMW's global music. Also, this makes 3 Umamusume-related submissions on here (y'all should do more with me).<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. Bass is @14 (Slap Bass)<br>\r\nㅤㅤ ♠  Will not work w/ global tracks unless you go into \"Addmusic_sample groups.txt\" and add a \"!\" in front of \"DEFAULT/0D SMW @14.brr\"<br>\r\nㅤ2. Bass is @8 (Fingered Bass)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span> <br>\r\nㅤㅤ ♠  Will work w/ global tracks<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. Enables the Intro (INTRO Enabled)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span><br>\r\nㅤ2. Cuts the Intro (INTRO Cut)<br>\r\n<br>\r\n<center><a href=\"https://youtu.be/gTyMgta0HE4\" rel=\"noopener nofollow\"><img src=\"https://media1.tenor.com/m/ciEOibLbF4cAAAAd/gold-ship-gold.gif\" alt=\"\"></a></center>",
-    "latest_version": "smwc-42778-1793114557",
+    "description": "Plays during Psylocke's first mission in the game.",
+    "latest_version": "smwc-43166-1797288314",
     "install_kind": "add_music_k_music",
     "versions": [
       {
-        "upstream_id": 42778,
-        "title": "Umamusume: Pretty Derby - Girls' Legend U (Star-mix)",
-        "version": "smwc-42778-1793114557",
-        "upstream_time": 1793114557,
-        "download_url": "https://dl.smwcentral.net/42778/Girls%27%20Legend%20U%20%28Star-mix%29.zip",
-        "filename": "Girls%27 Legend U (Star-mix).zip",
-        "size": 127569,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-umamusume-pretty-derby-umapyoi-legend-star-mix",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 42662,
-    "title": "Umamusume: Pretty Derby - Umapyoi Legend (Star-mix)",
-    "authors": [
-      "Hooded Edge"
-    ],
-    "tags": [
-      "chase",
-      "final",
-      "p-switch",
-      "star",
-      "tense"
-    ],
-    "description": "Did a short arrangement of <b><a href=\"https://youtu.be/eoAVxKMzSpU?t=50\" rel=\"noopener nofollow\">Umapyoi Legend</a></b> / <b><a href=\"https://youtu.be/ZzH5JNe6YFg?t=49\" rel=\"noopener nofollow\">Umapyoi Densetsu</a></b> from <i>Umamusume: Pretty Derby</i>. There's a lack of Uma-rep on this site, so let's change that!!!<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. G Major (Original Pitch) ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span><br>\r\nㅤ2. F Major (<a href=\"https://youtu.be/zgHcAwUkadA\" rel=\"noopener nofollow\">Enhance Menu</a> Pitch)<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. Enables the Intro (INTRO Enabled)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span><br>\r\nㅤ2. Skips the Intro (INTRO Skipped)<br>\r\n<br>\r\n<center><a href=\"https://youtu.be/lNdRbLJlmAk\" rel=\"noopener nofollow\"><img src=\"https://media1.tenor.com/m/a9G7-zI6Tv8AAAAd/tokai-teio-teio.gif\" alt=\"\"></a></center>",
-    "latest_version": "smwc-42662-1793114543",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 42662,
-        "title": "Umamusume: Pretty Derby - Umapyoi Legend (Star-mix)",
-        "version": "smwc-42662-1793114543",
-        "upstream_time": 1793114543,
-        "download_url": "https://dl.smwcentral.net/42662/Umapyoi%20Legend%20%28Star-mix%29.zip",
-        "filename": "Umapyoi Legend (Star-mix).zip",
-        "size": 126049,
+        "upstream_id": 43166,
+        "title": "X-Men: Mutant Apocalypse - Theme of Psylocke",
+        "version": "smwc-43166-1797288314",
+        "upstream_time": 1797288314,
+        "download_url": "https://dl.smwcentral.net/43166/X-Men%20-%20Mutant%20Apocalypse%20~%20Theme%20of%20Psylocke.zip",
+        "filename": "X-Men - Mutant Apocalypse ~ Theme of Psylocke.zip",
+        "size": 61999,
         "sha256": null,
         "dependencies": [
           "addmusick"

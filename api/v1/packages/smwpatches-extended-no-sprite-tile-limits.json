@@ -1,0 +1,46 @@
+{
+  "name": "smwpatches-extended-no-sprite-tile-limits",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 43513,
+  "title": "Extended No Sprite Tile Limits",
+  "authors": [
+    "DiscoTheBat",
+    "Kevin",
+    "Roy",
+    "imamelia",
+    "worldpeace",
+    "yoshifanatic"
+  ],
+  "tags": [
+    "bounce sprites",
+    "cluster sprites",
+    "extended sprites",
+    "lorom",
+    "minor sprites",
+    "oam",
+    "sa-1",
+    "smoke",
+    "sprite",
+    "tile"
+  ],
+  "description": "This is a No Sprite Tile Limits patch for non-normal sprites (extended sprites, cluster sprites, smoke images, bounce sprites, etc.), most of which use OAM addresses $02xx instead of $03xx. It makes said sprites use the first free slot instead of having hardcoded slots.<br>\r\n<br>\r\nThis also fixes two vanilla bugs with the sumo bros. flames:<br>\r\n- Normal sprites in slot 00 getting teleported to the fire.<br>\r\n- Mario getting hit by the flames when 8 tiles below them.",
+  "latest_version": "5.0",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 43513,
+      "title": "Extended No Sprite Tile Limits",
+      "version": "5.0",
+      "upstream_time": 1797359598,
+      "download_url": "https://dl.smwcentral.net/43513/ExtendNSTLv5.zip",
+      "filename": "ExtendNSTLv5.zip",
+      "size": 2866,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

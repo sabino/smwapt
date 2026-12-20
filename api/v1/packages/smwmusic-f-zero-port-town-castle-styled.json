@@ -1,0 +1,38 @@
+{
+  "name": "smwmusic-f-zero-port-town-castle-styled",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 43057,
+  "title": "F-Zero - Port Town (Castle Styled)",
+  "authors": [
+    "Dispace"
+  ],
+  "tags": [
+    "castle",
+    "dark",
+    "final",
+    "haunted",
+    "overworld",
+    "ruins",
+    "spooky"
+  ],
+  "description": "I gotta remixed from F-Zero SNES but SMAS Style castle remix but i use sample \"Dong!!!\" for impact sfx, Could fit on Castle/Fortress Levels or Bowser/Dark Overworld Map",
+  "latest_version": "smwc-43057-1797276209",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 43057,
+      "title": "F-Zero - Port Town (Castle Styled)",
+      "version": "smwc-43057-1797276209",
+      "upstream_time": 1797276209,
+      "download_url": "https://dl.smwcentral.net/43057/port%20town%20castle.zip",
+      "filename": "port town castle.zip",
+      "size": 48428,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

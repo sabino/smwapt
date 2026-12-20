@@ -67,6 +67,44 @@
     ]
   },
   {
+    "name": "smwpatches-alternate-mario-exgfx",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 44085,
+    "title": "Alternate Mario ExGFX",
+    "authors": [
+      "Alcaro",
+      "Arinsu",
+      "MarioFanGamer",
+      "Thomas"
+    ],
+    "tags": [
+      "graphics",
+      "lorom",
+      "player",
+      "sa-1"
+    ],
+    "description": "This patch allows swapping Mario's graphics in a per-address basis, even while a level is running.<br>\r\nThis patch leaves GFX32 unused, so you can replace it with a 0KB graphics file to save space. It also frees its RAM area, giving you 24KiB of free RAM at $7E2000-$7ECFFF.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Tahixham\"><span title=\"Tahixham donated $25.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=5315\" style=\"color: #e2e78b;\" class=\"un\" rel=\"noopener\">Tahixham</a></span>.",
+    "latest_version": "2.0.1",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 44085,
+        "title": "Alternate Mario ExGFX",
+        "version": "2.0.1",
+        "upstream_time": 1797259454,
+        "download_url": "https://dl.smwcentral.net/44085/Alternate%20Mario%20ExGFX%20v2.0.1.zip",
+        "filename": "Alternate Mario ExGFX v2.0.1.zip",
+        "size": 25651,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
     "name": "smwpatches-auto-scroll-speed-customizer",
     "aliases": [],
     "section": "smwpatches",
@@ -209,40 +247,6 @@
     ]
   },
   {
-    "name": "smwpatches-bring-up-life-exchange-prompt-fixes",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 43149,
-    "title": "Bring Up Life Exchange Prompt Fixes",
-    "authors": [
-      "yoshifanatic"
-    ],
-    "tags": [
-      "lorom",
-      "overworld",
-      "sa-1"
-    ],
-    "description": "This fixes two minor bugs related to bringing up the life exchange prompt:<br>\r\n<br>\r\n- Pressing L/R setting <a href=\"https://smwc.me/m/smw/ram/7E1B87\" rel=\"noopener\">$1B87</a> even in one player mode, despite no prompt appearing. This could potentially mess with resources that expect <a href=\"https://smwc.me/m/smw/ram/7E1B87\" rel=\"noopener\">$1B87</a> to behave in a consistent way.<br>\r\n<br>\r\n- Pressing L/R to bring up the prompt while freely scrolling around the main map. This freezes the arrow animation on whatever frame it's on.",
-    "latest_version": "V1.0.2",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 43149,
-        "title": "Bring Up Life Exchange Prompt Fixes",
-        "version": "V1.0.2",
-        "upstream_time": 1789219194,
-        "download_url": "https://dl.smwcentral.net/43149/LifeExchangePromptFixV1.0.2.zip",
-        "filename": "LifeExchangePromptFixV1.0.2.zip",
-        "size": 1123,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
     "name": "smwpatches-brown-swinging-platform-optimization",
     "aliases": [],
     "section": "smwpatches",
@@ -341,42 +345,6 @@
         "download_url": "https://dl.smwcentral.net/43095/SMW_DirectionalQauke_v2_0_2.zip",
         "filename": "SMW_DirectionalQauke_v2_0_2.zip",
         "size": 71153,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
-    "name": "smwpatches-disable-item-toss-while-flying",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 42619,
-    "title": "Disable Item Toss While Flying",
-    "authors": [
-      "magicker72"
-    ],
-    "tags": [
-      "cape",
-      "lorom",
-      "physics",
-      "player",
-      "sa-1"
-    ],
-    "description": "This patch makes it impossible to release run while flying, thus making it impossible to throw items while maintaining flight. Otherwise, all vanilla flight behaviour is preserved.<br>\r\n<br>\r\nMore details: The vanilla game only checks for run being held when the flight phase countdown ($14A4) is 0 (which is when flight phase can change) or when pressing forward/back to change flight phase.‭ This allows you to release run for several frames in between flight phase changes, and in particular, to throw held items. This patch reorders some of the flight code to check for run being held every frame of flight. The patch uses no free space, and besides this extra check for run being held, there are no other changes to flight physics.<br>\r\n<br>\r\nIncludes an un-patcher to restore vanilla code.",
-    "latest_version": "smwc-42619-1788987101",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 42619,
-        "title": "Disable Item Toss While Flying",
-        "version": "smwc-42619-1788987101",
-        "upstream_time": 1788987101,
-        "download_url": "https://dl.smwcentral.net/42619/nothrow.zip",
-        "filename": "nothrow.zip",
-        "size": 1720,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -492,6 +460,52 @@
     ]
   },
   {
+    "name": "smwpatches-extended-no-sprite-tile-limits",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 43513,
+    "title": "Extended No Sprite Tile Limits",
+    "authors": [
+      "DiscoTheBat",
+      "Kevin",
+      "Roy",
+      "imamelia",
+      "worldpeace",
+      "yoshifanatic"
+    ],
+    "tags": [
+      "bounce sprites",
+      "cluster sprites",
+      "extended sprites",
+      "lorom",
+      "minor sprites",
+      "oam",
+      "sa-1",
+      "smoke",
+      "sprite",
+      "tile"
+    ],
+    "description": "This is a No Sprite Tile Limits patch for non-normal sprites (extended sprites, cluster sprites, smoke images, bounce sprites, etc.), most of which use OAM addresses $02xx instead of $03xx. It makes said sprites use the first free slot instead of having hardcoded slots.<br>\r\n<br>\r\nThis also fixes two vanilla bugs with the sumo bros. flames:<br>\r\n- Normal sprites in slot 00 getting teleported to the fire.<br>\r\n- Mario getting hit by the flames when 8 tiles below them.",
+    "latest_version": "5.0",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 43513,
+        "title": "Extended No Sprite Tile Limits",
+        "version": "5.0",
+        "upstream_time": 1797359598,
+        "download_url": "https://dl.smwcentral.net/43513/ExtendNSTLv5.zip",
+        "filename": "ExtendNSTLv5.zip",
+        "size": 2866,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
     "name": "smwpatches-fireball-bounce-limit",
     "aliases": [],
     "section": "smwpatches",
@@ -559,6 +573,40 @@
     ]
   },
   {
+    "name": "smwpatches-fix-unnecessary-overworld-tilemap-reload",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 44045,
+    "title": "Fix Unnecessary Overworld Tilemap Reload",
+    "authors": [
+      "yoshifanatic"
+    ],
+    "tags": [
+      "lorom",
+      "optimize",
+      "sa-1"
+    ],
+    "description": "Did you know that SMW reloads some of the overworld tilemaps when loading a level immediately after a No-Yoshi intro? Well, it does, so it wastes several frames worth of processing just so it can read a single byte of <a href=\"https://smwc.me/m/smw/ram/7EC800\" rel=\"noopener\">$7ED000</a> to store into <a href=\"https://smwc.me/m/smw/ram/7E13BF\" rel=\"noopener\">$13BF</a> after $7ED000 was overwritten by loading the No-Yoshi intro. Why doesn't it just store $13BF as soon as you try to load a level on the overworld, while $7ED000 still contains the correct data, I hear you ask? Because where's the Fun™ in that? But, for those of you that don't like unnecessarily extended load times, here is a patch for you.<br>\r\n<br>\r\nRequires no freespace, since this patch just uses part of the level load routine made useless by this patch.",
+    "latest_version": "1.0",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 44045,
+        "title": "Fix Unnecessary Overworld Tilemap Reload",
+        "version": "1.0",
+        "upstream_time": 1797360961,
+        "download_url": "https://dl.smwcentral.net/44045/NoReloadOWTilemapAfterNoYoshiIntro.zip",
+        "filename": "NoReloadOWTilemapAfterNoYoshiIntro.zip",
+        "size": 1681,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
     "name": "smwpatches-fluid-fence-punch",
     "aliases": [],
     "section": "smwpatches",
@@ -585,41 +633,6 @@
         "download_url": "https://dl.smwcentral.net/43541/Fluid%20fence%20punch.zip",
         "filename": "Fluid fence punch.zip",
         "size": 638,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
-    "name": "smwpatches-kirby-styled-running",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 41824,
-    "title": "Kirby-styled Running",
-    "authors": [
-      "Pinci"
-    ],
-    "tags": [
-      "controller",
-      "lorom",
-      "player",
-      "sa-1"
-    ],
-    "description": "AKA Forward+forward running (or double tap running). This patch makes Mario run by pressing forward twice instead of pressing X/Y.<br>\r\nComes with a couple of defines for keeping X/Y functionality, letting the player use both methods for running, and another couple for fixing cutscenes and demos if needed.<br>\r\n<br>\r\n<b>Features/quirks:</b><br>\r\n<ul><li>When Mario starts to run he leaves a small dust trail and a customizable SFX is played.</li>\n<li>After starting to run, Mario won't stop running until his speed is 0 and both left and right are not being pressed.</li>\n<li>Flight is now cancelled by pressing down instead of letting go of X/Y (this is always the case even if you have X/Y functionality enabled).</li>\n<li>Mario gets a small forward boost if he starts running while standing still or while having very low speed.</li>\n<li>If you have X/Y functionality disabled, Mario can carry objects and perform attacks without having to run.</li>\n<li>Both running methods do not stack, if you double tap and then press X/Y, Mario will stop running when X/Y is let go.</li></ul><br>\r\n<span style=\"font-size: 4pt;\">the readme comes with this exact same info</span>",
-    "latest_version": "smwc-41824-1788454292",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 41824,
-        "title": "Kirby-styled Running",
-        "version": "smwc-41824-1788454292",
-        "upstream_time": 1788454292,
-        "download_url": "https://dl.smwcentral.net/41824/kirby_styled_running.zip",
-        "filename": "kirby_styled_running.zip",
-        "size": 2083,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -656,43 +669,6 @@
         "download_url": "https://dl.smwcentral.net/43174/Sprites%200%20to%2013%20Speed%20Modifier.zip",
         "filename": "Sprites 0 to 13 Speed Modifier.zip",
         "size": 2487,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
-    "name": "smwpatches-line-guide-acts-like-fix",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 42293,
-    "title": "Line Guide Acts Like Fix",
-    "authors": [
-      "imamelia",
-      "worldpeace"
-    ],
-    "tags": [
-      "line-guided",
-      "lorom",
-      "physics",
-      "sa-1",
-      "sprites"
-    ],
-    "description": "This patch makes the line guide processsing routine use the \"acts like\" setting instead of the Map16 number.  This makes it possible to use ExGFX for line guides without worrying about where the tiles are in the Map16 pages.<br>\r\n<br>\r\n<div class=\"collapse\"><div class=\"collapse-header\"><span>worldpeace's note</span></div><div class=\"collapse-content\">The vanilla code of line guide interaction sometimes tries to restore the sprite's position from backup RAM, even if they aren't properly stored. This results in teleportation of line-guided sprites. (Like other vanilla glitches, this has been regarded as a feature and utilized for vanilla tricks!)<br>\r\n<br>\r\nThe previous version assumed the correctness of Nintendo's code however, and accessed some invalid \"acts like\" values as a result. It caused game freezing in some emulators (e.g. higan v092); for those who're interested, the patch got the map16 value outside of the level area and repeated a loop infinitely.<br>\r\n<br>\r\nMy version fixes the freezing issue, as well as giving some extra option regarding behaviors of line guide. You can choose the frequency of odd behaviors, which are the following:<br>\r\n1) Map16 tiles in the page 1 (or acting like one) work as \"line guide end\".<br>\r\n2) Those tiles let line-guided sprites teleport to certain position.<br>\r\n<br>\r\n(These behaviors have already existed, and can be rarely observed in vanilla; only when the line-guided sprite is at a specific position which is decided by the map16 page of interacting tiles.)<br>\r\n<br>\r\nThis version also supports SA-1.</div></div>",
-    "latest_version": "1.2",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 42293,
-        "title": "Line Guide Acts Like Fix",
-        "version": "1.2",
-        "upstream_time": 1787071659,
-        "download_url": "https://dl.smwcentral.net/42293/Line%20Guide%20Acts%20Like%20Fix.zip",
-        "filename": "Line Guide Acts Like Fix.zip",
-        "size": 1639,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -887,6 +863,41 @@
     ]
   },
   {
+    "name": "smwpatches-objectool",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 44151,
+    "title": "ObjecTool",
+    "authors": [
+      "0x400",
+      "imamelia"
+    ],
+    "tags": [
+      "lorom",
+      "objects",
+      "sa-1"
+    ],
+    "description": "This patch allows you to create and insert custom normal and extended objects.",
+    "latest_version": "0.51",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 44151,
+        "title": "ObjecTool",
+        "version": "0.51",
+        "upstream_time": 1797708086,
+        "download_url": "https://dl.smwcentral.net/44151/ObjecTool_0.5.zip",
+        "filename": "ObjecTool_0.5.zip",
+        "size": 19992,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
     "name": "smwpatches-optimized-finishoamwrite",
     "aliases": [],
     "section": "smwpatches",
@@ -1065,118 +1076,6 @@
     ]
   },
   {
-    "name": "smwpatches-player-damaging-fireball-flag",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 42383,
-    "title": "Player-Damaging Fireball Flag",
-    "authors": [
-      "TheBiob"
-    ],
-    "tags": [
-      "fireball",
-      "lorom",
-      "sa-1"
-    ],
-    "description": "This patch adds a flag which changes if fireballs interact with sprites or hurt the player.<br>\r\nAffects Yoshi and player fireballs.<br>\r\n<br>\r\nIf you spawn fireballs via asm, make sure you set the flag to interact with the player or with sprites. If you don't set this flag, it might still be set or not set from the previous sprite.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Arinsu\"><span title=\"Arinsu donated $6.00.\" class=\"icon icon-donor\"></span><span title=\"Team Leader\" class=\"icon icon-leader\"></span><a href=\"/?p=profile&amp;id=17672\" style=\"color: #b543f1;\" title=\"Jollyrinsu\" class=\"un\" rel=\"noopener\">Arinsu</a></span>.",
-    "latest_version": "v1.2.1",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 42383,
-        "title": "Player-Damaging Fireball Flag",
-        "version": "v1.2.1",
-        "upstream_time": 1786041929,
-        "download_url": "https://dl.smwcentral.net/42383/fireball_interaction_v1.2.1.zip",
-        "filename": "fireball_interaction_v1.2.1.zip",
-        "size": 3197,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
-    "name": "smwpatches-player-hp-meter",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 40285,
-    "title": "Player HP Meter",
-    "authors": [
-      "HammerBrother",
-      "Iceguy",
-      "K3fka",
-      "Ladida"
-    ],
-    "tags": [
-      "counter",
-      "health bar",
-      "hitpoints",
-      "hp bar",
-      "knockback",
-      "lifebar",
-      "lorom",
-      "player",
-      "sa-1"
-    ],
-    "description": "This patch will add a health system based on the \"numerical HP bar\". However its has been heavily edited and added new features by GreenHammerBro:<br>\r\n<br>\r\n<ul>\r\n<li>Custom blocks to damage, heal, and increase max HP. Also damage and recovery based on fraction of max HP</li>\r\n<li>16-bit HP and max HP, you can now have up to 65535 HP, Good for hacks that have made collectibles HP upgrades items that are being saved or RPG-styled hacks. Of course, you can change that to 8-bit for HP being less than or equal to 255 to save memory.</li>\r\n<li>display HP also as a bar in percentage (based on the HP meter for sprites in the patch section).</li>\r\n<li>display HP on overworld border, so the player know how much HP they have without the need to be in a level.</li>\r\n<li>All kinds of sprites (normal, custom, cluster, and extended) now have customizable damage, no more several sprites dealing 1HP of damage.</li>\r\n<li>perfect knockback, when hit, rather than the need to have higher backward speed, Mario loses control until he's back on the ground. Also, its programmed to knock <i>away</i> from the sprite rather than backwards.</li>\r\n<li>Display numerical current HP changes, showing the total damage and recovery briefly.</li>\r\n</ul><br>\r\n<br>\r\nRead the readme and VersionHistory.txt for more info.<br>\r\n<br>\r\nNotes:<br>\r\n<ul>\r\n<li>Bob-omb explosion itself share the damage as the bob-omb, since the explosion is actually the bob-omb sprite.</li>\r\n\r\n<li>The GIFs here may be rendered at a lower framerate than usual, the bar’s rapid-flicker is a pseudo-transparency effect to display damge or recovery amount.</li>\r\n</ul>",
-    "latest_version": "4.3",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 40285,
-        "title": "Player HP Meter",
-        "version": "4.3",
-        "upstream_time": 1785996523,
-        "download_url": "https://dl.smwcentral.net/40285/Player-HP-patch_v4_3.zip",
-        "filename": "Player-HP-patch_v4_3.zip",
-        "size": 249677,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
-    "name": "smwpatches-preserve-direct-page-and-scratch-ram-on-interrupts",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 43137,
-    "title": "Preserve Direct Page and Scratch RAM on Interrupts",
-    "authors": [
-      "Arinsu"
-    ],
-    "tags": [
-      "direct page",
-      "interrupt",
-      "lorom",
-      "scratch ram"
-    ],
-    "description": "This patch preserves the direct page register while the game is running in NMI or in an IRQ, which allows you to tweak it for your own needs in custom code.<br>\r\n<br>\r\nAdditionally, it allows you to preserve up to 16 bytes of scratch RAM in the $00-$0F range, <i>during NMI only</i> as to not waste IRQ time. By default it saves 5 bytes, RAM addresses $00-$04.<br>\r\n<br>\r\nDoesn't work with SA-1, as that patch already enables this functionality.",
-    "latest_version": "1.1.1",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 43137,
-        "title": "Preserve Direct Page and Scratch RAM on Interrupts",
-        "version": "1.1.1",
-        "upstream_time": 1788815118,
-        "download_url": "https://dl.smwcentral.net/43137/Preserve%20DP%20and%20Scratch%20v1.1.1.zip",
-        "filename": "Preserve DP and Scratch v1.1.1.zip",
-        "size": 1189,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
     "name": "smwpatches-reprogrammed-vertical-scroll",
     "aliases": [],
     "section": "smwpatches",
@@ -1204,6 +1103,43 @@
         "download_url": "https://dl.smwcentral.net/43884/VScrollReprogrammed-v1.2.1.zip",
         "filename": "VScrollReprogrammed-v1.2.1.zip",
         "size": 3782,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
+    "name": "smwpatches-rex-tweaker-palette-dependence",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 44129,
+    "title": "Rex Tweaker Palette Dependence",
+    "authors": [
+      "DrAnas"
+    ],
+    "tags": [
+      "lorom",
+      "oam",
+      "rex",
+      "sa-1",
+      "sprite",
+      "tweaker"
+    ],
+    "description": "This patch rewrites the end of the rex's GFX routine to sneak in the Tweaker palette/sprite page setting so that you cannot <i>only</i> freely change the palette with Tweaker, but you can also freely control his palette via external means such as UberASM!<br>\r\n<br>\r\n<b>Zero freespace required</b>, as the rewrite fits perfectly within the original space.",
+    "latest_version": "smwc-44129-1797538449",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 44129,
+        "title": "Rex Tweaker Palette Dependence",
+        "version": "smwc-44129-1797538449",
+        "upstream_time": 1797538449,
+        "download_url": "https://dl.smwcentral.net/44129/rex_tweaker_pal.zip",
+        "filename": "rex_tweaker_pal.zip",
+        "size": 1487,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -1282,35 +1218,32 @@
     ]
   },
   {
-    "name": "smwpatches-separate-mario-and-luigi-game-over-themes",
+    "name": "smwpatches-shared-subroutines",
     "aliases": [],
     "section": "smwpatches",
-    "upstream_id": 42482,
-    "title": "Separate Mario and Luigi Game Over themes",
+    "upstream_id": 40579,
+    "title": "Shared Subroutines",
     "authors": [
-      "Gamer collin",
-      "Steven Atauchi C.",
-      "yoshifanatic"
+      "HammerBrother",
+      "imamelia"
     ],
     "tags": [
-      "game over",
       "lorom",
-      "music",
-      "player",
-      "sa-1"
+      "sa-1",
+      "subroutine"
     ],
-    "description": "Yay! My very first Asar patch! <br>\r\nThis patch allows Mario and Luigi to have separate Game Over Themes! This also fixes a bug where Luigi doesn’t have Game Over music!<br>\r\n<br>\r\nBug: [url=<a href=\"https://youtu.be/ht23bzUt8wE\" rel=\"noopener nofollow\">https://youtu.be/ht23bzUt8wE</a><br>\r\n<br>\r\nNote: Go to AMK's <kbd>asm/SNES/tweaks.asm</kbd>, go <code>org $00D0DE</code> and comment out (add semicolons <b>;</b> at the start of each line) for the following lines:<br>\r\n<div class=\"code\"><div class=\"codeHead\"><span>Code</span></div><pre class=\"codeInner filter-noemote filter-nobr 65c816asm\">org $00D0DE\r\n\tdb !GameOver</pre></div>",
-    "latest_version": "1.0.1",
+    "description": "This patch inserts some commonly-used subroutines into your ROM so that you can just call them with a JSL instead of copy-pasting them, which saves a significant amount of ROM space.<br>\r\n<br>\r\nNote that some subroutines cannot be converted to SA-1 since either the registers become inaccessible or that they rely on unsigned math operations.",
+    "latest_version": "2.4.3",
     "install_kind": "asar_patch",
     "versions": [
       {
-        "upstream_id": 42482,
-        "title": "Separate Mario and Luigi Game Over themes",
-        "version": "1.0.1",
-        "upstream_time": 1789541343,
-        "download_url": "https://dl.smwcentral.net/42482/SeparateMarioAndLuigiGameOverThemesV1.0.1.zip",
-        "filename": "SeparateMarioAndLuigiGameOverThemesV1.0.1.zip",
-        "size": 963,
+        "upstream_id": 40579,
+        "title": "Shared Subroutines",
+        "version": "2.4.3",
+        "upstream_time": 1797482231,
+        "download_url": "https://dl.smwcentral.net/40579/SharedSubroutines_v2_4_3.zip",
+        "filename": "SharedSubroutines_v2_4_3.zip",
+        "size": 83397,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -1428,6 +1361,40 @@
     ]
   },
   {
+    "name": "smwpatches-sprite-scroll-fix",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 41033,
+    "title": "Sprite Scroll Fix",
+    "authors": [
+      "HammerBrother"
+    ],
+    "tags": [
+      "lorom",
+      "sa-1",
+      "scroll"
+    ],
+    "description": "This patch fixes a bug where if you only clear out $7E1411 and/or $7E1412 and try to manually scroll the screen by incrementing or decrementing $7E1462 and/or $7E1464, sprites may fail to spawn or spawn on the side where the screen moves away from depending on how Mario is positioned to scroll the screen.",
+    "latest_version": "V1.1.1",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 41033,
+        "title": "Sprite Scroll Fix",
+        "version": "V1.1.1",
+        "upstream_time": 1797476439,
+        "download_url": "https://dl.smwcentral.net/41033/SpriteScrollFix_V1_2.zip",
+        "filename": "SpriteScrollFix_V1_2.zip",
+        "size": 3897,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
     "name": "smwpatches-super-mario-maker-keys-pink-coin",
     "aliases": [],
     "section": "smwpatches",
@@ -1455,6 +1422,44 @@
         "download_url": "https://dl.smwcentral.net/43530/smm_keys.zip",
         "filename": "smm_keys.zip",
         "size": 14687,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
+    "name": "smwpatches-super-status-bar",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 41589,
+    "title": "Super Status Bar",
+    "authors": [
+      "HammerBrother",
+      "Kaijyuu"
+    ],
+    "tags": [
+      "expansion",
+      "hud",
+      "lorom",
+      "sa-1",
+      "status bar",
+      "tile"
+    ],
+    "description": "This is a status bar hack that does the following:<br>\r\n<br>\r\n<ul>\r\n<li>Allows a non-ASM programmer to modify each and every tile in the 5 lines comprising the status bar. You can change any tile not modified by <span class=\"un-outer\" title=\"Smallhacker\"><span title=\"Smallhacker donated $80.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=75\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">Smallhacker</a></span>'s Status Bar editor tool or using the provided hex-edit patch <kbd>ModifySMWVanillaTiles.asm</kbd>.</li>\r\n<li>(advanced version only) Allows a non-ASM programmer to move the various counters (time, score, lives, coins, ect) anywhere on the status bar with ease. Also allows one to move the item box item anywhere on the screen (does not affect where it drops).</li>\r\n<li>Allows ASM programmers to change the tiles (and properties of those tiles) in their own custom sprites/patches/ect much more easily. No longer are you limited to the old 55 tiles; now it's 160 (a 32x5 grid of 8x8 tiles)</li>\r\n</ul><br>\r\n<br>\r\nComes with a compatibility and an advanced version. The compatibility version uses the old RAM addresses in addition to the new, so stuff like the newbie's custom boss should still work.<br>\r\nThe advanced version completely bypasses the old ram addresses and a few routines along with being much faster.<br>\r\n<br>\r\nSee readme for updates.",
+    "latest_version": "2.2.2",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 41589,
+        "title": "Super Status Bar",
+        "version": "2.2.2",
+        "upstream_time": 1797449831,
+        "download_url": "https://dl.smwcentral.net/41589/SuperStatusBar_v2_2_2.zip",
+        "filename": "SuperStatusBar_v2_2_2.zip",
+        "size": 341359,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -1514,7 +1519,7 @@
       "switch blocks",
       "switch palace"
     ],
-    "description": "Inspired by <span class=\"un-outer\" title=\"Ragey\"><a href=\"/?p=profile&amp;id=232\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Ragey</a></span>'s <a href=\"https://smwc.me/s/35347\" rel=\"noopener\">Six Pack</a>, this patch adds a custom prompt for toggling the switch palace switches. You can have the switches available from the beginning, or you can make them unlockable for toggling based on an event.<br>\r\n<br>\r\nUseful for contest collabs, debugging purposes, or hacks that want to play around with the possibilities togglable switch blocks provide.<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #219431;\" title=\"Felix Navidad\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
+    "description": "Inspired by <span class=\"un-outer\" title=\"Ragey\"><a href=\"/?p=profile&amp;id=232\" style=\"color: #d91e00;\" class=\"un unavailable inactive\" rel=\"noopener\">Ragey</a></span>'s <a href=\"https://smwc.me/s/35347\" rel=\"noopener\">Six Pack</a>, this patch adds a custom prompt for toggling the switch palace switches. You can have the switches available from the beginning, or you can make them unlockable for toggling based on an event.<br>\r\n<br>\r\nUseful for contest collabs, debugging purposes, or hacks that want to play around with the possibilities togglable switch blocks provide.<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #219431;\" title=\"Felix Navidad\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
     "latest_version": "V1.0.1",
     "install_kind": "asar_patch",
     "versions": [
@@ -1526,6 +1531,43 @@
         "download_url": "https://dl.smwcentral.net/42888/PalaceToggleWindow.zip",
         "filename": "PalaceToggleWindow.zip",
         "size": 7711,
+        "sha256": null,
+        "dependencies": [
+          "asar"
+        ],
+        "install_kind": "asar_patch"
+      }
+    ]
+  },
+  {
+    "name": "smwpatches-timer-sprite-status-bar",
+    "aliases": [],
+    "section": "smwpatches",
+    "upstream_id": 42741,
+    "title": "Timer Sprite Status Bar",
+    "authors": [
+      "CircleFriendo"
+    ],
+    "tags": [
+      "counter",
+      "dynamic",
+      "lorom",
+      "sa-1",
+      "status bar",
+      "tile"
+    ],
+    "description": "Replaces the default status bar with a timer-only status bar using the sprite layer. Compatible with full-screen layer 3 effects.<br>\r\n<br>\r\nThis patch disables the item box, bonus stars, lives and score.",
+    "latest_version": "1.1.1",
+    "install_kind": "asar_patch",
+    "versions": [
+      {
+        "upstream_id": 42741,
+        "title": "Timer Sprite Status Bar",
+        "version": "1.1.1",
+        "upstream_time": 1797286621,
+        "download_url": "https://dl.smwcentral.net/42741/TimerSpriteStatusBar.zip",
+        "filename": "TimerSpriteStatusBar.zip",
+        "size": 7010,
         "sha256": null,
         "dependencies": [
           "asar"
@@ -1636,40 +1678,6 @@
         "download_url": "https://dl.smwcentral.net/43084/upside_down_thwomp_and_thwimp.zip",
         "filename": "upside_down_thwomp_and_thwimp.zip",
         "size": 7635,
-        "sha256": null,
-        "dependencies": [
-          "asar"
-        ],
-        "install_kind": "asar_patch"
-      }
-    ]
-  },
-  {
-    "name": "smwpatches-wall-springboard-interaction-wraparound-fix",
-    "aliases": [],
-    "section": "smwpatches",
-    "upstream_id": 43129,
-    "title": "Wall Springboard Interaction Wraparound Fix",
-    "authors": [
-      "HammerBrother"
-    ],
-    "tags": [
-      "lorom",
-      "sa-1",
-      "wall springboard"
-    ],
-    "description": "Fixes a bug in SMW that wall springboard interactions would wrap around the screen in both the X and Y axis when being on the edge of the screen.<br>\r\n<br>\r\nThis is because the interactions only account for the XY low byte positions. This patch adds a check if the player is 128 or more pixels away from the \"origin\" of the sprite along the X or Y axis, would ignore interaction.",
-    "latest_version": "smwc-43129-1788878430",
-    "install_kind": "asar_patch",
-    "versions": [
-      {
-        "upstream_id": 43129,
-        "title": "Wall Springboard Interaction Wraparound Fix",
-        "version": "smwc-43129-1788878430",
-        "upstream_time": 1788878430,
-        "download_url": "https://dl.smwcentral.net/43129/WallSpringboardInteractionWrapFix.zip",
-        "filename": "WallSpringboardInteractionWrapFix.zip",
-        "size": 1728,
         "sha256": null,
         "dependencies": [
           "asar"

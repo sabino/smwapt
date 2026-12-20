@@ -1,0 +1,31 @@
+{
+  "name": "smwgraphics-wild-woody-broadside-battle",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 43979,
+  "title": "Wild Woody - Broadside Battle",
+  "authors": [
+    "Roberto zampari"
+  ],
+  "tags": [
+    "ocean",
+    "ship"
+  ],
+  "description": "This is the background of the first level from the <b>Wild Woody</b> Sega CD game.<br>\r\nWhat do you think about this?",
+  "latest_version": "smwc-43979-1797200838",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 43979,
+      "title": "Wild Woody - Broadside Battle",
+      "version": "smwc-43979-1797200838",
+      "upstream_time": 1797200838,
+      "download_url": "https://dl.smwcentral.net/43979/WildWoody-Stage1Sea.zip",
+      "filename": "WildWoody-Stage1Sea.zip",
+      "size": 3964,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

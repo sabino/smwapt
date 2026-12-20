@@ -199,7 +199,7 @@
       "vanilla graphics",
       "vanilla-ish"
     ],
-    "description": "Bouncing Spiny Egg will bounce off the ground slopes at a strict angle. (Set Extra bits to 2)<br>\r\nRolling Spiny Egg will pick up speed if placed on a slope and even decelerate and go the other way. (Set Extra bits to 3)<br>\r\n<br>\r\nThere's a bunch more that can be done with this, but that's the gist of it.<br>\r\n<br>\r\nUpdate March 9th 2017: Horizontal Speed adjustments for the bouncing spinies! They will bounce off slope with half the speed they did before in order to facilitate level design. As such, the screenshots depicting them are no longer accurate until I update those as well. Sorry for the inconvenience!",
+    "description": "Bouncing Spiny Egg will bounce off the ground slopes at a strict angle. (Set Extra bits to 2)<br>\r\nRolling Spiny Egg will pick up speed if placed on a slope and even decelerate and go the other way. (Set Extra bits to 3)<br>\r\n<br>\r\nThere's a bunch more that can be done with this, but that's the gist of it.",
     "latest_version": "2",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -234,7 +234,7 @@
       "lorom",
       "sa-1"
     ],
-    "description": "This is a recreation of the famous Homing Bullet Bill seen in many hacks. Affectionately dubbed the \"Brutal Bill\", as it is based on a sprite made by Carol and debuted in Brutal Mario.<br>\r\n<br>\r\nThis was made partially because Carol's was never released with his explicit permission, and is considered a leaked resource. It uses none of Carol's code, so it's not 1:1, but it is close enough that most people will never notice.<br>\r\n<br>\r\nThis sprite was also posted to <a href=\"https://www.patreon.com/posts/160317962\" rel=\"noopener nofollow\">my Patreon</a>. Should anything happen to this submission, it can be found there as well.",
+    "description": "This is a recreation of the famous Homing Bullet Bill seen in many hacks. Affectionately dubbed the \"Brutal Bill\", as it is based on a sprite made by <span class=\"un-outer\" title=\"carol\"><a href=\"/?p=profile&amp;id=685\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">carol</a></span> and debuted in Brutal Mario.<br>\r\n<br>\r\nThis was made partially because <span class=\"un-outer\" title=\"carol\"><a href=\"/?p=profile&amp;id=685\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">carol</a></span>'s was never released with his explicit permission, and is considered a leaked resource. It uses none of <span class=\"un-outer\" title=\"carol\"><a href=\"/?p=profile&amp;id=685\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">carol</a></span>'s code, so it's not 1:1, but it is close enough that most people will never notice.<br>\r\n<br>\r\nThis sprite was also posted to <a href=\"https://www.patreon.com/posts/160317962\" rel=\"noopener nofollow\">my Patreon</a>. Should anything happen to this submission, it can be found there as well.",
     "latest_version": "1.1",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -306,7 +306,7 @@
       "physics",
       "sa-1"
     ],
-    "description": "This is a carryable magnet that you can use to attract or repel most other sprites. It is configurable to use several different triggers, including an optional toggle to switch between attract and repel at will. It also works while in Yoshi's mouth.<br>\r\n<br>\r\nIt includes a custom block which \"magnetizes\" individual sprites that pass through it. This is in case you don't want the magnet to attract/repel all sprites around it at once. This and other settings are configurable with the extra bytes.<br>\r\n<br>\r\nI got the idea from MeltCatAmy who was thinking out loud about it and I needed an excuse to set up a template carryable sprite for some future stuff. I hope someone has fun with this, I feel like you could do a lot with it for puzzle hacks.",
+    "description": "This is a carriable magnet that you can use to attract or repel most other sprites. It is configurable to use several different triggers, including an optional toggle to switch between attract and repel at will. It also works while in Yoshi's mouth.<br>\r\n<br>\r\nIt includes a custom block which \"magnetizes\" individual sprites that pass through it. This is in case you don't want the magnet to attract/repel all sprites around it at once. This and other settings are configurable with the extra bytes.<br>\r\n<br>\r\nI got the idea from <span class=\"un-outer\" title=\"MeltCatAmy\"><a href=\"/?p=profile&amp;id=67269\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">MeltCatAmy</a></span> who was thinking out loud about it and I needed an excuse to set up a template carriable sprite for some future stuff. I hope someone has fun with this, I feel like you could do a lot with it for puzzle hacks.",
     "latest_version": "1.1",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -485,7 +485,7 @@
       "lorom",
       "sa-1"
     ],
-    "description": "Video: <a href=\"https://www.youtube.com/watch?v=scEE-jSWcC0\" rel=\"noopener nofollow\">LINK</a><br>\r\n<br>\r\nThis is a custom Iggy Boss I coded for Mario's Enigmatic Tales. A rather simple boss that can be used in earlier worlds.<br>\r\n<br>\r\nSpecial thanks to Sonikku for the graphics (ripped from MFGG). Credit is always a plus for the code.",
+    "description": "Video: <a href=\"https://www.youtube.com/watch?v=scEE-jSWcC0\" rel=\"noopener nofollow\">LINK</a><br>\r\n<br>\r\nThis is a custom Iggy Boss I coded for Mario's Enigmatic Tales. A rather simple boss that can be used in earlier worlds.<br>\r\n<br>\r\nSpecial thanks to <span class=\"un-outer\" title=\"Sonikku\"><span title=\"Sonikku donated $5.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=1291\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Sonikku</a></span> for the graphics (ripped from MFGG). Credit is always a plus for the code.",
     "latest_version": "smwc-42637-1783173142",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -522,7 +522,7 @@
       "pacifist",
       "sa-1"
     ],
-    "description": "This is a variant of dogemaster's green gas bubble custom sprite, that instead of being harmful, allows you to swim inside it, and has a bunch of customization options for determining how (or if) it moves around, which are all listed in the sprite's asm file.  Includes an UberASM file, which is required for the swimming interaction in the bubble.  An ExGFX file is also included.<br>\r\n<br>\r\nA note of caution: Be careful not to have two or more of these sprites placed in the same horizontal row, as this will cause sprite overdraw, which is a hardware limitation.  <a href=\"https://smwc.me/s/40702\" rel=\"noopener\">NMSTL</a> is recommended for use with this sprite, especially if there is more than one of them on screen.",
+    "description": "This is a variant of <span class=\"un-outer\" title=\"dogemaster\"><a href=\"/?p=profile&amp;id=34059\" style=\"color: #d91e00;\" class=\"un unavailable inactive\" rel=\"noopener\">dogemaster</a></span>'s green gas bubble custom sprite, that instead of being harmful, allows you to swim inside it, and has a bunch of customization options for determining how (or if) it moves around, which are all listed in the sprite's asm file. Includes an UberASM file, which is required for the swimming interaction in the bubble. An ExGFX file is also included.<br>\r\n<br>\r\nA note of caution: Be careful not to have two or more of these sprites placed in the same horizontal row, as this will cause sprite overdraw, which is a hardware limitation. <a href=\"https://smwc.me/s/40702\" rel=\"noopener\">NMSTL</a> is recommended for use with this sprite, especially if there is more than one of them on screen.",
     "latest_version": "1.1",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -559,7 +559,7 @@
       "sa-1",
       "wendy"
     ],
-    "description": "A customizable Lemmy/Wendy boss based on the disassembly by yoshicookiezeus.  Features include:<br>\r\n<br>\r\n- Set the number of hits to kill the boss<br>\r\n- Very flexible method of giving spawn positions and patterns for the boss and their dummies (can be used in levels larger than one screen)<br>\r\n- Support for autoscroll fights, including manual tweaking of cycle timings<br>\r\n- Upside down spawns<br>\r\n- Flexible interaction behavior between the boss/dummies and Mario/carriable sprites/fireballs<br>\r\n- Support for custom graphics<br>\r\n- And more (see the readme and config file for a full list)<br>\r\n",
+    "description": "A customizable Lemmy/Wendy boss based on the disassembly by <span class=\"un-outer\" title=\"yoshicookiezeus\"><a href=\"/?p=profile&amp;id=3805\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">yoshicookiezeus</a></span>. Features include:<br>\r\n<br>\r\n- Set the number of hits to kill the boss<br>\r\n- Very flexible method of giving spawn positions and patterns for the boss and their dummies (can be used in levels larger than one screen)<br>\r\n- Support for autoscroll fights, including manual tweaking of cycle timings<br>\r\n- Upside down spawns<br>\r\n- Flexible interaction behavior between the boss/dummies and Mario/carriable sprites/fireballs<br>\r\n- Support for custom graphics<br>\r\n- And more (see the readme and config file for a full list)",
     "latest_version": "1.1",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -628,7 +628,7 @@
       "lorom",
       "sa-1"
     ],
-    "description": "\"Electricity\" sprite by mikeyk converted to PIXI, i've also included the spark GFX from SMB2.",
+    "description": "\"Electricity\" sprite by <span class=\"un-outer\" title=\"mikeyk\"><a href=\"/?p=profile&amp;id=155\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">mikeyk</a></span> converted to PIXI, I've also included the spark GFX from SMB2.",
     "latest_version": "smwc-42369-1778887684",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -852,7 +852,7 @@
       "sa-1",
       "spawner"
     ],
-    "description": "This Yoshi Egg will hatch into a sprite when in contact with the ground.<br>\r\nWithin the ASM file, there are multiple tables determining which sprites can spawn and multiple parameters to apply on creation.<br>\r\nThe first extension byte determines which entry to use.<br>\r\nThe second extension byte, if nonzero, will be added as a random offset to that entry. Example:<br>\r\n03 00 -- use Entry_03<br>\r\n02 05 -- randomly use any entry between Entry_02 and (2+5) Entry_07<br>\r\n<br>\r\nhere's a short description of all the tables and what they can do<br>\r\nMain table: Sprite number, index to x/y/xspeed/yspeed table, index to manual init table (for vanilla sprites), index to the extension byte table (for custom sprites), random index offset to the extension byte table, entry in the SFX table, property flags (custom sprite flag, must face Mario flag, Extra Bit, spawns graphical egg pieces when hatching)<br>\r\n<br>\r\nManual init table: values to use for sprite tables at $14C8, $C2, $151C, $1528, $1534, $1540, $154C and $157C<br>\r\n<br>\r\nXY table: x offset, y offset, starting x speed, starting y speed<br>\r\n<br>\r\nExtension table: values for Extension Bytes 1 through 4<br>\r\n<br>\r\nSFX Table: sound effect and sound bank<br>\r\n<br>\r\nMight be a bit of a learning curve, but all relevant information is written within the asm file itself. There's also  a default list of entries.<br>\r\n<br>\r\nOh, and it's all compatible with both LoROM and sa1.<br>\r\n<br>\r\nUm, good luck!<br>\r\n<br>\r\nAdditional credits to Sonikku for providing the code that spawns graphical egg pieces. And Isikoro for the customizable firebar sprite used in the gifs (for demonstration purpose only)",
+    "description": "This Yoshi Egg will hatch into a sprite when in contact with the ground.<br>\r\nWithin the ASM file, there are multiple tables determining which sprites can spawn and multiple parameters to apply on creation.<br>\r\nThe first extension byte determines which entry to use.<br>\r\nThe second extension byte, if nonzero, will be added as a random offset to that entry. Example:<br>\r\n03 00 -- use Entry_03<br>\r\n02 05 -- randomly use any entry between Entry_02 and (2+5) Entry_07<br>\r\n<br>\r\nHere's a short description of all the tables and what they can do<br>\r\nMain table: Sprite number, index to x/y/xspeed/yspeed table, index to manual init table (for vanilla sprites), index to the extension byte table (for custom sprites), random index offset to the extension byte table, entry in the SFX table, property flags (custom sprite flag, must face Mario flag, Extra Bit, spawns graphical egg pieces when hatching)<br>\r\n<br>\r\nManual init table: values to use for sprite tables at $14C8, $C2, $151C, $1528, $1534, $1540, $154C and $157C<br>\r\n<br>\r\nXY table: x offset, y offset, starting x speed, starting y speed<br>\r\n<br>\r\nExtension table: values for Extension Bytes 1 through 4<br>\r\n<br>\r\nSFX Table: sound effect and sound bank<br>\r\n<br>\r\nMight be a bit of a learning curve, but all relevant information is written within the asm file itself. There's also  a default list of entries.<br>\r\n<br>\r\nOh, and it's all compatible with both LoROM and sa1.<br>\r\n<br>\r\nUm, good luck!<br>\r\n<br>\r\nAdditional credits to <span class=\"un-outer\" title=\"Sonikku\"><span title=\"Sonikku donated $5.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=1291\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Sonikku</a></span> for providing the code that spawns graphical egg pieces. And <span class=\"un-outer\" title=\"Isikoro\"><a href=\"/?p=profile&amp;id=36566\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Isikoro</a></span> for the customizable firebar sprite used in the gifs (for demonstration purpose only)",
     "latest_version": "smwc-42732-1784831762",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -888,7 +888,7 @@
       "piranha plant",
       "sa-1"
     ],
-    "description": "This sprite is basically smw's original Jumping piranha plant with a different graphic routine and hitbox.<br>\r\n<br>\r\nWhen extra bit is set the sprite will spit fire<br>\r\n<br>\r\nRequested by Rykon-V73",
+    "description": "This sprite is basically SMW's original Jumping piranha plant with a different graphic routine and hitbox.<br>\r\n<br>\r\nWhen the extra bit is set, the sprite will spit fire.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Rykon-V73\"><a href=\"/?p=profile&amp;id=207\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Rykon-V73</a></span>.",
     "latest_version": "smwc-42722-1784570135",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -1437,7 +1437,7 @@
       "sa-1",
       "thwomp"
     ],
-    "description": "Exactly what it says on the tin. It's a Thwomp with a tiny parachute.<br>\r\n<br>\r\nRequested for the Strongest Sprite Workshop 2020 by Sammmoo",
+    "description": "Exactly what it says on the tin. It's a Thwomp with a tiny parachute.<br>\r\n<br>\r\nRequested for the Strongest Sprite Workshop 2020 by <span class=\"un-outer\" title=\"Sammmoo\"><a href=\"/?p=profile&amp;id=40236\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Sammmoo</a></span>.",
     "latest_version": "1.1",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -1542,7 +1542,7 @@
       "shatter",
       "vase"
     ],
-    "description": "This is a 16x16 pot sprite. Mario can stand on it, push it, and pick it up to move it. When he drops it, it will break and spawn another sprite. It must spawn on a solid tile.<br>\r\n<br>\r\nIt uses its extra bytes to determine which sprite it should spawn (they can be set in the Add Sprite Manual dialog with the \"Extension\" field). The first byte (first two digits) determines the sprite number to spawn (get it either from the Add Sprites Window or from PIXI's list.txt). The next digit determines <a href=\"https://www.smwcentral.net/?p=nmap&m=smwram#7E14C8\" rel=\"noopener\">which status</a> the sprite should spawn in (if unsure, use 1). The fourth digit is the extra bit of the sprite to spawn. 0 and 1 spawn a normal sprite with its extra bit clear or set, 2 and 3 spawn a custom sprite with its extra bit clear or set (just like the Extra Bits field from the Add Sprite Manual dialog). For example, extension 8010 would spawn vanilla sprite 80 (a key) in status 1 with its extra bit clear. 0583 would spawn custom sprite 05 in status 8 with its extra bit set. If you set the sprite number to FF, the pot will shatter without spawning anything.<br>\r\n<br>\r\nIf the extra bit of the pot is set, then it'll randomly leave nothing behind, or spawn one of two sprites. The second sprite is defined in the extension after the first one (in the same format). For example, a pot with its extra bit set and extension 80110582 would either spawn nothing, a key in status 1 with its extra bit set, or custom sprite 05 in status 8 with its extra bit clear.<br>\r\n<br>\r\nCheck the ASM file for customization options. The included graphics use Mario's palette and come from <a href=\"https://www.smwcentral.net/?p=section&a=details&id=14160\" rel=\"noopener\">BlackSabbath's SMB2 tileset</a>.",
+    "description": "This is a 16x16 pot sprite. Mario can stand on it, push it, and pick it up to move it. When he drops it, it will break and spawn another sprite. It must spawn on a solid tile.<br>\r\n<br>\r\nIt uses its extra bytes to determine which sprite it should spawn (they can be set in the Add Sprite Manual dialog with the \"Extension\" field). The first byte (first two digits) determines the sprite number to spawn (get it either from the Add Sprites Window or from PIXI's list.txt). The next digit determines <a href=\"https://smwc.me/m/smw/ram/7E14C8\" rel=\"noopener\">which status</a> the sprite should spawn in (if unsure, use 1). The fourth digit is the extra bit of the sprite to spawn. 0 and 1 spawn a normal sprite with its extra bit clear or set, 2 and 3 spawn a custom sprite with its extra bit clear or set (just like the Extra Bits field from the Add Sprite Manual dialog). For example, extension 8010 would spawn vanilla sprite 80 (a key) in status 1 with its extra bit clear. 0583 would spawn custom sprite 05 in status 8 with its extra bit set. If you set the sprite number to FF, the pot will shatter without spawning anything.<br>\r\n<br>\r\nIf the extra bit of the pot is set, then it'll randomly leave nothing behind, or spawn one of two sprites. The second sprite is defined in the extension after the first one (in the same format). For example, a pot with its extra bit set and extension 80110582 would either spawn nothing, a key in status 1 with its extra bit set, or custom sprite 05 in status 8 with its extra bit clear.<br>\r\n<br>\r\nCheck the ASM file for customization options. The included graphics use Mario's palette and come from <a href=\"https://www.smwcentral.net/?p=section&a=details&id=14160\" rel=\"noopener\">BlackSabbath's SMB2 tileset</a>.",
     "latest_version": "smwc-42618-1782820599",
     "install_kind": "pixi_sprite",
     "versions": [

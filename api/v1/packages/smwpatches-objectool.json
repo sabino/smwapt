@@ -1,0 +1,35 @@
+{
+  "name": "smwpatches-objectool",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 44151,
+  "title": "ObjecTool",
+  "authors": [
+    "0x400",
+    "imamelia"
+  ],
+  "tags": [
+    "lorom",
+    "objects",
+    "sa-1"
+  ],
+  "description": "This patch allows you to create and insert custom normal and extended objects.",
+  "latest_version": "0.51",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 44151,
+      "title": "ObjecTool",
+      "version": "0.51",
+      "upstream_time": 1797708086,
+      "download_url": "https://dl.smwcentral.net/44151/ObjecTool_0.5.zip",
+      "filename": "ObjecTool_0.5.zip",
+      "size": 19992,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}

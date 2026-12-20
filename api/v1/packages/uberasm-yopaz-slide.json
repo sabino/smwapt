@@ -1,0 +1,34 @@
+{
+  "name": "uberasm-yopaz-slide",
+  "aliases": [],
+  "section": "uberasm",
+  "upstream_id": 43935,
+  "title": "Yopaz Slide",
+  "authors": [
+    "Steven Atauchi C."
+  ],
+  "tags": [
+    "lorom",
+    "physics",
+    "sa1"
+  ],
+  "description": "Movements inspired by Yopaz Ice Star. Mario remains completely motionless until a button is pressed. Includes customization options, allowing you to choose between a static pose for Mario or a specific pose for each direction in which he moves.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Final Theory\"><a href=\"/?p=profile&amp;id=22015\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Final Theory</a></span>",
+  "latest_version": "V1.0.1",
+  "install_kind": "uber_asm",
+  "versions": [
+    {
+      "upstream_id": 43935,
+      "title": "Yopaz Slide",
+      "version": "V1.0.1",
+      "upstream_time": 1797720260,
+      "download_url": "https://dl.smwcentral.net/43935/yopaz_slide.zip",
+      "filename": "yopaz_slide.zip",
+      "size": 872,
+      "sha256": null,
+      "dependencies": [
+        "uberasm-tool"
+      ],
+      "install_kind": "uber_asm"
+    }
+  ]
+}

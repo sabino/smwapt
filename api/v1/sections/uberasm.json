@@ -108,7 +108,7 @@
     "name": "uberasm-bouncy-mario",
     "aliases": [],
     "section": "uberasm",
-    "upstream_id": 43567,
+    "upstream_id": 43907,
     "title": "Bouncy Mario",
     "authors": [
       "SylvieWylviee"
@@ -120,17 +120,17 @@
       "sa-1"
     ],
     "description": "This causes Mario to bounce as if he were a ball; the height of his bounce is determined by the height he falls from and will lessen with subsequent bounces.",
-    "latest_version": "1.1.1",
+    "latest_version": "v2.0.2",
     "install_kind": "uber_asm",
     "versions": [
       {
-        "upstream_id": 43567,
+        "upstream_id": 43907,
         "title": "Bouncy Mario",
-        "version": "1.1.1",
-        "upstream_time": 1796075233,
-        "download_url": "https://dl.smwcentral.net/43567/Bouncy%20Mario.zip",
-        "filename": "Bouncy Mario.zip",
-        "size": 455,
+        "version": "v2.0.2",
+        "upstream_time": 1797717372,
+        "download_url": "https://dl.smwcentral.net/43907/BouncyMario.zip",
+        "filename": "BouncyMario.zip",
+        "size": 726,
         "sha256": null,
         "dependencies": [
           "uberasm-tool"
@@ -270,6 +270,40 @@
         "download_url": "https://dl.smwcentral.net/42795/double_jumpV1.1.zip",
         "filename": "double_jumpV1.1.zip",
         "size": 3318,
+        "sha256": null,
+        "dependencies": [
+          "uberasm-tool"
+        ],
+        "install_kind": "uber_asm"
+      }
+    ]
+  },
+  {
+    "name": "uberasm-display-p-switch-timers",
+    "aliases": [],
+    "section": "uberasm",
+    "upstream_id": 43927,
+    "title": "Display P-Switch Timers",
+    "authors": [
+      "imamelia"
+    ],
+    "tags": [
+      "lorom",
+      "p-switch",
+      "sa-1"
+    ],
+    "description": "This code makes the current values of the P-switch timers display as sprite tiles. Their positions on the screen, as well as a few other things, are customizable.",
+    "latest_version": "V1.0.1",
+    "install_kind": "uber_asm",
+    "versions": [
+      {
+        "upstream_id": 43927,
+        "title": "Display P-Switch Timers",
+        "version": "V1.0.1",
+        "upstream_time": 1797723008,
+        "download_url": "https://dl.smwcentral.net/43927/display%20P-switch%20timers.zip",
+        "filename": "display P-switch timers.zip",
+        "size": 5076,
         "sha256": null,
         "dependencies": [
           "uberasm-tool"
@@ -623,41 +657,6 @@
     ]
   },
   {
-    "name": "uberasm-multi-step-autoscroll",
-    "aliases": [],
-    "section": "uberasm",
-    "upstream_id": 41204,
-    "title": "Multi-step Autoscroll",
-    "authors": [
-      "mathie",
-      "yoshifanatic"
-    ],
-    "tags": [
-      "autoscroll",
-      "lorom",
-      "sa-1"
-    ],
-    "description": "This code allows you to create your own special autoscroll that goes where you want at the speed you want, much like the generator used in Butter Bridge 1 (level 00C) in the original game.<br>\r\n<br>\r\nIt works by using tables where you store X/Y speeds for each step of the autoscroll. It allows the use of fractional speeds and can be paused/resumed anytime you want using a flag. Plus, all the free RAM used can be easily changed to avoid conflicts, and the whole scrolling code can either stop or loop when it reaches the end of the tables.<br>\r\n<br>\r\nDetails in .asm file.",
-    "latest_version": "V1.1",
-    "install_kind": "uber_asm",
-    "versions": [
-      {
-        "upstream_id": 41204,
-        "title": "Multi-step Autoscroll",
-        "version": "V1.1",
-        "upstream_time": 1772912351,
-        "download_url": "https://dl.smwcentral.net/41204/MultiStepAutoscrollV1.1.zip",
-        "filename": "MultiStepAutoscrollV1.1.zip",
-        "size": 3401,
-        "sha256": null,
-        "dependencies": [
-          "uberasm-tool"
-        ],
-        "install_kind": "uber_asm"
-      }
-    ]
-  },
-  {
     "name": "uberasm-new-super-mario-bros-rising-water",
     "aliases": [],
     "section": "uberasm",
@@ -757,40 +756,6 @@
         "download_url": "https://dl.smwcentral.net/42887/Secret%20Code.zip",
         "filename": "Secret Code.zip",
         "size": 3376,
-        "sha256": null,
-        "dependencies": [
-          "uberasm-tool"
-        ],
-        "install_kind": "uber_asm"
-      }
-    ]
-  },
-  {
-    "name": "uberasm-no-overworld",
-    "aliases": [],
-    "section": "uberasm",
-    "upstream_id": 39756,
-    "title": "No Overworld",
-    "authors": [
-      "Brolencho"
-    ],
-    "tags": [
-      "lorom",
-      "overworld",
-      "sa-1"
-    ],
-    "description": "Originally inspired by a resource from <span class=\"un-outer\" title=\"Alcaro\"><a href=\"/?p=profile&amp;id=1686\" style=\"color: #68782c;\" class=\"un unavailable inactive\" rel=\"noopener\">Alcaro</a></span>, and does pretty much the same thing: disables returning to overworld after beating levels and instead has the player go through levels in a sequence, either in numerical order or in an order defined by you.",
-    "latest_version": "1.3",
-    "install_kind": "uber_asm",
-    "versions": [
-      {
-        "upstream_id": 39756,
-        "title": "No Overworld",
-        "version": "1.3",
-        "upstream_time": 1772229699,
-        "download_url": "https://dl.smwcentral.net/39756/No%20Overworld%20v1.3.zip",
-        "filename": "No Overworld v1.3.zip",
-        "size": 8750,
         "sha256": null,
         "dependencies": [
           "uberasm-tool"
@@ -1455,6 +1420,40 @@
     ]
   },
   {
+    "name": "uberasm-teleport-by-button-press",
+    "aliases": [],
+    "section": "uberasm",
+    "upstream_id": 43505,
+    "title": "Teleport by Button Press",
+    "authors": [
+      "Arinsu"
+    ],
+    "tags": [
+      "lorom",
+      "sa-1",
+      "teleport"
+    ],
+    "description": "Allows the player to teleport by pressing a button.<br>\r\nIncludes three variants:<br>\r\n<ul><li>One teleports you to a level you set in the extra bytes.</li>\n<li>One teleports you to a screen exit you set in the extra byte.</li>\n<li>One teleports you to Mario's current screen exit. It will ignore unset screens, to not end in level 0.</li></ul><br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Bumpty\"><a href=\"/?p=profile&amp;id=8745\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Bumpty</a></span>.",
+    "latest_version": "1.0.1",
+    "install_kind": "uber_asm",
+    "versions": [
+      {
+        "upstream_id": 43505,
+        "title": "Teleport by Button Press",
+        "version": "1.0.1",
+        "upstream_time": 1797716205,
+        "download_url": "https://dl.smwcentral.net/43505/Button%20Teleports.zip",
+        "filename": "Button Teleports.zip",
+        "size": 4167,
+        "sha256": null,
+        "dependencies": [
+          "uberasm-tool"
+        ],
+        "install_kind": "uber_asm"
+      }
+    ]
+  },
+  {
     "name": "uberasm-ultimate-overworld-level-flags",
     "aliases": [],
     "section": "uberasm",
@@ -1562,43 +1561,6 @@
     ]
   },
   {
-    "name": "uberasm-wario-dash",
-    "aliases": [],
-    "section": "uberasm",
-    "upstream_id": 41185,
-    "title": "Wario Dash",
-    "authors": [
-      "Arinsu",
-      "K3fka",
-      "yoshifanatic"
-    ],
-    "tags": [
-      "abilities",
-      "lorom",
-      "player",
-      "sa-1"
-    ],
-    "description": "This UberASM code will give you the ability to dash like Wario in a Wario Land game I haven't played. See the readme for insertion details.<br>\r\n<br>\r\nOriginal description:<br>\r\nAn updated version of my Wario Dash patch. This version changes a few things to fix some bugs. You no longer gain star power while dashing, but a sliding effect is simulated. As such, make sure enemies you want to be able to be killed by the dash are able to be killed by sliding (you can use Tweaker or whatever to enable that).",
-    "latest_version": "V1.1",
-    "install_kind": "uber_asm",
-    "versions": [
-      {
-        "upstream_id": 41185,
-        "title": "Wario Dash",
-        "version": "V1.1",
-        "upstream_time": 1772910528,
-        "download_url": "https://dl.smwcentral.net/41185/Wario%20Dash%20V1_1.zip",
-        "filename": "Wario Dash V1_1.zip",
-        "size": 15157,
-        "sha256": null,
-        "dependencies": [
-          "uberasm-tool"
-        ],
-        "install_kind": "uber_asm"
-      }
-    ]
-  },
-  {
     "name": "uberasm-wing-cap",
     "aliases": [],
     "section": "uberasm",
@@ -1616,7 +1578,7 @@
       "sa-1",
       "tile"
     ],
-    "description": "<span class=\"un-outer\" title=\"MellyMellouange\"><a href=\"/?p=profile&amp;id=565\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">MellyMellouange</a></span>'s old Wing Cap sprite, cleaned up, optimized, made LM3 compatible, bugfixed and converted to UberASM by <span class=\"un-outer\" title=\"Arinsu\"><span title=\"Arinsu donated $6.00.\" class=\"icon icon-donor\"></span><span title=\"Team Leader\" class=\"icon icon-leader\"></span><a href=\"/?p=profile&amp;id=17672\" style=\"color: #b543f1;\" title=\"Jollyrinsu\" class=\"un\" rel=\"noopener\">Arinsu</a></span>. <br>\r\n<br>\r\nGives the player the ability to fly: also includes an optional spinjump drill down and glide ability.",
+    "description": "<span class=\"un-outer\" title=\"MellyMellouange\"><a href=\"/?p=profile&amp;id=565\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">MellyMellouange</a></span>'s old Wing Cap sprite, cleaned up, optimized, made LM3 compatible, bugfixed and converted to UberASM by <span class=\"un-outer\" title=\"Arinsu\"><span title=\"Arinsu donated $6.00.\" class=\"icon icon-donor\"></span><span title=\"Team Leader\" class=\"icon icon-leader\"></span><a href=\"/?p=profile&amp;id=17672\" style=\"color: #b543f1;\" title=\"Jollyrinsu\" class=\"un\" rel=\"noopener\">Arinsu</a></span>. <br>\r\n<br>\r\nGives the player the ability to fly: also includes an optional spinjump drill down and glide ability.",
     "latest_version": "1.1.1",
     "install_kind": "uber_asm",
     "versions": [
@@ -1662,6 +1624,40 @@
         "download_url": "https://dl.smwcentral.net/41600/XRaySpotlight.zip",
         "filename": "XRaySpotlight.zip",
         "size": 844,
+        "sha256": null,
+        "dependencies": [
+          "uberasm-tool"
+        ],
+        "install_kind": "uber_asm"
+      }
+    ]
+  },
+  {
+    "name": "uberasm-yopaz-slide",
+    "aliases": [],
+    "section": "uberasm",
+    "upstream_id": 43935,
+    "title": "Yopaz Slide",
+    "authors": [
+      "Steven Atauchi C."
+    ],
+    "tags": [
+      "lorom",
+      "physics",
+      "sa1"
+    ],
+    "description": "Movements inspired by Yopaz Ice Star. Mario remains completely motionless until a button is pressed. Includes customization options, allowing you to choose between a static pose for Mario or a specific pose for each direction in which he moves.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Final Theory\"><a href=\"/?p=profile&amp;id=22015\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Final Theory</a></span>",
+    "latest_version": "V1.0.1",
+    "install_kind": "uber_asm",
+    "versions": [
+      {
+        "upstream_id": 43935,
+        "title": "Yopaz Slide",
+        "version": "V1.0.1",
+        "upstream_time": 1797720260,
+        "download_url": "https://dl.smwcentral.net/43935/yopaz_slide.zip",
+        "filename": "yopaz_slide.zip",
+        "size": 872,
         "sha256": null,
         "dependencies": [
           "uberasm-tool"

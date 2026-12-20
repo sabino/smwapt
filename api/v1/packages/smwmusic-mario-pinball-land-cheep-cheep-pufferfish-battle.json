@@ -1,0 +1,35 @@
+{
+  "name": "smwmusic-mario-pinball-land-cheep-cheep-pufferfish-battle",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 44094,
+  "title": "Mario Pinball Land - Cheep Cheep Pufferfish Battle",
+  "authors": [
+    "Dzing"
+  ],
+  "tags": [
+    "boss",
+    "upbeat",
+    "urban",
+    "water"
+  ],
+  "description": "Annual Mario Pinball Land port.<br>\r\nTo celebrate 10 000 songs on the site we brought in the famous singer Delay Lama for this one.<br>\r\n(Breaks slightly with tradition as this uses some samples)",
+  "latest_version": "smwc-44094-1797288646",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 44094,
+      "title": "Mario Pinball Land - Cheep Cheep Pufferfish Battle",
+      "version": "smwc-44094-1797288646",
+      "upstream_time": 1797288646,
+      "download_url": "https://dl.smwcentral.net/44094/cheepcheep.zip",
+      "filename": "cheepcheep.zip",
+      "size": 60011,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

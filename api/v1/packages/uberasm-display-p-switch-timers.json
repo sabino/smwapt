@@ -1,0 +1,34 @@
+{
+  "name": "uberasm-display-p-switch-timers",
+  "aliases": [],
+  "section": "uberasm",
+  "upstream_id": 43927,
+  "title": "Display P-Switch Timers",
+  "authors": [
+    "imamelia"
+  ],
+  "tags": [
+    "lorom",
+    "p-switch",
+    "sa-1"
+  ],
+  "description": "This code makes the current values of the P-switch timers display as sprite tiles. Their positions on the screen, as well as a few other things, are customizable.",
+  "latest_version": "V1.0.1",
+  "install_kind": "uber_asm",
+  "versions": [
+    {
+      "upstream_id": 43927,
+      "title": "Display P-Switch Timers",
+      "version": "V1.0.1",
+      "upstream_time": 1797723008,
+      "download_url": "https://dl.smwcentral.net/43927/display%20P-switch%20timers.zip",
+      "filename": "display P-switch timers.zip",
+      "size": 5076,
+      "sha256": null,
+      "dependencies": [
+        "uberasm-tool"
+      ],
+      "install_kind": "uber_asm"
+    }
+  ]
+}

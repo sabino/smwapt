@@ -1,0 +1,36 @@
+{
+  "name": "smwmusic-daily-wind",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42925,
+  "title": "Daily Wind",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "athletic",
+    "cutscene",
+    "grassland",
+    "snow",
+    "town"
+  ],
+  "description": "An updated version to one of my lost hourly tunes in fresh paint and new overall mixing, adding more expression to the winds and improving the quality of drums and rhythm guitars to keep up playing with the moving chords.",
+  "latest_version": "smwc-42925-1797282199",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42925,
+      "title": "Daily Wind",
+      "version": "smwc-42925-1797282199",
+      "upstream_time": 1797282199,
+      "download_url": "https://dl.smwcentral.net/42925/Super%20Famicompo%208%20-%20Daily%20Wind_.zip",
+      "filename": "Super Famicompo 8 - Daily Wind_.zip",
+      "size": 67918,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

@@ -14,7 +14,7 @@
     "switch blocks",
     "switch palace"
   ],
-  "description": "Inspired by <span class=\"un-outer\" title=\"Ragey\"><a href=\"/?p=profile&amp;id=232\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Ragey</a></span>'s <a href=\"https://smwc.me/s/35347\" rel=\"noopener\">Six Pack</a>, this patch adds a custom prompt for toggling the switch palace switches. You can have the switches available from the beginning, or you can make them unlockable for toggling based on an event.<br>\r\n<br>\r\nUseful for contest collabs, debugging purposes, or hacks that want to play around with the possibilities togglable switch blocks provide.<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #219431;\" title=\"Felix Navidad\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
+  "description": "Inspired by <span class=\"un-outer\" title=\"Ragey\"><a href=\"/?p=profile&amp;id=232\" style=\"color: #d91e00;\" class=\"un unavailable inactive\" rel=\"noopener\">Ragey</a></span>'s <a href=\"https://smwc.me/s/35347\" rel=\"noopener\">Six Pack</a>, this patch adds a custom prompt for toggling the switch palace switches. You can have the switches available from the beginning, or you can make them unlockable for toggling based on an event.<br>\r\n<br>\r\nUseful for contest collabs, debugging purposes, or hacks that want to play around with the possibilities togglable switch blocks provide.<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #219431;\" title=\"Felix Navidad\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
   "latest_version": "V1.0.1",
   "install_kind": "asar_patch",
   "versions": [

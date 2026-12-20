@@ -14,7 +14,7 @@
     "piranha plant",
     "sa-1"
   ],
-  "description": "This sprite is basically smw's original Jumping piranha plant with a different graphic routine and hitbox.<br>\r\n<br>\r\nWhen extra bit is set the sprite will spit fire<br>\r\n<br>\r\nRequested by Rykon-V73",
+  "description": "This sprite is basically SMW's original Jumping piranha plant with a different graphic routine and hitbox.<br>\r\n<br>\r\nWhen the extra bit is set, the sprite will spit fire.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Rykon-V73\"><a href=\"/?p=profile&amp;id=207\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Rykon-V73</a></span>.",
   "latest_version": "smwc-42722-1784570135",
   "install_kind": "pixi_sprite",
   "versions": [

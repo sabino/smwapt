@@ -1,0 +1,31 @@
+{
+  "name": "smwgraphics-wye-s-font",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 43974,
+  "title": "wye's font 3",
+  "authors": [
+    "wye"
+  ],
+  "tags": [
+    "sans serif",
+    "script"
+  ],
+  "description": "A font I made for the <a href=\"https://www.smwcentral.net/?p=viewthread&t=133700\" rel=\"noopener\">2026 SMWC Advent</a>. It's bold, slanted (though not 100% consistently), and has occasional gaps that give it a bit of a chalkboard feel.<br>\r\n<br>\r\nI suggest using this font over<a href=\"https://www.smwcentral.net/?p=section&a=details&id=8929\" rel=\"noopener\"> the similar-looking one I made ages ago</a> (must have been around 2008 although the submission date now says 2014), but I'm submitting this as its own thing rather than an update.",
+  "latest_version": "smwc-43974-1797189009",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 43974,
+      "title": "wye's font 3",
+      "version": "smwc-43974-1797189009",
+      "upstream_time": 1797189009,
+      "download_url": "https://dl.smwcentral.net/43974/wyes-font-3.zip",
+      "filename": "wyes-font-3.zip",
+      "size": 1014,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

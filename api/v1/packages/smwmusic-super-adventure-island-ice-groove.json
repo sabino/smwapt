@@ -1,0 +1,37 @@
+{
+  "name": "smwmusic-super-adventure-island-ice-groove",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 43169,
+  "title": "Super Adventure Island - Ice Groove",
+  "authors": [
+    "SiameseTwins"
+  ],
+  "tags": [
+    "athletic",
+    "beach",
+    "jungle",
+    "mountain",
+    "snow",
+    "urban"
+  ],
+  "description": "Plays during the snow mountain level in Super Adventure Island.",
+  "latest_version": "smwc-43169-1797288629",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 43169,
+      "title": "Super Adventure Island - Ice Groove",
+      "version": "smwc-43169-1797288629",
+      "upstream_time": 1797288629,
+      "download_url": "https://dl.smwcentral.net/43169/Super%20Adventure%20Island%20-%20Ice%20Groove.zip",
+      "filename": "Super Adventure Island - Ice Groove.zip",
+      "size": 73167,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

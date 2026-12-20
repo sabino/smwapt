@@ -1,0 +1,35 @@
+{
+  "name": "smwpatches-shared-subroutines",
+  "aliases": [],
+  "section": "smwpatches",
+  "upstream_id": 40579,
+  "title": "Shared Subroutines",
+  "authors": [
+    "HammerBrother",
+    "imamelia"
+  ],
+  "tags": [
+    "lorom",
+    "sa-1",
+    "subroutine"
+  ],
+  "description": "This patch inserts some commonly-used subroutines into your ROM so that you can just call them with a JSL instead of copy-pasting them, which saves a significant amount of ROM space.<br>\r\n<br>\r\nNote that some subroutines cannot be converted to SA-1 since either the registers become inaccessible or that they rely on unsigned math operations.",
+  "latest_version": "2.4.3",
+  "install_kind": "asar_patch",
+  "versions": [
+    {
+      "upstream_id": 40579,
+      "title": "Shared Subroutines",
+      "version": "2.4.3",
+      "upstream_time": 1797482231,
+      "download_url": "https://dl.smwcentral.net/40579/SharedSubroutines_v2_4_3.zip",
+      "filename": "SharedSubroutines_v2_4_3.zip",
+      "size": 83397,
+      "sha256": null,
+      "dependencies": [
+        "asar"
+      ],
+      "install_kind": "asar_patch"
+    }
+  ]
+}
