@@ -1,0 +1,38 @@
+{
+  "name": "smwsprites-thwomp-moves-on-on-off",
+  "aliases": [],
+  "section": "smwsprites",
+  "upstream_id": 43764,
+  "title": "Thwomp, Moves on ON/OFF",
+  "authors": [
+    "RussianMan",
+    "yoshicookiezeus"
+  ],
+  "tags": [
+    "enemy",
+    "lorom",
+    "on-off",
+    "onoff switch",
+    "sa-1",
+    "thwomp"
+  ],
+  "description": "A version of Thwomp that moves only when On/Off switch is in particular state, defined by extra bit.",
+  "latest_version": "smwc-43764-1798041682",
+  "install_kind": "pixi_sprite",
+  "versions": [
+    {
+      "upstream_id": 43764,
+      "title": "Thwomp, Moves on ON/OFF",
+      "version": "smwc-43764-1798041682",
+      "upstream_time": 1798041682,
+      "download_url": "https://dl.smwcentral.net/43764/ThwompThatMovesDependingOnONOFF.zip",
+      "filename": "ThwompThatMovesDependingOnONOFF.zip",
+      "size": 6083,
+      "sha256": null,
+      "dependencies": [
+        "pixi"
+      ],
+      "install_kind": "pixi_sprite"
+    }
+  ]
+}

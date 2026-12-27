@@ -1,0 +1,34 @@
+{
+  "name": "smwmusic-nishijin-pachinko-tengoku-vol",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42933,
+  "title": "Nishijin Pachinko Tengoku Vol. 2 - TEN2",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "bonus",
+    "castle",
+    "tense"
+  ],
+  "description": "TEN2 from Nishijin Pachinko Tengoku, one of the sequences reprised from it's prequel.",
+  "latest_version": "smwc-42933-1798215781",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42933,
+      "title": "Nishijin Pachinko Tengoku Vol. 2 - TEN2",
+      "version": "smwc-42933-1798215781",
+      "upstream_time": 1798215781,
+      "download_url": "https://dl.smwcentral.net/42933/Nishijin%20Pachinko%20Tengoku%20Vol.%202%20-%20TEN2.zip",
+      "filename": "Nishijin Pachinko Tengoku Vol. 2 - TEN2.zip",
+      "size": 99201,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

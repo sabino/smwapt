@@ -1,0 +1,34 @@
+{
+  "name": "smwmusic-puzzle-master",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42935,
+  "title": "Puzzle Master 2 SE - Fusion",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "chaotic",
+    "forest",
+    "mysterious"
+  ],
+  "description": "Short and perplexing fusion tune from Puzzle Master, including cowbells and guitars.",
+  "latest_version": "smwc-42935-1798215839",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42935,
+      "title": "Puzzle Master 2 SE - Fusion",
+      "version": "smwc-42935-1798215839",
+      "upstream_time": 1798215839,
+      "download_url": "https://dl.smwcentral.net/42935/Puzzle%20Master%202%20SE%20-%20Fusion.zip",
+      "filename": "Puzzle Master 2 SE - Fusion.zip",
+      "size": 48135,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

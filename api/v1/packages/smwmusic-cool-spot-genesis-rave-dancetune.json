@@ -13,7 +13,7 @@
     "chase",
     "tense"
   ],
-  "description": "Requested by <span class=\"un-outer\" title=\"Zavok\"><span title=\"It's Zavok's 8-year anniversary today!\" class=\"icon icon-anniversary\"></span><a href=\"/?p=profile&amp;id=36942\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Zavok</a></span>.<br>\r\nIntro can be turned on and off by setting the INTRO setting in the MML.",
+  "description": "Requested by <span class=\"un-outer\" title=\"Zavok\"><a href=\"/?p=profile&amp;id=36942\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Zavok</a></span>.<br>\r\nIntro can be turned on and off by setting the INTRO setting in the MML.",
   "latest_version": "smwc-43124-1797288020",
   "install_kind": "add_music_k_music",
   "versions": [

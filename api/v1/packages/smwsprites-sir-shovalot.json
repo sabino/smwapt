@@ -1,0 +1,35 @@
+{
+  "name": "smwsprites-sir-shovalot",
+  "aliases": [],
+  "section": "smwsprites",
+  "upstream_id": 43280,
+  "title": "Sir Shovalot",
+  "authors": [
+    "Koopster"
+  ],
+  "tags": [
+    "enemy",
+    "lorom",
+    "pacifist",
+    "sa-1"
+  ],
+  "description": "An entity that walks slowly until it sights the player and charges to push them away. It acts as a solid block, so it cannot hurt or be normally hurt by the player, but it can be killed by a cape twirl or a thrown object.<br>\r\n<br>\r\nThe accompanying graphics are by <span class=\"un-outer\" title=\"Astrakitu\"><a href=\"/?p=profile&amp;id=25405\" style=\"color: #339933;\" title=\"SUBZEROKOSMIA\" class=\"un\" rel=\"noopener\">Astrakitu</a></span> / <a href=\"https://www.smbxgame.com/forums/viewtopic.php?t=29888\" rel=\"noopener nofollow\">FNC2002</a>. Give credit to them!",
+  "latest_version": "V1.0.1",
+  "install_kind": "pixi_sprite",
+  "versions": [
+    {
+      "upstream_id": 43280,
+      "title": "Sir Shovalot",
+      "version": "V1.0.1",
+      "upstream_time": 1797896762,
+      "download_url": "https://dl.smwcentral.net/43280/sir_shovalot.zip",
+      "filename": "sir_shovalot.zip",
+      "size": 7484,
+      "sha256": null,
+      "dependencies": [
+        "pixi"
+      ],
+      "install_kind": "pixi_sprite"
+    }
+  ]
+}

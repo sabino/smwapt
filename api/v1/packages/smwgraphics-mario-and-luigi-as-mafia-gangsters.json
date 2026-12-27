@@ -1,0 +1,30 @@
+{
+  "name": "smwgraphics-mario-and-luigi-as-mafia-gangsters",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 44090,
+  "title": "Mario and Luigi as Mafia Gangsters",
+  "authors": [
+    "Ziz"
+  ],
+  "tags": [
+    "male"
+  ],
+  "description": "MAMA MIA! Just Mario and Luigi tanking a trip to their roots and dressed like true italian-american gangsters.",
+  "latest_version": "smwc-44090-1798056169",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 44090,
+      "title": "Mario and Luigi as Mafia Gangsters",
+      "version": "smwc-44090-1798056169",
+      "upstream_time": 1798056169,
+      "download_url": "https://dl.smwcentral.net/44090/Mafia-Gangster.zip",
+      "filename": "Mafia-Gangster.zip",
+      "size": 20855,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

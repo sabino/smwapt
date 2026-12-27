@@ -1,0 +1,32 @@
+{
+  "name": "smwgraphics-redrawn-styled-neo-piranha-plant-boss-parachute-muncher",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 43244,
+  "title": "Redrawn Styled Neo Piranha Plant Boss & Parachute Muncher",
+  "authors": [
+    "Moltz"
+  ],
+  "tags": [
+    "muncher",
+    "neo piranha plant",
+    "redrawn"
+  ],
+  "description": "Redrawn-styled graphics for <a href=\"https://smwc.me/s/43239\" rel=\"noopener\">Koopster's Neo Piranha Plant Boss + Parachute Muncher custom sprites</a> respectively.<br>\r\n<br>\r\nVariations are included depending on what palette you want the Neo Piranha Plant's head to use, as well what kind of fire projectile graphics are used when it attacks. As for the graphics used by the giant pipes seen in the previews, <a href=\"https://smwc.me/s/36608\" rel=\"noopener\">those can be found here.</a><br>\r\n<br>\r\nCredit's not required but heavily appreciated.",
+  "latest_version": "smwc-43244-1798052754",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 43244,
+      "title": "Redrawn Styled Neo Piranha Plant Boss & Parachute Muncher",
+      "version": "smwc-43244-1798052754",
+      "upstream_time": 1798052754,
+      "download_url": "https://dl.smwcentral.net/43244/Redrawn%20Neo%20Piranha%20Plant%20Boss%20%26%20Parachute%20Muncher.zip.zip",
+      "filename": "Redrawn Neo Piranha Plant Boss %26 Parachute Muncher.zip.zip",
+      "size": 11098,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

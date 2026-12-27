@@ -1,0 +1,33 @@
+{
+  "name": "smwmusic-phalanx-ending",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42985,
+  "title": "Phalanx - Ending",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "credits",
+    "night"
+  ],
+  "description": "Ending from the SFC edition of Phalanx.",
+  "latest_version": "smwc-42985-1798216122",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42985,
+      "title": "Phalanx - Ending",
+      "version": "smwc-42985-1798216122",
+      "upstream_time": 1798216122,
+      "download_url": "https://dl.smwcentral.net/42985/Phalanx%20-%20Ending.zip",
+      "filename": "Phalanx - Ending.zip",
+      "size": 25803,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

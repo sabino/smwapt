@@ -1,0 +1,37 @@
+{
+  "name": "smwsprites-swinging-platform",
+  "aliases": [],
+  "section": "smwsprites",
+  "upstream_id": 43867,
+  "title": "Swinging Platform",
+  "authors": [
+    "flips_bad",
+    "imamelia"
+  ],
+  "tags": [
+    "lorom",
+    "patch neededed",
+    "platform",
+    "sa-1",
+    "swinging"
+  ],
+  "description": "This is a disassembly of sprite 5F in SMW, the swinging platform.",
+  "latest_version": "1.1.1",
+  "install_kind": "pixi_sprite",
+  "versions": [
+    {
+      "upstream_id": 43867,
+      "title": "Swinging Platform",
+      "version": "1.1.1",
+      "upstream_time": 1798298204,
+      "download_url": "https://dl.smwcentral.net/43867/SMWSDIS%20-%20sprite%205F%20-%20swinging%20platform.zip",
+      "filename": "SMWSDIS - sprite 5F - swinging platform.zip",
+      "size": 16281,
+      "sha256": null,
+      "dependencies": [
+        "pixi"
+      ],
+      "install_kind": "pixi_sprite"
+    }
+  ]
+}

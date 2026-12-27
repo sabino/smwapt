@@ -1,0 +1,52 @@
+{
+  "name": "smwmusic-masters-harukanaru-augusta",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42941,
+  "title": "Masters: Harukanaru Augusta 3 (Saturn) - Tutorial",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "athletic",
+    "cutscene",
+    "grassland",
+    "menu",
+    "mountain",
+    "sea",
+    "water"
+  ],
+  "description": "Tutorial guide theme as heard in the Sega Saturn port of Masters: Harukanaru Augusta 3.",
+  "latest_version": "smwc-42941-1798278490",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42941,
+      "title": "Masters: Harukanaru Augusta 3 (Saturn) - Tutorial",
+      "version": "smwc-42941-1798278490",
+      "upstream_time": 1798278490,
+      "download_url": "https://dl.smwcentral.net/42941/Masters%20Harukanaru%20Augusta%203%20%28SAT%29%20-%20Tutorial.zip",
+      "filename": "Masters Harukanaru Augusta 3 (SAT) - Tutorial.zip",
+      "size": 57917,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    },
+    {
+      "upstream_id": 42940,
+      "title": "Masters: Harukanaru Augusta 3 (Saturn) - Settings",
+      "version": "smwc-42940-1798278486",
+      "upstream_time": 1798278486,
+      "download_url": "https://dl.smwcentral.net/42940/Masters%20Harukanaru%20Augusta%203%20%28SAT%29%20-%20Settings.zip",
+      "filename": "Masters Harukanaru Augusta 3 (SAT) - Settings.zip",
+      "size": 73247,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

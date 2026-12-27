@@ -1,0 +1,36 @@
+{
+  "name": "smwmusic-touch-typing-now-music",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42936,
+  "title": "Touch Typing NoW! - Music 1",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "calm",
+    "forest",
+    "grassland",
+    "menu",
+    "town"
+  ],
+  "description": "First out of five background music tracks selectable from 3D TippTrainer/Touch Typing NoW!, a software to learn typing with in a variety of languages.",
+  "latest_version": "smwc-42936-1798215843",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42936,
+      "title": "Touch Typing NoW! - Music 1",
+      "version": "smwc-42936-1798215843",
+      "upstream_time": 1798215843,
+      "download_url": "https://dl.smwcentral.net/42936/Touch%20Typing%20NoW%21%20-%20Music%201.zip",
+      "filename": "Touch Typing NoW%21 - Music 1.zip",
+      "size": 75461,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

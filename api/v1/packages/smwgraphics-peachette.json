@@ -1,0 +1,30 @@
+{
+  "name": "smwgraphics-peachette",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 43565,
+  "title": "Peachette",
+  "authors": [
+    "Madhatter64"
+  ],
+  "tags": [
+    "npc"
+  ],
+  "description": "This GFX is technically ripped, but I made some minor alterations in the rip to make it more prettier! Also sry for the unrelated pic next to Peachette, I lwky couldn't get another pic that fits the 800x limitations.<br>\r\n<br>\r\nAlso you would have to tweak the extention bytes to have a 32x32 canvas for the NPC sprite and along with custom interactions in the<br>\r\n<a href=\"https://www.smwcentral.net/?p=section&a=details&id=42144\" rel=\"noopener\"> NPC sprites.</a><br>\r\n<br>\r\nThis was for a request from Bandicoot! No not the fox, the SMW ROM Hacker.<br>\r\nIt was fun creating it!<br>\r\n<a href=\"https://smwc.me/1672636\" rel=\"noopener\">Link to the request and the original sprite that I was requested to rip.<br>\r\n</a>",
+  "latest_version": "smwc-43565-1798055223",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 43565,
+      "title": "Peachette",
+      "version": "smwc-43565-1798055223",
+      "upstream_time": 1798055223,
+      "download_url": "https://dl.smwcentral.net/43565/PeachetteNPC_GFX.zip",
+      "filename": "PeachetteNPC_GFX.zip",
+      "size": 3398,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

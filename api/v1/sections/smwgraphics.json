@@ -63,6 +63,38 @@
     ]
   },
   {
+    "name": "smwgraphics-bald-mario",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 44154,
+    "title": "Bald Mario",
+    "authors": [
+      "Hammerer"
+    ],
+    "tags": [
+      "male",
+      "mario",
+      "player"
+    ],
+    "description": "Mario, but defeated by hair loss.<br>\r\n<br>\r\nThis is a full adaptation of SMWCentral Discord's <a href=\"https://bin.smwcentral.net/u/56714/Wig2.PNG\" rel=\"noopener nofollow\">:wig:</a> emote, useful for those who wanna flaunt Mario's shiny head. <br>\r\n<br>\r\n<b><span style=\"color: #0f93ff;\"><span style=\"color: #0f93ff;\">Notes</span></span></b><br>\r\n<ol><li>This gfx requires <b><a href=\"https://smwc.me/s/40241\" rel=\"noopener\">32x32 Player Tilemap Patch</a></b>. </li>\n<li>Doesn't require any custom palette.</li>\n<li>Includes overworld gfx as well.</li></ol><br>\r\nBeta version was released in the Winter 2025 C3, with less refinement. If you want to check that version, it's <a href=\"https://smwc.me/t/129338\" rel=\"noopener\">here</a>.",
+    "latest_version": "v1.0",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 44154,
+        "title": "Bald Mario",
+        "version": "v1.0",
+        "upstream_time": 1798055636,
+        "download_url": "https://dl.smwcentral.net/44154/Bald%20Mario%20%28v1.0%29.zip",
+        "filename": "Bald Mario (v1.0).zip",
+        "size": 15873,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
     "name": "smwgraphics-burnt-luigi",
     "aliases": [],
     "section": "smwgraphics",
@@ -87,38 +119,6 @@
         "download_url": "https://dl.smwcentral.net/43363/Burnt%20Luigi.zip",
         "filename": "Burnt Luigi.zip",
         "size": 15114,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
-    "name": "smwgraphics-burnt-mario",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 42876,
-    "title": "Burnt Mario",
-    "authors": [
-      "16-BitMario94"
-    ],
-    "tags": [
-      "male",
-      "mario",
-      "player"
-    ],
-    "description": "This is an expanded version of the castle #5 cutscene sprites in the original game. This also contains overworld sprites for burnt Mario.<br>\r\n<br>\r\nIf you're going to use please be sure to give credit.",
-    "latest_version": "2.1",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 42876,
-        "title": "Burnt Mario",
-        "version": "2.1",
-        "upstream_time": 1787877224,
-        "download_url": "https://dl.smwcentral.net/42876/burntmario.zip",
-        "filename": "burntmario.zip",
-        "size": 14976,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"
@@ -346,6 +346,36 @@
     ]
   },
   {
+    "name": "smwgraphics-custom-peach",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 44118,
+    "title": "Custom Peach",
+    "authors": [
+      "Ziz"
+    ],
+    "tags": [
+      "peach"
+    ],
+    "description": "Just some brighter and happyer version of princess Peach for you.",
+    "latest_version": "smwc-44118-1798053886",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 44118,
+        "title": "Custom Peach",
+        "version": "smwc-44118-1798053886",
+        "upstream_time": 1798053886,
+        "download_url": "https://dl.smwcentral.net/44118/Custom%20Princess.zip",
+        "filename": "Custom Princess.zip",
+        "size": 12762,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
     "name": "smwgraphics-custom-skeeter",
     "aliases": [],
     "section": "smwgraphics",
@@ -506,162 +536,6 @@
     ]
   },
   {
-    "name": "smwgraphics-goemon-new-age-shutsudou",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43059,
-    "title": "Goemon: New Age Shutsudou! - 100 Demons' Castle",
-    "authors": [
-      "Anorakun"
-    ],
-    "tags": [
-      "castle",
-      "eastern"
-    ],
-    "description": "The background seen in a castle filled with youkais, from Goemon: New Age Shutsudou!. It loops perfectly horizontally and vertically, meaning you can make really big levels with this graphic.<br>\r\n<br>\r\nA good fit for castle levels. ",
-    "latest_version": "smwc-43059-1787609717",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43059,
-        "title": "Goemon: New Age Shutsudou! - 100 Demons' Castle",
-        "version": "smwc-43059-1787609717",
-        "upstream_time": 1787609717,
-        "download_url": "https://dl.smwcentral.net/43059/Goemon%20New%20Age%20Shutsudou%21%20-%20100%20Demons%27%20Castle.zip",
-        "filename": "Goemon New Age Shutsudou%21 - 100 Demons%27 Castle.zip",
-        "size": 6597,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
-    "name": "smwgraphics-goemon-new-age-shutsudou-black-impact-battle",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43036,
-    "title": "Goemon: New Age Shutsudou! - Black Impact Battle",
-    "authors": [
-      "Anorakun"
-    ],
-    "tags": [
-      "eastern",
-      "grassland"
-    ],
-    "description": "The distant grassland scenary seen during the Black Impact battle from Goemon: New Age Shutsudou! Unlike the original, I took some creative liberties and looped the background so it can be usable in SMW.  Uses the last few colors of palette row 6, meaning your blocks are safe!<br>\r\n<br>\r\nA good fit for grasslands or \"when you are near a castle\" level.",
-    "latest_version": "smwc-43036-1787766336",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43036,
-        "title": "Goemon: New Age Shutsudou! - Black Impact Battle",
-        "version": "smwc-43036-1787766336",
-        "upstream_time": 1787766336,
-        "download_url": "https://dl.smwcentral.net/43036/Goemon%20New%20Age%20Shutsudou%21%20-%20Black%20Impact%20Battle.zip",
-        "filename": "Goemon New Age Shutsudou%21 - Black Impact Battle.zip",
-        "size": 6031,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
-    "name": "smwgraphics-goemon-new-age-shutsudou-file-select",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43069,
-    "title": "Goemon: New Age Shutsudou! - File Select",
-    "authors": [
-      "Anorakun"
-    ],
-    "tags": [
-      "abstract",
-      "bonus"
-    ],
-    "description": "The simple background seen in the file select screen from Goemon: New Age Shutsudou!. It has a digital / futuristic vibe.<br>\r\n<br>\r\nA good fit bonus levels. ",
-    "latest_version": "smwc-43069-1787704246",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43069,
-        "title": "Goemon: New Age Shutsudou! - File Select",
-        "version": "smwc-43069-1787704246",
-        "upstream_time": 1787704246,
-        "download_url": "https://dl.smwcentral.net/43069/Goemon%20New%20Age%20Shutsudou%21%20-%20File%20Select.zip",
-        "filename": "Goemon New Age Shutsudou%21 - File Select.zip",
-        "size": 6716,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
-    "name": "smwgraphics-goemon-new-age-shutsudou-hide-impact-battle",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43027,
-    "title": "Goemon: New Age Shutsudou! - Hide Impact Battle",
-    "authors": [
-      "Anorakun"
-    ],
-    "tags": [
-      "city",
-      "eastern",
-      "mechanical"
-    ],
-    "description": "The gorgeous sunset seen during the Hide Impact battle from Goemon: New Age Shutsudou!. Compared to the original version, I added a loop to the background, so it can be easily used in SMW.<br>\r\n<br>\r\nA good fit for city or sunset levels. ",
-    "latest_version": "smwc-43027-1787765910",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43027,
-        "title": "Goemon: New Age Shutsudou! - Hide Impact Battle",
-        "version": "smwc-43027-1787765910",
-        "upstream_time": 1787765910,
-        "download_url": "https://dl.smwcentral.net/43027/Goemon%20New%20Age%20Shutsudou%21%20-%20Hide%20Impact%20Battle.zip",
-        "filename": "Goemon New Age Shutsudou%21 - Hide Impact Battle.zip",
-        "size": 5995,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
-    "name": "smwgraphics-goemon-new-age-shutsudou-ice-tower-boss-room",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43070,
-    "title": "Goemon: New Age Shutsudou! - Ice Tower (Boss Room)",
-    "authors": [
-      "Anorakun"
-    ],
-    "tags": [
-      "castle",
-      "ice"
-    ],
-    "description": "The background seen when you fight the boss of the Ice Tower, from Goemon: New Age Shutsudou!.  Despite looking quite detailed, this graphic only uses 12 colors and one EXGFX file.<br>\r\n<br>\r\nA good fit for ice castles.",
-    "latest_version": "smwc-43070-1787704239",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43070,
-        "title": "Goemon: New Age Shutsudou! - Ice Tower (Boss Room)",
-        "version": "smwc-43070-1787704239",
-        "upstream_time": 1787704239,
-        "download_url": "https://dl.smwcentral.net/43070/Goemon%20New%20Age%20Shutsudou%21%20-%20Ice%20Tower%20%28Boss%20Room%29.zip",
-        "filename": "Goemon New Age Shutsudou%21 - Ice Tower (Boss Room).zip",
-        "size": 4521,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
     "name": "smwgraphics-gradius-iii-snes-font",
     "aliases": [],
     "section": "smwgraphics",
@@ -718,37 +592,6 @@
         "download_url": "https://dl.smwcentral.net/43103/Vocaloid%20-%20Hatsune%20Miku.zip",
         "filename": "Vocaloid - Hatsune Miku.zip",
         "size": 24797,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
-    "name": "smwgraphics-jumper-vt369-grassland",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43076,
-    "title": "Jumper (VT369) - Grassland",
-    "authors": [
-      "playagmes169"
-    ],
-    "tags": [
-      "grassland",
-      "ruins"
-    ],
-    "description": "The FG from Jumper, a bootleg reskin of Super Mario Bros. on the NES, made on the VT369. I had to compress the palettes into one, plus, I've added many tiles to make this tileset feel more \"complete\", basically turning this trash into something better, right?",
-    "latest_version": "smwc-43076-1787870872",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43076,
-        "title": "Jumper (VT369) - Grassland",
-        "version": "smwc-43076-1787870872",
-        "upstream_time": 1787870872,
-        "download_url": "https://dl.smwcentral.net/43076/jumpervt369grassland.zip",
-        "filename": "jumpervt369grassland.zip",
-        "size": 5073,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"
@@ -913,31 +756,29 @@
     ]
   },
   {
-    "name": "smwgraphics-mario-circuit",
+    "name": "smwgraphics-mario-and-luigi-as-mafia-gangsters",
     "aliases": [],
     "section": "smwgraphics",
-    "upstream_id": 43060,
-    "title": "Mario Circuit",
+    "upstream_id": 44090,
+    "title": "Mario and Luigi as Mafia Gangsters",
     "authors": [
-      "Dispace"
+      "Ziz"
     ],
     "tags": [
-      "city",
-      "mechanical",
-      "night"
+      "male"
     ],
-    "description": "This is C3 Summer 2026 re-published graphics set: \"Mario Circuit\" inspired, could fit on racetrack, racing, or challenge levels<br>\r\nBG variants:<br>\r\n-Fence<br>\r\n-with Garages<br>\r\n-Full \"Stadium\"<br>\r\nFG variant:<br>\r\n-Normal<br>\r\n-Swapped Red & Blue (see \"...swap.pal\" variants)<br>\r\nTime of Day Palette:<br>\r\n-Daytime (with Japan Spring, and Christmas variants)<br>\r\n-Autumn Sunset (swapped yellow & green, evening sky shading)<br>\r\n-Nighttime (only with Halloween variant)",
-    "latest_version": "smwc-43060-1787612931",
+    "description": "MAMA MIA! Just Mario and Luigi tanking a trip to their roots and dressed like true italian-american gangsters.",
+    "latest_version": "smwc-44090-1798056169",
     "install_kind": "asset_only",
     "versions": [
       {
-        "upstream_id": 43060,
-        "title": "Mario Circuit",
-        "version": "smwc-43060-1787612931",
-        "upstream_time": 1787612931,
-        "download_url": "https://dl.smwcentral.net/43060/SMWGFXmarioscircuit.zip",
-        "filename": "SMWGFXmarioscircuit.zip",
-        "size": 34013,
+        "upstream_id": 44090,
+        "title": "Mario and Luigi as Mafia Gangsters",
+        "version": "smwc-44090-1798056169",
+        "upstream_time": 1798056169,
+        "download_url": "https://dl.smwcentral.net/44090/Mafia-Gangster.zip",
+        "filename": "Mafia-Gangster.zip",
+        "size": 20855,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"
@@ -977,37 +818,6 @@
     ]
   },
   {
-    "name": "smwgraphics-mushrooms",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43074,
-    "title": "Mushrooms 2026",
-    "authors": [
-      "Broozer"
-    ],
-    "tags": [
-      "grassland",
-      "mushroom"
-    ],
-    "description": "A background with large mushroom platforms which would go well especially in grassland levels. It is a revamped version of <a href=\"https://www.smwcentral.net/?p=section&a=details&id=30494\" rel=\"noopener\">this submission</a>, 18 years forward, with a glossy, more refined art style, higher tile usage, three different variations and featuring both a Layer 2 and a Layer 3 part. Since the latter takes up the entire screen, if you intend to use it it is expected that you either replace the Layer 3 status bar with a sprite alternative (e.g. <a href=\"https://www.smwcentral.net/?p=section&a=details&id=12383\" rel=\"noopener\">1</a>, <a href=\"https://www.smwcentral.net/?p=section&a=details&id=24026\" rel=\"noopener\">2</a>, <a href=\"https://www.smwcentral.net/?p=section&a=details&id=28578\" rel=\"noopener\">3</a>) or disable it entirely (<a href=\"https://www.smwcentral.net/?p=section&a=details&id=40144\" rel=\"noopener\">1</a>, <a href=\"https://www.smwcentral.net/?p=section&a=details&id=28449\" rel=\"noopener\">2</a>).<br>\r\n<br>\r\nCredit is optional, but appreciated.",
-    "latest_version": "smwc-43074-1787871298",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43074,
-        "title": "Mushrooms 2026",
-        "version": "smwc-43074-1787871298",
-        "upstream_time": 1787871298,
-        "download_url": "https://dl.smwcentral.net/43074/bg-mushrooms---2026.zip",
-        "filename": "bg-mushrooms---2026.zip",
-        "size": 11487,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
     "name": "smwgraphics-papyrus",
     "aliases": [],
     "section": "smwgraphics",
@@ -1031,6 +841,68 @@
         "download_url": "https://dl.smwcentral.net/43981/Papyrus.zip",
         "filename": "Papyrus.zip",
         "size": 1134,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
+    "name": "smwgraphics-peachette",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 43565,
+    "title": "Peachette",
+    "authors": [
+      "Madhatter64"
+    ],
+    "tags": [
+      "npc"
+    ],
+    "description": "This GFX is technically ripped, but I made some minor alterations in the rip to make it more prettier! Also sry for the unrelated pic next to Peachette, I lwky couldn't get another pic that fits the 800x limitations.<br>\r\n<br>\r\nAlso you would have to tweak the extention bytes to have a 32x32 canvas for the NPC sprite and along with custom interactions in the<br>\r\n<a href=\"https://www.smwcentral.net/?p=section&a=details&id=42144\" rel=\"noopener\"> NPC sprites.</a><br>\r\n<br>\r\nThis was for a request from Bandicoot! No not the fox, the SMW ROM Hacker.<br>\r\nIt was fun creating it!<br>\r\n<a href=\"https://smwc.me/1672636\" rel=\"noopener\">Link to the request and the original sprite that I was requested to rip.<br>\r\n</a>",
+    "latest_version": "smwc-43565-1798055223",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 43565,
+        "title": "Peachette",
+        "version": "smwc-43565-1798055223",
+        "upstream_time": 1798055223,
+        "download_url": "https://dl.smwcentral.net/43565/PeachetteNPC_GFX.zip",
+        "filename": "PeachetteNPC_GFX.zip",
+        "size": 3398,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
+    "name": "smwgraphics-redrawn-styled-neo-piranha-plant-boss-parachute-muncher",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 43244,
+    "title": "Redrawn Styled Neo Piranha Plant Boss & Parachute Muncher",
+    "authors": [
+      "Moltz"
+    ],
+    "tags": [
+      "muncher",
+      "neo piranha plant",
+      "redrawn"
+    ],
+    "description": "Redrawn-styled graphics for <a href=\"https://smwc.me/s/43239\" rel=\"noopener\">Koopster's Neo Piranha Plant Boss + Parachute Muncher custom sprites</a> respectively.<br>\r\n<br>\r\nVariations are included depending on what palette you want the Neo Piranha Plant's head to use, as well what kind of fire projectile graphics are used when it attacks. As for the graphics used by the giant pipes seen in the previews, <a href=\"https://smwc.me/s/36608\" rel=\"noopener\">those can be found here.</a><br>\r\n<br>\r\nCredit's not required but heavily appreciated.",
+    "latest_version": "smwc-43244-1798052754",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 43244,
+        "title": "Redrawn Styled Neo Piranha Plant Boss & Parachute Muncher",
+        "version": "smwc-43244-1798052754",
+        "upstream_time": 1798052754,
+        "download_url": "https://dl.smwcentral.net/43244/Redrawn%20Neo%20Piranha%20Plant%20Boss%20%26%20Parachute%20Muncher.zip.zip",
+        "filename": "Redrawn Neo Piranha Plant Boss %26 Parachute Muncher.zip.zip",
+        "size": 11098,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"
@@ -1314,6 +1186,72 @@
     ]
   },
   {
+    "name": "smwgraphics-super-mario-world-pre-release-styled-bob-ombs",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 44269,
+    "title": "Super Mario World (Pre-release) Styled Bob-Ombs",
+    "authors": [
+      "wuffalo"
+    ],
+    "tags": [
+      "beta",
+      "bob-omb",
+      "para-bomb",
+      "patch needed"
+    ],
+    "description": "The vanilla Bob-Omb and Para-Bomb, edited to share the reflection on the <a href=\"https://tcrf.net/File:SMW_v-ram-yama_ChainChomp.png\" rel=\"noopener nofollow\">pre-release Chain Chomp</a>, and additional shading on Bob-Ombs in the Super Mario Maker series. Included also is the slightly larger variant from Super Mario Bros. 3, now with a more detailed wind-up key.<br>\r\n<br>\r\nYou will need to remap the Para-Bomb's and Bob-Omb in a bubble's palettes by using <a href=\"https://www.smwcentral.net/?p=section&a=details&id=14987\" rel=\"noopener\">STEAR</a> or <a href=\"https://www.smwcentral.net/?p=section&a=details&id=4585\" rel=\"noopener\">Tweaker.</a><br>\r\n<br>\r\nPlease give credit if used.",
+    "latest_version": "smwc-44269-1798173861",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 44269,
+        "title": "Super Mario World (Pre-release) Styled Bob-Ombs",
+        "version": "smwc-44269-1798173861",
+        "upstream_time": 1798173861,
+        "download_url": "https://dl.smwcentral.net/44269/bobombs.zip",
+        "filename": "bobombs.zip",
+        "size": 4173,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
+    "name": "smwgraphics-super-mario-world-pre-release-styled-goomba",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 44270,
+    "title": "Super Mario World (Pre-release) Styled Goomba",
+    "authors": [
+      "wuffalo"
+    ],
+    "tags": [
+      "beta",
+      "goomba",
+      "paragoomba",
+      "patch needed"
+    ],
+    "description": "Goomba, Para-Goomba and Flying Goomba, based on the <a href=\"https://tcrf.net/File:SMW_v-ram-night.CGX_Goomba.png\" rel=\"noopener nofollow\">pre-release front-facing version</a>, but now sideways.<br>\r\n<br>\r\nApply this <a href=\"https://www.smwcentral.net/?p=tweaks&a=details&id=246\" rel=\"noopener\">tweak</a> to use tile $C7 as the squish sprite.<br>\r\n<br>\r\nPlease give credit if used.",
+    "latest_version": "smwc-44270-1798173909",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 44270,
+        "title": "Super Mario World (Pre-release) Styled Goomba",
+        "version": "smwc-44270-1798173909",
+        "upstream_time": 1798173909,
+        "download_url": "https://dl.smwcentral.net/44270/goomba.zip",
+        "filename": "goomba.zip",
+        "size": 6769,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
     "name": "smwgraphics-super-mario-world-redrawn-s-world-map-graphics-pack",
     "aliases": [],
     "section": "smwgraphics",
@@ -1339,6 +1277,36 @@
         "download_url": "https://dl.smwcentral.net/43237/Redrawn%20Overworld%20Pack.zip",
         "filename": "Redrawn Overworld Pack.zip",
         "size": 114259,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
+    "name": "smwgraphics-super-mario-world-styled-desktop-icons",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 44087,
+    "title": "Super Mario World Styled Desktop Icons",
+    "authors": [
+      "Hooded Edge"
+    ],
+    "tags": [
+      "block"
+    ],
+    "description": "Was bored, so I made some custom blocks for use. They (mostly) use all the vanilla color slots available for tiles. As of now, they all act like Block 124 (aka the regular coin block), but you can customize it however you see fit in LM.<br>\r\n<br>\r\nOriginally, these were made as personal desktop icons, but I decided it's about time to finally port these into SMW. I'll probs make more down the road.<br>\r\n<br>\r\nBlocks included:<br>\r\nㅤ- Mozilla Firefox<br>\r\nㅤ- Fortnite<br>\r\nㅤ- Mega Man X<br>\r\nㅤ- Steam<br>\r\nㅤ- Unity<br>\r\nㅤ- Crunchyroll<br>\r\nㅤ- Netflix (old)<br>\r\nㅤ- Facebook<br>\r\nㅤ- Google Keep (modern)<br>\r\nㅤ- Google Keep (old)<br>\r\nㅤ- Opera (Browser)<br>\r\nㅤ- Reddit<br>\r\nㅤ- Twitter<br>\r\nㅤ- X<br>\r\nㅤ- YouTube<br>\r\nㅤ- Spotify<br>\r\nㅤ- Opera GX<br>\r\nㅤ- Logitech G Hub<br>\r\nㅤ- Instagram<br>\r\nㅤ- To-Do<br>\r\nㅤ- Media Buttons<br>\r\nㅤ- Folder",
+    "latest_version": "smwc-44087-1798056420",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 44087,
+        "title": "Super Mario World Styled Desktop Icons",
+        "version": "smwc-44087-1798056420",
+        "upstream_time": 1798056420,
+        "download_url": "https://dl.smwcentral.net/44087/SMW_Custom_Blocks.zip",
+        "filename": "SMW_Custom_Blocks.zip",
+        "size": 4028,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"
@@ -1559,6 +1527,36 @@
         "download_url": "https://dl.smwcentral.net/43974/wyes-font-3.zip",
         "filename": "wyes-font-3.zip",
         "size": 1014,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
+    "name": "smwgraphics-xequemater-s-cursive-font",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 44001,
+    "title": "XequeMater´s Cursive Font",
+    "authors": [
+      "Xeque.Mater"
+    ],
+    "tags": [
+      "script"
+    ],
+    "description": "An adaptation of my real-life handwriting for the 7th day challenge of <a href=\"https://www.smwcentral.net/?p=viewthread&t=133700\" rel=\"noopener\">SMW Central's Advent 2026</a>.<br>\r\nIt´s cursive.",
+    "latest_version": "smwc-44001-1798054152",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 44001,
+        "title": "XequeMater´s Cursive Font",
+        "version": "smwc-44001-1798054152",
+        "upstream_time": 1798054152,
+        "download_url": "https://dl.smwcentral.net/44001/SMWCA26_D7%20-%20XMsCursiveFont.zip",
+        "filename": "SMWCA26_D7 - XMsCursiveFont.zip",
+        "size": 1196,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"

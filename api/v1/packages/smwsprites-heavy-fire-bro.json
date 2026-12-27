@@ -1,0 +1,38 @@
+{
+  "name": "smwsprites-heavy-fire-bro",
+  "aliases": [],
+  "section": "smwsprites",
+  "upstream_id": 43241,
+  "title": "Heavy Fire Bro",
+  "authors": [
+    "Koopster",
+    "Sonikku"
+  ],
+  "tags": [
+    "bros",
+    "enemy",
+    "fire",
+    "fireball",
+    "lorom",
+    "sa-1"
+  ],
+  "description": "A Heavy Fire Bro from Super Mario Maker 2. It acts as a Sledge Bro from Super Mario Bros. 3, but throws large fireballs instead of hammers.",
+  "latest_version": "V1.0.1",
+  "install_kind": "pixi_sprite",
+  "versions": [
+    {
+      "upstream_id": 43241,
+      "title": "Heavy Fire Bro",
+      "version": "V1.0.1",
+      "upstream_time": 1797954566,
+      "download_url": "https://dl.smwcentral.net/43241/HeavyFireBro.zip",
+      "filename": "HeavyFireBro.zip",
+      "size": 9611,
+      "sha256": null,
+      "dependencies": [
+        "pixi"
+      ],
+      "install_kind": "pixi_sprite"
+    }
+  ]
+}

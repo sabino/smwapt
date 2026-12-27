@@ -1,0 +1,37 @@
+{
+  "name": "smwsprites-smb3-chain-chomp",
+  "aliases": [],
+  "section": "smwsprites",
+  "upstream_id": 44211,
+  "title": "SMB3 Chain Chomp",
+  "authors": [
+    "DrAnas"
+  ],
+  "tags": [
+    "chain chomp",
+    "chomp",
+    "enemy",
+    "lorom",
+    "sa-1",
+    "smb3"
+  ],
+  "description": "Unlike the version in the Japanese sprite pack, this chain chomp has a real chain movement, like the one in SMB3.<br>\r\n<br>\r\nThis time, way more accurate to the source game than before and <b>fully compatible</b> with wigglers!",
+  "latest_version": "v1.0",
+  "install_kind": "pixi_sprite",
+  "versions": [
+    {
+      "upstream_id": 44211,
+      "title": "SMB3 Chain Chomp",
+      "version": "v1.0",
+      "upstream_time": 1797917631,
+      "download_url": "https://dl.smwcentral.net/44211/smb3_chain_chomp.zip",
+      "filename": "smb3_chain_chomp.zip",
+      "size": 16727,
+      "sha256": null,
+      "dependencies": [
+        "pixi"
+      ],
+      "install_kind": "pixi_sprite"
+    }
+  ]
+}

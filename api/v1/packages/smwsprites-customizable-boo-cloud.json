@@ -1,0 +1,34 @@
+{
+  "name": "smwsprites-customizable-boo-cloud",
+  "aliases": [],
+  "section": "smwsprites",
+  "upstream_id": 43466,
+  "title": "Customizable Boo Cloud",
+  "authors": [
+    "Koopster"
+  ],
+  "tags": [
+    "boo",
+    "lorom",
+    "sa-1"
+  ],
+  "description": "An improved version of the reappearing ghosts. It places the boo buddies randomly instead of using two set patterns, no longer stops interacting when wrapping to the next screen, no longer keeps fading in and out while the game is paused and features controllable density and intervals. Sprite D2 can be used to turn them off like the vanilla sprite.<br>\r\n<br>\r\nMake sure to insert the custom_cloud_boo.asm cluster sprite and to write its number in the !custom_cloud_boo_num define of the normal sprite for this to work correctly.",
+  "latest_version": "smwc-43466-1797967601",
+  "install_kind": "pixi_sprite",
+  "versions": [
+    {
+      "upstream_id": 43466,
+      "title": "Customizable Boo Cloud",
+      "version": "smwc-43466-1797967601",
+      "upstream_time": 1797967601,
+      "download_url": "https://dl.smwcentral.net/43466/customizable_boo_cloud.zip",
+      "filename": "customizable_boo_cloud.zip",
+      "size": 5666,
+      "sha256": null,
+      "dependencies": [
+        "pixi"
+      ],
+      "install_kind": "pixi_sprite"
+    }
+  ]
+}

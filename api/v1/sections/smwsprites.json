@@ -16,7 +16,7 @@
       "sa-1",
       "volcano lotus"
     ],
-    "description": "A volcano lotus that flies in the same pattern as platform for hammer brother, and spits hammers.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Daizo Dee Von\"><span title=\"Helper\" class=\"icon icon-helper\"></span><a href=\"/?p=profile&amp;id=11520\" style=\"color: #219431;\" title=\"SMW Custom Boss: Daizoken\" class=\"un\" rel=\"noopener\">Daizo Dee Von</a></span> during Winter C3 2023.",
+    "description": "A volcano lotus that flies in the same pattern as platform for hammer brother, and spits hammers.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Daizo Dee Von\"><span title=\"Helper\" class=\"icon icon-helper\"></span><a href=\"/?p=profile&amp;id=11520\" style=\"color: #339933;\" title=\"SMW Custom Boss: Daizoken\" class=\"un\" rel=\"noopener\">Daizo Dee Von</a></span> during Winter C3 2023.",
     "latest_version": "V1.0.1",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -28,40 +28,6 @@
         "download_url": "https://dl.smwcentral.net/42753/AmazingFlyinHammerLotusV1.0.1.zip",
         "filename": "AmazingFlyinHammerLotusV1.0.1.zip",
         "size": 4995,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
-    "name": "smwsprites-background-fireworks",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42057,
-    "title": "Background Fireworks",
-    "authors": [
-      "Koopster"
-    ],
-    "tags": [
-      "lorom",
-      "pacifist",
-      "sa-1"
-    ],
-    "description": "A version of the fireworks seen in the credits that can be used as vanity in a regular level. They won't make the player invisible and will spawn behind the foreground. You can disable the sound effects and either disable or customise the background color flashing in the .asm file.<br>\r\n<br>\r\nDespite being a normal sprite, this works like a generator by spawning fireworks regularly. If the extra bit is set, this acts as a fireworks disabler instead. Place either version at the <b>very start</b> of the level to ensure it takes a low sprite slot, or it may cause other sprites to become invisible! Certain cluster sprites, such as Sumo Brother flames and Boo ceilings, are prone to having issues with this, so avoid them. Other than that, this should be (mostly) safe to use.<br>\r\n<br>\r\nIf not using SA-1, <a href=\"https://smwc.me/s/40702\" rel=\"noopener\">No More Sprite Tile Limits</a> is an absolute requirement.",
-    "latest_version": "smwc-42057-1783430550",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42057,
-        "title": "Background Fireworks",
-        "version": "smwc-42057-1783430550",
-        "upstream_time": 1783430550,
-        "download_url": "https://dl.smwcentral.net/42057/fireworks.zip",
-        "filename": "fireworks.zip",
-        "size": 10221,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -109,47 +75,6 @@
     ]
   },
   {
-    "name": "smwsprites-better-creating-eating-block-snakes",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42209,
-    "title": "Better Creating/Eating Block Snakes",
-    "authors": [
-      "leod"
-    ],
-    "tags": [
-      "block",
-      "block snake",
-      "block snakes",
-      "creating",
-      "eating",
-      "lorom",
-      "pacifist",
-      "sa-1",
-      "snake",
-      "snakes"
-    ],
-    "description": "This submission includes two sprites:<br>\r\n<ul><li>The improved Creating/Eating Block Snakes themselves</li>\n<li>A custom \"shooter\", that spawns pairs of the main sprite</li></ul><br>\r\nBoth sprites are highly customizable and the paths are entirely determined by blocks you put in the level using Lunar Magic.<br>\r\nFor this reason, this sprite includes a .map16 file with one row of blocks the sprite can interact with, namely:<br>\r\n<ul><li>turning left/right</li>\n<li>turning either direction depending on the ON/OFF switch</li>\n<li>changing speeds</li>\n<li>terminating the snake</li></ul><br>\r\nThere's also a .dsc file that displays a description for the blocks in Lunar Magic, so you don't have to constantly reference the sprite's asm file to see what block does what.<br>\r\n<br>\r\nInfo on how to properly insert the blocks and the .dsc, along with lots of customization options, are in bettersnakes.asm.",
-    "latest_version": "v1.2.1",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42209,
-        "title": "Better Creating/Eating Block Snakes",
-        "version": "v1.2.1",
-        "upstream_time": 1777991202,
-        "download_url": "https://dl.smwcentral.net/42209/bettersnake_v1.2.1.zip",
-        "filename": "bettersnake_v1.2.1.zip",
-        "size": 10958,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
     "name": "smwsprites-bird",
     "aliases": [],
     "section": "smwsprites",
@@ -175,6 +100,43 @@
         "download_url": "https://dl.smwcentral.net/42802/OW%20Bird.zip",
         "filename": "OW Bird.zip",
         "size": 1726,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-bouncing-paragaloomba-smw-paragoomba",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43869,
+    "title": "Bouncing Paragaloomba (SMW Paragoomba)",
+    "authors": [
+      "RussianMan"
+    ],
+    "tags": [
+      "bouncing",
+      "enemy",
+      "galoomba",
+      "goomba",
+      "lorom",
+      "sa-1"
+    ],
+    "description": "This is a disassembly of sprite 10 in SMW, Bouncing Paragaloomba (SMW Paragoomba).",
+    "latest_version": "smwc-43869-1798037527",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43869,
+        "title": "Bouncing Paragaloomba (SMW Paragoomba)",
+        "version": "smwc-43869-1798037527",
+        "upstream_time": 1798037527,
+        "download_url": "https://dl.smwcentral.net/43869/BouncingParagaloombaDisassembly.zip",
+        "filename": "BouncingParagaloombaDisassembly.zip",
+        "size": 5363,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -234,7 +196,7 @@
       "lorom",
       "sa-1"
     ],
-    "description": "This is a recreation of the famous Homing Bullet Bill seen in many hacks. Affectionately dubbed the \"Brutal Bill\", as it is based on a sprite made by <span class=\"un-outer\" title=\"carol\"><a href=\"/?p=profile&amp;id=685\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">carol</a></span> and debuted in Brutal Mario.<br>\r\n<br>\r\nThis was made partially because <span class=\"un-outer\" title=\"carol\"><a href=\"/?p=profile&amp;id=685\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">carol</a></span>'s was never released with his explicit permission, and is considered a leaked resource. It uses none of <span class=\"un-outer\" title=\"carol\"><a href=\"/?p=profile&amp;id=685\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">carol</a></span>'s code, so it's not 1:1, but it is close enough that most people will never notice.<br>\r\n<br>\r\nThis sprite was also posted to <a href=\"https://www.patreon.com/posts/160317962\" rel=\"noopener nofollow\">my Patreon</a>. Should anything happen to this submission, it can be found there as well.",
+    "description": "This is a recreation of the famous Homing Bullet Bill seen in many hacks. Affectionately dubbed the \"Brutal Bill\", as it is based on a sprite made by <span class=\"un-outer\" title=\"carol\"><a href=\"/?p=profile&amp;id=685\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">carol</a></span> and debuted in Brutal Mario.<br>\r\n<br>\r\nThis was made partially because <span class=\"un-outer\" title=\"carol\"><a href=\"/?p=profile&amp;id=685\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">carol</a></span>'s was never released with his explicit permission, and is considered a leaked resource. It uses none of <span class=\"un-outer\" title=\"carol\"><a href=\"/?p=profile&amp;id=685\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">carol</a></span>'s code, so it's not 1:1, but it is close enough that most people will never notice.<br>\r\n<br>\r\nThis sprite was also posted to <a href=\"https://www.patreon.com/posts/160317962\" rel=\"noopener nofollow\">my Patreon</a>. Should anything happen to this submission, it can be found there as well.",
     "latest_version": "1.1",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -363,43 +325,6 @@
     ]
   },
   {
-    "name": "smwsprites-chasing-hidden-rex",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42452,
-    "title": "Chasing & Hidden Rex",
-    "authors": [
-      "RussianMan"
-    ],
-    "tags": [
-      "chase",
-      "enemy",
-      "invincible",
-      "lorom",
-      "rex",
-      "sa-1"
-    ],
-    "description": "This is a Rex that chases you, like Disco Shell. In fact, it can be set to flash and become invulnerable to stomps.<br>\r\nIt can also be set to remain \"hidden\" untill player comes close.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Roberto zampari\"><a href=\"/?p=profile&amp;id=1508\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Roberto zampari</a></span>, <span class=\"un-outer\" title=\"zacmario\"><a href=\"/?p=profile&amp;id=25159\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">zacmario</a></span> and <span class=\"un-outer\" title=\"Ganbare-Lucifer\"><a href=\"/?p=profile&amp;id=21984\" style=\"color: #219431;\" title=\"Ganbare-Greenmas\" class=\"un\" rel=\"noopener\">Ganbare-Lucifer</a></span>.",
-    "latest_version": "1.2.1",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42452,
-        "title": "Chasing & Hidden Rex",
-        "version": "1.2.1",
-        "upstream_time": 1780252358,
-        "download_url": "https://dl.smwcentral.net/42452/ChasinRex.zip",
-        "filename": "ChasinRex.zip",
-        "size": 9306,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
     "name": "smwsprites-coin-game-cloud-s-coin",
     "aliases": [],
     "section": "smwsprites",
@@ -470,42 +395,6 @@
     ]
   },
   {
-    "name": "smwsprites-custom-smw-like-iggy-boss",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42637,
-    "title": "Custom SMW-Like Iggy Boss",
-    "authors": [
-      "Major Flare"
-    ],
-    "tags": [
-      "boss",
-      "enemy",
-      "iggy",
-      "lorom",
-      "sa-1"
-    ],
-    "description": "Video: <a href=\"https://www.youtube.com/watch?v=scEE-jSWcC0\" rel=\"noopener nofollow\">LINK</a><br>\r\n<br>\r\nThis is a custom Iggy Boss I coded for Mario's Enigmatic Tales. A rather simple boss that can be used in earlier worlds.<br>\r\n<br>\r\nSpecial thanks to <span class=\"un-outer\" title=\"Sonikku\"><span title=\"Sonikku donated $5.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=1291\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Sonikku</a></span> for the graphics (ripped from MFGG). Credit is always a plus for the code.",
-    "latest_version": "smwc-42637-1783173142",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42637,
-        "title": "Custom SMW-Like Iggy Boss",
-        "version": "smwc-42637-1783173142",
-        "upstream_time": 1783173142,
-        "download_url": "https://dl.smwcentral.net/42637/SMW%20Custom%20Iggy%20Boss.zip",
-        "filename": "SMW Custom Iggy Boss.zip",
-        "size": 10074,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
     "name": "smwsprites-custom-water-bubble",
     "aliases": [],
     "section": "smwsprites",
@@ -543,34 +432,31 @@
     ]
   },
   {
-    "name": "smwsprites-customizable-lemmy-wendy",
+    "name": "smwsprites-customizable-boo-cloud",
     "aliases": [],
     "section": "smwsprites",
-    "upstream_id": 42636,
-    "title": "Customizable Lemmy/Wendy",
+    "upstream_id": 43466,
+    "title": "Customizable Boo Cloud",
     "authors": [
-      "Fernap"
+      "Koopster"
     ],
     "tags": [
-      "boss",
-      "koopaling",
-      "lemmy",
+      "boo",
       "lorom",
-      "sa-1",
-      "wendy"
+      "sa-1"
     ],
-    "description": "A customizable Lemmy/Wendy boss based on the disassembly by <span class=\"un-outer\" title=\"yoshicookiezeus\"><a href=\"/?p=profile&amp;id=3805\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">yoshicookiezeus</a></span>. Features include:<br>\r\n<br>\r\n- Set the number of hits to kill the boss<br>\r\n- Very flexible method of giving spawn positions and patterns for the boss and their dummies (can be used in levels larger than one screen)<br>\r\n- Support for autoscroll fights, including manual tweaking of cycle timings<br>\r\n- Upside down spawns<br>\r\n- Flexible interaction behavior between the boss/dummies and Mario/carriable sprites/fireballs<br>\r\n- Support for custom graphics<br>\r\n- And more (see the readme and config file for a full list)",
-    "latest_version": "1.1",
+    "description": "An improved version of the reappearing ghosts. It places the boo buddies randomly instead of using two set patterns, no longer stops interacting when wrapping to the next screen, no longer keeps fading in and out while the game is paused and features controllable density and intervals. Sprite D2 can be used to turn them off like the vanilla sprite.<br>\r\n<br>\r\nMake sure to insert the custom_cloud_boo.asm cluster sprite and to write its number in the !custom_cloud_boo_num define of the normal sprite for this to work correctly.",
+    "latest_version": "smwc-43466-1797967601",
     "install_kind": "pixi_sprite",
     "versions": [
       {
-        "upstream_id": 42636,
-        "title": "Customizable Lemmy/Wendy",
-        "version": "1.1",
-        "upstream_time": 1783172277,
-        "download_url": "https://dl.smwcentral.net/42636/CustomLemmyWendy1.1.zip",
-        "filename": "CustomLemmyWendy1.1.zip",
-        "size": 23135,
+        "upstream_id": 43466,
+        "title": "Customizable Boo Cloud",
+        "version": "smwc-43466-1797967601",
+        "upstream_time": 1797967601,
+        "download_url": "https://dl.smwcentral.net/43466/customizable_boo_cloud.zip",
+        "filename": "customizable_boo_cloud.zip",
+        "size": 5666,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -605,77 +491,6 @@
         "download_url": "https://dl.smwcentral.net/43168/disappearing_rock_platform.zip",
         "filename": "disappearing_rock_platform.zip",
         "size": 2411,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
-    "name": "smwsprites-electricity",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42369,
-    "title": "Electricity",
-    "authors": [
-      "mikeyk"
-    ],
-    "tags": [
-      "electricity",
-      "enemy",
-      "lorom",
-      "sa-1"
-    ],
-    "description": "\"Electricity\" sprite by <span class=\"un-outer\" title=\"mikeyk\"><a href=\"/?p=profile&amp;id=155\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">mikeyk</a></span> converted to PIXI, I've also included the spark GFX from SMB2.",
-    "latest_version": "smwc-42369-1778887684",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42369,
-        "title": "Electricity",
-        "version": "smwc-42369-1778887684",
-        "upstream_time": 1778887684,
-        "download_url": "https://dl.smwcentral.net/42369/electricity.zip",
-        "filename": "electricity.zip",
-        "size": 5105,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
-    "name": "smwsprites-explosive-dry-bones",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42639,
-    "title": "Explosive Dry Bones",
-    "authors": [
-      "TheXander"
-    ],
-    "tags": [
-      "dry bones",
-      "explosion",
-      "extended",
-      "lorom",
-      "sa-1"
-    ],
-    "description": "Explosive Dry Bones:<br>\r\n<br>\r\nDescription: This are a variant version of the Dry Bones, that acts like the SMW ones, but when the player stomp him and he are showing the crumble animation, he will start flashing and explode.<br>\r\n<br>\r\nFeatures:<br>\r\nPIXI Support/Compatibility.<br>\r\nSA-1 Support/Compatibility.<br>\r\nJSON Support.<br>\r\nA documentation (Readme) file.<br>\r\nAllow customize the sprite easily with a bunch of defines!<br>\r\n<br>\r\nMore details are in the included \"Readme\" file.<br>\r\n<br>\r\n<a href=\"https://www.smwcentral.net/?p=viewthread&t=126154&page=1&pid=1630493#p1630493\" rel=\"noopener\">Requested</a> by <span class=\"un-outer\" title=\"Anorakun\"><span title=\"Staff Member\" class=\"icon icon-staff\"></span><a href=\"/?p=profile&amp;id=42525\" style=\"color: #fe1d02;\" class=\"un\" rel=\"noopener\">Anorakun</a></span>",
-    "latest_version": "V1.1",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42639,
-        "title": "Explosive Dry Bones",
-        "version": "V1.1",
-        "upstream_time": 1783174906,
-        "download_url": "https://dl.smwcentral.net/42639/Explosive%20Dry%20Bones%20V1.1.zip",
-        "filename": "Explosive Dry Bones V1.1.zip",
-        "size": 15207,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -753,45 +568,6 @@
         "download_url": "https://dl.smwcentral.net/42731/Fire_Magikoopa.zip",
         "filename": "Fire_Magikoopa.zip",
         "size": 3949,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
-    "name": "smwsprites-floor-button",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42073,
-    "title": "Floor Button",
-    "authors": [
-      "HammerBrother"
-    ],
-    "tags": [
-      "custom triggers",
-      "exanimation",
-      "lorom",
-      "on-off",
-      "p-switch",
-      "pacifist",
-      "sa-1",
-      "switch"
-    ],
-    "description": "A custom floor button switch sprite I made (flatter than a P-switch) that includes several features:<br>\r\n<ul><li>Flip on/off switch (including toggling and 1-way)</li>\n<li>Flip blue/silver P-switch (including toggling and 1-way)</li>\n<li>Flip Custom triggers (exanimation, toggle and 1-way)</li>\n<li>Flip switch palace flags (toggle and 1-way)</li>\n<li>Mario vs Donkey Kong colored switches (exanimation's manuel triggers)</li>\n<li>Emit signal that does something based on what block the signal travels into</li></ul><br>\r\n<br>\r\nBasically, this is the custom sprite version of my <a href=\"https://www.smwcentral.net/?p=section&a=details&id=4845\" rel=\"noopener\">16x8 block switch</a> I made long ago.",
-    "latest_version": "v1.5.2",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42073,
-        "title": "Floor Button",
-        "version": "v1.5.2",
-        "upstream_time": 1777572519,
-        "download_url": "https://dl.smwcentral.net/42073/FloorButton_v_1_5_2.zip",
-        "filename": "FloorButton_v_1_5_2.zip",
-        "size": 301783,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -970,6 +746,91 @@
         "download_url": "https://dl.smwcentral.net/43248/growing%20vine%20disassembly%20v1.3.zip",
         "filename": "growing vine disassembly v1.3.zip",
         "size": 4741,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-hammer-bro",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 42752,
+    "title": "Hammer Bro",
+    "authors": [
+      "DrAnas",
+      "Sonikku",
+      "Von Fahrenheit"
+    ],
+    "tags": [
+      "bros",
+      "brother",
+      "enemy",
+      "extended sprites",
+      "hammer",
+      "hammer bro",
+      "hammer bros",
+      "hammer brother",
+      "lorom",
+      "sa-1",
+      "smb 3",
+      "smb3",
+      "super mario bros 3",
+      "throw"
+    ],
+    "description": "A Hammer Bro from Super Mario Bros. 3. It walks back and forth and sometimes jumps high between blocks. It frequently throws hammers in Mario's direction.",
+    "latest_version": "v2.0",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 42752,
+        "title": "Hammer Bro",
+        "version": "v2.0",
+        "upstream_time": 1798067861,
+        "download_url": "https://dl.smwcentral.net/42752/smb3_hammer_bro_update.zip",
+        "filename": "smb3_hammer_bro_update.zip",
+        "size": 9647,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-heavy-fire-bro",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43241,
+    "title": "Heavy Fire Bro",
+    "authors": [
+      "Koopster",
+      "Sonikku"
+    ],
+    "tags": [
+      "bros",
+      "enemy",
+      "fire",
+      "fireball",
+      "lorom",
+      "sa-1"
+    ],
+    "description": "A Heavy Fire Bro from Super Mario Maker 2. It acts as a Sledge Bro from Super Mario Bros. 3, but throws large fireballs instead of hammers.",
+    "latest_version": "V1.0.1",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43241,
+        "title": "Heavy Fire Bro",
+        "version": "V1.0.1",
+        "upstream_time": 1797954566,
+        "download_url": "https://dl.smwcentral.net/43241/HeavyFireBro.zip",
+        "filename": "HeavyFireBro.zip",
+        "size": 9611,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -1198,6 +1059,42 @@
     ]
   },
   {
+    "name": "smwsprites-neo-piranha-plant-boss",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43239,
+    "title": "Neo Piranha Plant Boss",
+    "authors": [
+      "Koopster"
+    ],
+    "tags": [
+      "boss",
+      "lorom",
+      "muncher",
+      "piranha plant",
+      "sa-1"
+    ],
+    "description": "<a href=\"https://pk.muncher.se/resources/neo_piranha_plant.bps\" rel=\"noopener nofollow\">Try a playable demo!</a><br>\r\n<br>\r\nA piranha plant boss inspired by the old Giant Piranha Boss by <span class=\"un-outer\" title=\"dahnamics\"><a href=\"/?p=profile&amp;id=3879\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">dahnamics</a></span>. The boss behavior is divided in two phases:<br>\r\n<br>\r\n1) Stem phase: The plant comes out on a stem of variable height, performing a number of attacks before retreating. The attacks it can do are:<br>\r\n<br>\r\na) up shot fireballs: shooting up fireballs with gravity in a predictable pattern;<br>\r\nb) aimed fireballs: shooting fireballs directly at the player;<br>\r\nc) munchutes toss: tossing munchutes (parachute munchers) that stay on the ground for a while until eventually vanishing.<br>\r\n<br>\r\n2) Free phase: The plant is freed from its stem and starts jumping out of pipes to try to bite the player. Before jumping, it flickers between pipes at a variable speed and hides until it jumps out of the last pipe it flickered on. It repeats this process until flipping in mid-air and getting stuck on a pipe, at which point it can be stomped on by the player.<br>\r\n<br>\r\nIn the neo_piranha_plant_defines.asm file you can configure the number of hit points, how many attacks and which attacks are performed, various speeds, timers and more. Some settings are health dependent, so you can make the boss become harder as its health diminishes.<br>\r\n<br>\r\nThe enclosed graphics are adapted from <a href=\"https://mfgg.net/index.php?act=resdb&param=02&c=1&id=33580\" rel=\"noopener nofollow\">a spritesheet at Mario Fan Games Galaxy</a> by Squishy Rex. Give credit to them!<br>\r\n<br>\r\nAs a small bonus, setting the extra bit will let you place a munchute! Unlike in the battle, they will never expire if placed.",
+    "latest_version": "smwc-43239-1797979615",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43239,
+        "title": "Neo Piranha Plant Boss",
+        "version": "smwc-43239-1797979615",
+        "upstream_time": 1797979615,
+        "download_url": "https://dl.smwcentral.net/43239/neo_piranha_plant.zip",
+        "filename": "neo_piranha_plant.zip",
+        "size": 19762,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
     "name": "smwsprites-npcs",
     "aliases": [],
     "section": "smwsprites",
@@ -1229,42 +1126,6 @@
         "download_url": "https://dl.smwcentral.net/42144/NPCs_v4.5.zip",
         "filename": "NPCs_v4.5.zip",
         "size": 75467,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
-    "name": "smwsprites-optimized-banzai-bill",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42451,
-    "title": "Optimized Banzai Bill",
-    "authors": [
-      "imamelia"
-    ],
-    "tags": [
-      "banzai bill",
-      "bullet",
-      "disassembly",
-      "lorom",
-      "sa-1"
-    ],
-    "description": "This is an edited disassembly of sprite 9F in SMW, the Banzai Bill. I also made it able to go either direction if the extra bit is set (the original one doesn't show up at all when the player comes from the other direction).  This sprite draws 16 tiles, so it requires the No Sprite Tile Limits patch; even sprite memory setting 04, which was used with the original Banzai Bill, doesn't seem to work.",
-    "latest_version": "1.13",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42451,
-        "title": "Optimized Banzai Bill",
-        "version": "1.13",
-        "upstream_time": 1780115761,
-        "download_url": "https://dl.smwcentral.net/42451/Banzai%20Bill.zip",
-        "filename": "Banzai Bill.zip",
-        "size": 3180,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -1386,78 +1247,6 @@
     ]
   },
   {
-    "name": "smwsprites-para-spiny-flies-in-an-ellipse-pattern",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42179,
-    "title": "Para-spiny, Flies in an Ellipse Pattern",
-    "authors": [
-      "Arinsu",
-      "Koopster"
-    ],
-    "tags": [
-      "enemy",
-      "flying",
-      "lorom",
-      "sa-1",
-      "spiny"
-    ],
-    "description": "A winged Spiny which flies in an elliptic range (can also be circular), controlled by the extra bytes.<br>\r\n<br>\r\nDedicated to <span class=\"un-outer\" title=\"Koopster\"><span title=\"Koopster donated $5.00.\" class=\"icon icon-donor\"></span><span title=\"Staff Member\" class=\"icon icon-staff\"></span><a href=\"/?p=profile&amp;id=17663\" style=\"color: #95fd61;\" class=\"un\" rel=\"noopener\">Koopster</a></span> who made the graphics routine (and the original Para-spiny).",
-    "latest_version": "V1.0.1",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42179,
-        "title": "Para-spiny, Flies in an Ellipse Pattern",
-        "version": "V1.0.1",
-        "upstream_time": 1777647176,
-        "download_url": "https://dl.smwcentral.net/42179/Elliptic%20Para-Spiny.zip",
-        "filename": "Elliptic Para-Spiny.zip",
-        "size": 3141,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
-    "name": "smwsprites-parachute-thwomp",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42640,
-    "title": "Parachute Thwomp",
-    "authors": [
-      "Von Fahrenheit"
-    ],
-    "tags": [
-      "enemy",
-      "lorom",
-      "sa-1",
-      "thwomp"
-    ],
-    "description": "Exactly what it says on the tin. It's a Thwomp with a tiny parachute.<br>\r\n<br>\r\nRequested for the Strongest Sprite Workshop 2020 by <span class=\"un-outer\" title=\"Sammmoo\"><a href=\"/?p=profile&amp;id=40236\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Sammmoo</a></span>.",
-    "latest_version": "1.1",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42640,
-        "title": "Parachute Thwomp",
-        "version": "1.1",
-        "upstream_time": 1783176214,
-        "download_url": "https://dl.smwcentral.net/42640/parachute%20thwomp.zip",
-        "filename": "parachute thwomp.zip",
-        "size": 6597,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
     "name": "smwsprites-parakoopas",
     "aliases": [],
     "section": "smwsprites",
@@ -1483,6 +1272,45 @@
         "download_url": "https://dl.smwcentral.net/42800/ow_parakoopasV1.0.1.zip",
         "filename": "ow_parakoopasV1.0.1.zip",
         "size": 5209,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-piledriver-micro-goomba",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43063,
+    "title": "Piledriver Micro-Goomba",
+    "authors": [
+      "DrAnas",
+      "Sonikku"
+    ],
+    "tags": [
+      "block",
+      "desert",
+      "enemy",
+      "lorom",
+      "micro-goomba",
+      "piledriver micro-goomba",
+      "sa-1"
+    ],
+    "description": "This is the Piledriver Micro-Goomba from SMB3 which is seen in some Desert world levels. The sprite has been ported from SMB3's code directly, but with some changes to the code to add more functionality.<br>\r\n<br>\r\nThe intent is that the \"disguised\" block will be ExAnimated with Brick Block graphics, however these are not provided. Instead, they will use the Turn Block graphics in SP1.<br>\r\n<br>\r\nThe 8x8 Goomba is by default tile 7F in SP3, but you can easily change this as needed.<br>\r\n<br>\r\nNOTE: The Micro-Goomba's downward velocity can reach x70 when falling, which is known to create issues with SMW's default object collision.<br>\r\nFrom certain heights, the sprite sprite can clip through the floors that are not entirely solid, such as tile 100.<br>\r\nTo better mitigate the chance of this occurring, it is recommended to use this sprite in areas where flat, entirely solid ground is the expected terrain for it to travel on.<br>\r\n<br>\r\nI opted not to fix this, as it'd require a lower downward Y speed or multiple instances of the object collision routine would need to be run.<br>\r\nIf you want to lower the Y speed, you can do so by changing line 307 (a \"CMP #$70\").",
+    "latest_version": "v2.0.1",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43063,
+        "title": "Piledriver Micro-Goomba",
+        "version": "v2.0.1",
+        "upstream_time": 1798060175,
+        "download_url": "https://dl.smwcentral.net/43063/PileDriver_MicroGoomba_Update.zip",
+        "filename": "PileDriver_MicroGoomba_Update.zip",
+        "size": 11019,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -1525,44 +1353,6 @@
     ]
   },
   {
-    "name": "smwsprites-pot",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42618,
-    "title": "Pot",
-    "authors": [
-      "wiiqwertyuiop"
-    ],
-    "tags": [
-      "breakable",
-      "lorom",
-      "pacifist",
-      "pot",
-      "sa-1",
-      "shatter",
-      "vase"
-    ],
-    "description": "This is a 16x16 pot sprite. Mario can stand on it, push it, and pick it up to move it. When he drops it, it will break and spawn another sprite. It must spawn on a solid tile.<br>\r\n<br>\r\nIt uses its extra bytes to determine which sprite it should spawn (they can be set in the Add Sprite Manual dialog with the \"Extension\" field). The first byte (first two digits) determines the sprite number to spawn (get it either from the Add Sprites Window or from PIXI's list.txt). The next digit determines <a href=\"https://smwc.me/m/smw/ram/7E14C8\" rel=\"noopener\">which status</a> the sprite should spawn in (if unsure, use 1). The fourth digit is the extra bit of the sprite to spawn. 0 and 1 spawn a normal sprite with its extra bit clear or set, 2 and 3 spawn a custom sprite with its extra bit clear or set (just like the Extra Bits field from the Add Sprite Manual dialog). For example, extension 8010 would spawn vanilla sprite 80 (a key) in status 1 with its extra bit clear. 0583 would spawn custom sprite 05 in status 8 with its extra bit set. If you set the sprite number to FF, the pot will shatter without spawning anything.<br>\r\n<br>\r\nIf the extra bit of the pot is set, then it'll randomly leave nothing behind, or spawn one of two sprites. The second sprite is defined in the extension after the first one (in the same format). For example, a pot with its extra bit set and extension 80110582 would either spawn nothing, a key in status 1 with its extra bit set, or custom sprite 05 in status 8 with its extra bit clear.<br>\r\n<br>\r\nCheck the ASM file for customization options. The included graphics use Mario's palette and come from <a href=\"https://www.smwcentral.net/?p=section&a=details&id=14160\" rel=\"noopener\">BlackSabbath's SMB2 tileset</a>.",
-    "latest_version": "smwc-42618-1782820599",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42618,
-        "title": "Pot",
-        "version": "smwc-42618-1782820599",
-        "upstream_time": 1782820599,
-        "download_url": "https://dl.smwcentral.net/42618/Pot_Remodded.zip",
-        "filename": "Pot_Remodded.zip",
-        "size": 6239,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
     "name": "smwsprites-shyguy-snifit",
     "aliases": [],
     "section": "smwsprites",
@@ -1592,6 +1382,84 @@
         "download_url": "https://dl.smwcentral.net/43087/smb2_shyguyV1.1.1.zip",
         "filename": "smb2_shyguyV1.1.1.zip",
         "size": 30516,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-sir-shovalot",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43280,
+    "title": "Sir Shovalot",
+    "authors": [
+      "Koopster"
+    ],
+    "tags": [
+      "enemy",
+      "lorom",
+      "pacifist",
+      "sa-1"
+    ],
+    "description": "An entity that walks slowly until it sights the player and charges to push them away. It acts as a solid block, so it cannot hurt or be normally hurt by the player, but it can be killed by a cape twirl or a thrown object.<br>\r\n<br>\r\nThe accompanying graphics are by <span class=\"un-outer\" title=\"Astrakitu\"><a href=\"/?p=profile&amp;id=25405\" style=\"color: #339933;\" title=\"SUBZEROKOSMIA\" class=\"un\" rel=\"noopener\">Astrakitu</a></span> / <a href=\"https://www.smbxgame.com/forums/viewtopic.php?t=29888\" rel=\"noopener nofollow\">FNC2002</a>. Give credit to them!",
+    "latest_version": "V1.0.1",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43280,
+        "title": "Sir Shovalot",
+        "version": "V1.0.1",
+        "upstream_time": 1797896762,
+        "download_url": "https://dl.smwcentral.net/43280/sir_shovalot.zip",
+        "filename": "sir_shovalot.zip",
+        "size": 7484,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-sledge-bro",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43086,
+    "title": "Sledge Bro",
+    "authors": [
+      "DrAnas",
+      "Sonikku"
+    ],
+    "tags": [
+      "bros",
+      "brother",
+      "enemy",
+      "extended sprites",
+      "hammer",
+      "lorom",
+      "sa-1",
+      "smb 3",
+      "smb3",
+      "super mario bros 3",
+      "throw"
+    ],
+    "description": "A Sledge Bro from Super Mario Bros. 3. It walks back and forth. It occasionally jumps and creates an earthquake when it lands. It periodically throws two hammers.",
+    "latest_version": "v2.0.1",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43086,
+        "title": "Sledge Bro",
+        "version": "v2.0.1",
+        "upstream_time": 1798055804,
+        "download_url": "https://dl.smwcentral.net/43086/smb3_sledge_bro_update.zip",
+        "filename": "smb3_sledge_bro_update.zip",
+        "size": 7655,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -1673,6 +1541,81 @@
     ]
   },
   {
+    "name": "smwsprites-smb3-chain-chomp",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 44211,
+    "title": "SMB3 Chain Chomp",
+    "authors": [
+      "DrAnas"
+    ],
+    "tags": [
+      "chain chomp",
+      "chomp",
+      "enemy",
+      "lorom",
+      "sa-1",
+      "smb3"
+    ],
+    "description": "Unlike the version in the Japanese sprite pack, this chain chomp has a real chain movement, like the one in SMB3.<br>\r\n<br>\r\nThis time, way more accurate to the source game than before and <b>fully compatible</b> with wigglers!",
+    "latest_version": "v1.0",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 44211,
+        "title": "SMB3 Chain Chomp",
+        "version": "v1.0",
+        "upstream_time": 1797917631,
+        "download_url": "https://dl.smwcentral.net/44211/smb3_chain_chomp.zip",
+        "filename": "smb3_chain_chomp.zip",
+        "size": 16727,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-smb3-goomba-family-giant-goombas",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 42787,
+    "title": "SMB3 Goomba Family (+ Giant Goombas)",
+    "authors": [
+      "DrAnas",
+      "Sonikku"
+    ],
+    "tags": [
+      "enemy",
+      "extended",
+      "goomba",
+      "lorom",
+      "sa-1",
+      "uberasm needed"
+    ],
+    "description": "This is the SMB3 Goomba family, which includes the standard Goomba, Para-Goomba, and Para-Goomba Bomber, which drops Micro Goombas, as well as a version of the Para-Goomba Bomber which stays in the air once it starts flying around. The Micro Goomba is a custom extended sprite that can be inserted with PIXI. You don't have to give us (<span class=\"un-outer\" title=\"Knight of Time\"><a href=\"/?p=profile&amp;id=146\" style=\"color: #339933;\" title=\"Knight of Christmas\" class=\"un\" rel=\"noopener\">Knight of Time</a></span> or <span class=\"un-outer\" title=\"DrAnas\"><a href=\"/?p=profile&amp;id=25222\" style=\"color: #339933;\" class=\"un\" rel=\"noopener\">DrAnas</a></span>) credit, but please credit <span class=\"un-outer\" title=\"Sonikku\"><span title=\"Sonikku donated $5.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=1291\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Sonikku</a></span>, as this is his sprite. GFX are included.",
+    "latest_version": "v2.0",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 42787,
+        "title": "SMB3 Goomba Family (+ Giant Goombas)",
+        "version": "v2.0",
+        "upstream_time": 1798326832,
+        "download_url": "https://dl.smwcentral.net/42787/smb3_goomba_family_update_4.zip",
+        "filename": "smb3_goomba_family_update_4.zip",
+        "size": 20132,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
     "name": "smwsprites-smw-like-lemmy-boss",
     "aliases": [],
     "section": "smwsprites",
@@ -1710,32 +1653,107 @@
     ]
   },
   {
-    "name": "smwsprites-super-bob-omb",
+    "name": "smwsprites-swinging-platform",
     "aliases": [],
     "section": "smwsprites",
-    "upstream_id": 42638,
-    "title": "Super Bob-omb",
+    "upstream_id": 43867,
+    "title": "Swinging Platform",
     "authors": [
-      "Major Flare"
+      "flips_bad",
+      "imamelia"
     ],
     "tags": [
-      "bob-omb",
-      "enemy",
       "lorom",
-      "sa-1"
+      "patch neededed",
+      "platform",
+      "sa-1",
+      "swinging"
     ],
-    "description": "This is a Super Bob-omb, inspired and rehauled from its original japanese code. It behaves like a normal Bob-omb, but it has a wider explosion range.<br>\r\n<br>\r\nIncludes .cfg and .json files. Tested with SA-1 and the latest version of PIXI.",
-    "latest_version": "smwc-42638-1783173745",
+    "description": "This is a disassembly of sprite 5F in SMW, the swinging platform.",
+    "latest_version": "1.1.1",
     "install_kind": "pixi_sprite",
     "versions": [
       {
-        "upstream_id": 42638,
-        "title": "Super Bob-omb",
-        "version": "smwc-42638-1783173745",
-        "upstream_time": 1783173745,
-        "download_url": "https://dl.smwcentral.net/42638/Super%20Bob%20Omb.zip",
-        "filename": "Super Bob Omb.zip",
-        "size": 2849,
+        "upstream_id": 43867,
+        "title": "Swinging Platform",
+        "version": "1.1.1",
+        "upstream_time": 1798298204,
+        "download_url": "https://dl.smwcentral.net/43867/SMWSDIS%20-%20sprite%205F%20-%20swinging%20platform.zip",
+        "filename": "SMWSDIS - sprite 5F - swinging platform.zip",
+        "size": 16281,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-thwomp",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43766,
+    "title": "Thwomp",
+    "authors": [
+      "RussianMan"
+    ],
+    "tags": [
+      "enemy",
+      "lorom",
+      "sa-1",
+      "thwomp"
+    ],
+    "description": "This is a disassembly of sprite 26 in SMW - thwomp.",
+    "latest_version": "1.1",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43766,
+        "title": "Thwomp",
+        "version": "1.1",
+        "upstream_time": 1798040272,
+        "download_url": "https://dl.smwcentral.net/43766/ThwompDis.zip",
+        "filename": "ThwompDis.zip",
+        "size": 4227,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-thwomp-moves-on-on-off",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43764,
+    "title": "Thwomp, Moves on ON/OFF",
+    "authors": [
+      "RussianMan",
+      "yoshicookiezeus"
+    ],
+    "tags": [
+      "enemy",
+      "lorom",
+      "on-off",
+      "onoff switch",
+      "sa-1",
+      "thwomp"
+    ],
+    "description": "A version of Thwomp that moves only when On/Off switch is in particular state, defined by extra bit.",
+    "latest_version": "smwc-43764-1798041682",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43764,
+        "title": "Thwomp, Moves on ON/OFF",
+        "version": "smwc-43764-1798041682",
+        "upstream_time": 1798041682,
+        "download_url": "https://dl.smwcentral.net/43764/ThwompThatMovesDependingOnONOFF.zip",
+        "filename": "ThwompThatMovesDependingOnONOFF.zip",
+        "size": 6083,
         "sha256": null,
         "dependencies": [
           "pixi"

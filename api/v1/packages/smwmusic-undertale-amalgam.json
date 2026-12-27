@@ -1,0 +1,38 @@
+{
+  "name": "smwmusic-undertale-amalgam",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42881,
+  "title": "Undertale - Amalgam",
+  "authors": [
+    "Kevin",
+    "Lazy"
+  ],
+  "tags": [
+    "abstract",
+    "boss",
+    "chaotic",
+    "chase",
+    "spooky",
+    "tense"
+  ],
+  "description": "Originally released by Lazy at C3 summer 2024, I only optimized it a bit and submitted it with his blessing.<br>\r\nNot compatible with Yoshi, thunder and bonus game.",
+  "latest_version": "smwc-42881-1797928285",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42881,
+      "title": "Undertale - Amalgam",
+      "version": "smwc-42881-1797928285",
+      "upstream_time": 1797928285,
+      "download_url": "https://dl.smwcentral.net/42881/Undertale%20-%20Amalgam.zip",
+      "filename": "Undertale - Amalgam.zip",
+      "size": 94921,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

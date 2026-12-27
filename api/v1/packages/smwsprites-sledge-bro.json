@@ -1,0 +1,43 @@
+{
+  "name": "smwsprites-sledge-bro",
+  "aliases": [],
+  "section": "smwsprites",
+  "upstream_id": 43086,
+  "title": "Sledge Bro",
+  "authors": [
+    "DrAnas",
+    "Sonikku"
+  ],
+  "tags": [
+    "bros",
+    "brother",
+    "enemy",
+    "extended sprites",
+    "hammer",
+    "lorom",
+    "sa-1",
+    "smb 3",
+    "smb3",
+    "super mario bros 3",
+    "throw"
+  ],
+  "description": "A Sledge Bro from Super Mario Bros. 3. It walks back and forth. It occasionally jumps and creates an earthquake when it lands. It periodically throws two hammers.",
+  "latest_version": "v2.0.1",
+  "install_kind": "pixi_sprite",
+  "versions": [
+    {
+      "upstream_id": 43086,
+      "title": "Sledge Bro",
+      "version": "v2.0.1",
+      "upstream_time": 1798055804,
+      "download_url": "https://dl.smwcentral.net/43086/smb3_sledge_bro_update.zip",
+      "filename": "smb3_sledge_bro_update.zip",
+      "size": 7655,
+      "sha256": null,
+      "dependencies": [
+        "pixi"
+      ],
+      "install_kind": "pixi_sprite"
+    }
+  ]
+}

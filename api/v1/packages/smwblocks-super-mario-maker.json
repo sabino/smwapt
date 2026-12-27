@@ -1,0 +1,37 @@
+{
+  "name": "smwblocks-super-mario-maker",
+  "aliases": [],
+  "section": "smwblocks",
+  "upstream_id": 43402,
+  "title": "Super Mario Maker 2 3D World style - Dash Block",
+  "authors": [
+    "RomanMann"
+  ],
+  "tags": [
+    "boost",
+    "dash",
+    "exanimation",
+    "lorom",
+    "sa-1",
+    "speed"
+  ],
+  "description": "This is the dash block from the 3D World style of Super Mario Maker 2, which itself is based on the Dash Panel from 3D World.<br>\r\n<br>\r\nIt gives a speed boost to the player, fills their P-meter, and gives them a trail of sparkles for some time when stepped on. It also plays a sound.<br>\r\n<br>\r\nThe boost, sound, and duration of the sparkles can be configured in the ASM file.<br>\r\n<br>\r\nThe ASM file comes alongside an ExGFX file, a palette file, a map16 file, and a level file with an ExAnimation and the dash block itself.",
+  "latest_version": "V1.0.1",
+  "install_kind": "gps_block",
+  "versions": [
+    {
+      "upstream_id": 43402,
+      "title": "Super Mario Maker 2 3D World style - Dash Block",
+      "version": "V1.0.1",
+      "upstream_time": 1797798855,
+      "download_url": "https://dl.smwcentral.net/43402/SMM2%20Dash%20Block.zip",
+      "filename": "SMM2 Dash Block.zip",
+      "size": 2848,
+      "sha256": null,
+      "dependencies": [
+        "gps"
+      ],
+      "install_kind": "gps_block"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "smwblocks-screen-scrolling-doors",
+  "aliases": [],
+  "section": "smwblocks",
+  "upstream_id": 42867,
+  "title": "Screen Scrolling Doors",
+  "authors": [
+    "HammerBrother"
+  ],
+  "tags": [
+    "door",
+    "lorom",
+    "maze",
+    "sa-1",
+    "screen scrolling"
+  ],
+  "description": "This door, when entered will take Mario to another location within the same level without having to refresh the screen.",
+  "latest_version": "5.3",
+  "install_kind": "gps_block",
+  "versions": [
+    {
+      "upstream_id": 42867,
+      "title": "Screen Scrolling Doors",
+      "version": "5.3",
+      "upstream_time": 1797887106,
+      "download_url": "https://dl.smwcentral.net/42867/ScreenScrollingDoors.zip",
+      "filename": "ScreenScrollingDoors.zip",
+      "size": 102874,
+      "sha256": null,
+      "dependencies": [
+        "gps"
+      ],
+      "install_kind": "gps_block"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "smwgraphics-xequemater-s-cursive-font",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 44001,
+  "title": "XequeMater´s Cursive Font",
+  "authors": [
+    "Xeque.Mater"
+  ],
+  "tags": [
+    "script"
+  ],
+  "description": "An adaptation of my real-life handwriting for the 7th day challenge of <a href=\"https://www.smwcentral.net/?p=viewthread&t=133700\" rel=\"noopener\">SMW Central's Advent 2026</a>.<br>\r\nIt´s cursive.",
+  "latest_version": "smwc-44001-1798054152",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 44001,
+      "title": "XequeMater´s Cursive Font",
+      "version": "smwc-44001-1798054152",
+      "upstream_time": 1798054152,
+      "download_url": "https://dl.smwcentral.net/44001/SMWCA26_D7%20-%20XMsCursiveFont.zip",
+      "filename": "SMWCA26_D7 - XMsCursiveFont.zip",
+      "size": 1196,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

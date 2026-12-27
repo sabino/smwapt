@@ -1,0 +1,33 @@
+{
+  "name": "smwgraphics-super-mario-world-pre-release-styled-goomba",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 44270,
+  "title": "Super Mario World (Pre-release) Styled Goomba",
+  "authors": [
+    "wuffalo"
+  ],
+  "tags": [
+    "beta",
+    "goomba",
+    "paragoomba",
+    "patch needed"
+  ],
+  "description": "Goomba, Para-Goomba and Flying Goomba, based on the <a href=\"https://tcrf.net/File:SMW_v-ram-night.CGX_Goomba.png\" rel=\"noopener nofollow\">pre-release front-facing version</a>, but now sideways.<br>\r\n<br>\r\nApply this <a href=\"https://www.smwcentral.net/?p=tweaks&a=details&id=246\" rel=\"noopener\">tweak</a> to use tile $C7 as the squish sprite.<br>\r\n<br>\r\nPlease give credit if used.",
+  "latest_version": "smwc-44270-1798173909",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 44270,
+      "title": "Super Mario World (Pre-release) Styled Goomba",
+      "version": "smwc-44270-1798173909",
+      "upstream_time": 1798173909,
+      "download_url": "https://dl.smwcentral.net/44270/goomba.zip",
+      "filename": "goomba.zip",
+      "size": 6769,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

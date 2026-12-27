@@ -1,0 +1,36 @@
+{
+  "name": "smwblocks-animation-dependent-blocks",
+  "aliases": [],
+  "section": "smwblocks",
+  "upstream_id": 42474,
+  "title": "Animation-Dependent Blocks",
+  "authors": [
+    "AmperSam",
+    "Sind"
+  ],
+  "tags": [
+    "exanimation",
+    "frame",
+    "lorom",
+    "sa-1"
+  ],
+  "description": "The behaviour of these blocks is tied to ExAnimation and can be configured to behave differently on different frames. There are 3 variations: active before a specific frame, active after a specific frame, and active for a range of frames within an animation. There are some examples included, with a sample level to help visualize how they work.",
+  "latest_version": "2.0.1",
+  "install_kind": "gps_block",
+  "versions": [
+    {
+      "upstream_id": 42474,
+      "title": "Animation-Dependent Blocks",
+      "version": "2.0.1",
+      "upstream_time": 1797814662,
+      "download_url": "https://dl.smwcentral.net/42474/animation_dependent_blocks-v2.0.1.zip",
+      "filename": "animation_dependent_blocks-v2.0.1.zip",
+      "size": 5557,
+      "sha256": null,
+      "dependencies": [
+        "gps"
+      ],
+      "install_kind": "gps_block"
+    }
+  ]
+}

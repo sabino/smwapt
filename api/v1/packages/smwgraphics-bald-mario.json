@@ -1,0 +1,32 @@
+{
+  "name": "smwgraphics-bald-mario",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 44154,
+  "title": "Bald Mario",
+  "authors": [
+    "Hammerer"
+  ],
+  "tags": [
+    "male",
+    "mario",
+    "player"
+  ],
+  "description": "Mario, but defeated by hair loss.<br>\r\n<br>\r\nThis is a full adaptation of SMWCentral Discord's <a href=\"https://bin.smwcentral.net/u/56714/Wig2.PNG\" rel=\"noopener nofollow\">:wig:</a> emote, useful for those who wanna flaunt Mario's shiny head. <br>\r\n<br>\r\n<b><span style=\"color: #0f93ff;\"><span style=\"color: #0f93ff;\">Notes</span></span></b><br>\r\n<ol><li>This gfx requires <b><a href=\"https://smwc.me/s/40241\" rel=\"noopener\">32x32 Player Tilemap Patch</a></b>. </li>\n<li>Doesn't require any custom palette.</li>\n<li>Includes overworld gfx as well.</li></ol><br>\r\nBeta version was released in the Winter 2025 C3, with less refinement. If you want to check that version, it's <a href=\"https://smwc.me/t/129338\" rel=\"noopener\">here</a>.",
+  "latest_version": "v1.0",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 44154,
+      "title": "Bald Mario",
+      "version": "v1.0",
+      "upstream_time": 1798055636,
+      "download_url": "https://dl.smwcentral.net/44154/Bald%20Mario%20%28v1.0%29.zip",
+      "filename": "Bald Mario (v1.0).zip",
+      "size": 15873,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

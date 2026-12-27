@@ -1,0 +1,47 @@
+{
+  "name": "smwsprites-hammer-bro",
+  "aliases": [],
+  "section": "smwsprites",
+  "upstream_id": 42752,
+  "title": "Hammer Bro",
+  "authors": [
+    "DrAnas",
+    "Sonikku",
+    "Von Fahrenheit"
+  ],
+  "tags": [
+    "bros",
+    "brother",
+    "enemy",
+    "extended sprites",
+    "hammer",
+    "hammer bro",
+    "hammer bros",
+    "hammer brother",
+    "lorom",
+    "sa-1",
+    "smb 3",
+    "smb3",
+    "super mario bros 3",
+    "throw"
+  ],
+  "description": "A Hammer Bro from Super Mario Bros. 3. It walks back and forth and sometimes jumps high between blocks. It frequently throws hammers in Mario's direction.",
+  "latest_version": "v2.0",
+  "install_kind": "pixi_sprite",
+  "versions": [
+    {
+      "upstream_id": 42752,
+      "title": "Hammer Bro",
+      "version": "v2.0",
+      "upstream_time": 1798067861,
+      "download_url": "https://dl.smwcentral.net/42752/smb3_hammer_bro_update.zip",
+      "filename": "smb3_hammer_bro_update.zip",
+      "size": 9647,
+      "sha256": null,
+      "dependencies": [
+        "pixi"
+      ],
+      "install_kind": "pixi_sprite"
+    }
+  ]
+}

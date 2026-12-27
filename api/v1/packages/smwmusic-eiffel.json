@@ -1,0 +1,39 @@
+{
+  "name": "smwmusic-eiffel",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42244,
+  "title": "Eiffel 65 - Blue (Da Ba Dee)",
+  "authors": [
+    "Captain 3"
+  ],
+  "tags": [
+    "abstract",
+    "bonus",
+    "credits",
+    "dark",
+    "industrial",
+    "mysterious",
+    "night",
+    "upbeat"
+  ],
+  "description": "At long last, I have returned and I have touched this port up! Now with slightly clearer vocals and better sampling.<br>\r\n<br>\r\nI can't wait to start on my next vocal port: Bad Apple! Keep an eye out these coming months :eyes:<br>\r\n<br>\r\nIncompatible with:<br>\r\n- Yoshi/Bonus End<br>\r\n- Thunder/Blaarg",
+  "latest_version": "smwc-42244-1798137398",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42244,
+      "title": "Eiffel 65 - Blue (Da Ba Dee)",
+      "version": "smwc-42244-1798137398",
+      "upstream_time": 1798137398,
+      "download_url": "https://dl.smwcentral.net/42244/Blue%20%28Da%20Ba%20Dee%29%202.zip",
+      "filename": "Blue (Da Ba Dee) 2.zip",
+      "size": 161427,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

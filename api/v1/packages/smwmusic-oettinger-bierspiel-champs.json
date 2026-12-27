@@ -1,0 +1,34 @@
+{
+  "name": "smwmusic-oettinger-bierspiel-champs",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42934,
+  "title": "Oettinger Bierspiel - Champs",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "castle",
+    "cave",
+    "sewer"
+  ],
+  "description": "Bartender music that serves beer to germans in OeTTINGER Bierspiel.",
+  "latest_version": "smwc-42934-1798215779",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42934,
+      "title": "Oettinger Bierspiel - Champs",
+      "version": "smwc-42934-1798215779",
+      "upstream_time": 1798215779,
+      "download_url": "https://dl.smwcentral.net/42934/OeTTINGER%20Bierspiel%20-%20Champs.zip",
+      "filename": "OeTTINGER Bierspiel - Champs.zip",
+      "size": 62709,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

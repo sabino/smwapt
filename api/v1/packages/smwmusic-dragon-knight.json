@@ -1,0 +1,34 @@
+{
+  "name": "smwmusic-dragon-knight",
+  "aliases": [],
+  "section": "smwmusic",
+  "upstream_id": 42984,
+  "title": "Dragon Knight 4 - Grow Light",
+  "authors": [
+    "Fullcannon"
+  ],
+  "tags": [
+    "credits",
+    "cutscene",
+    "space"
+  ],
+  "description": "Epilogue theme from Dragon Knight 4.",
+  "latest_version": "smwc-42984-1798216116",
+  "install_kind": "add_music_k_music",
+  "versions": [
+    {
+      "upstream_id": 42984,
+      "title": "Dragon Knight 4 - Grow Light",
+      "version": "smwc-42984-1798216116",
+      "upstream_time": 1798216116,
+      "download_url": "https://dl.smwcentral.net/42984/Dragon%20Knight%204%20-%20Grow%20Light.zip",
+      "filename": "Dragon Knight 4 - Grow Light.zip",
+      "size": 63508,
+      "sha256": null,
+      "dependencies": [
+        "addmusick"
+      ],
+      "install_kind": "add_music_k_music"
+    }
+  ]
+}

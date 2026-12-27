@@ -6,11 +6,11 @@ Architectures: smw
 Components: main
 Description: SMW package registry
 MD5Sum:
- 23f7eebd7e57cb85a2a16d2baff42703           122369 main/binary-smw/Packages
- f5540a457dbfd15384b8b6d30f703d97            24471 main/binary-smw/Packages.gz
+ b0be7739fb3448a0108f12e2f126caf7           121730 main/binary-smw/Packages
+ eec434a1d62ca7c44c0fa4e8632af24c            24162 main/binary-smw/Packages.gz
 SHA1:
- b4539c448b29735da5ec9ec19785bfb3a3db501a           122369 main/binary-smw/Packages
- c43ec302822d8409607c00692181e89cf7596fa1            24471 main/binary-smw/Packages.gz
+ 7b3aac1bf257b82d9c7704377e089ba1d723fbe2           121730 main/binary-smw/Packages
+ 4a683733b6db0e0504ff4b070d9f2c5a201cd0c4            24162 main/binary-smw/Packages.gz
 SHA256:
- 27000ba907cca9b8ca9500dcaf192adb323253555c851ba3db79d612d1e3ee7c           122369 main/binary-smw/Packages
- 3726ac9aa230c36c4610633037a2e84083e248f8ac802b3b5cb58bd00ffeab26            24471 main/binary-smw/Packages.gz
+ 77c6748a648dad3d97ff69633c3420deae717e719716a8f3fa440bcb34f573ae           121730 main/binary-smw/Packages
+ 3c62c05a76b7e8b510dfe7b61f89ad716667d10769ad23276c18868028e19933            24162 main/binary-smw/Packages.gz

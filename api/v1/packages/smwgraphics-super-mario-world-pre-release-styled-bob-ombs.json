@@ -1,0 +1,33 @@
+{
+  "name": "smwgraphics-super-mario-world-pre-release-styled-bob-ombs",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 44269,
+  "title": "Super Mario World (Pre-release) Styled Bob-Ombs",
+  "authors": [
+    "wuffalo"
+  ],
+  "tags": [
+    "beta",
+    "bob-omb",
+    "para-bomb",
+    "patch needed"
+  ],
+  "description": "The vanilla Bob-Omb and Para-Bomb, edited to share the reflection on the <a href=\"https://tcrf.net/File:SMW_v-ram-yama_ChainChomp.png\" rel=\"noopener nofollow\">pre-release Chain Chomp</a>, and additional shading on Bob-Ombs in the Super Mario Maker series. Included also is the slightly larger variant from Super Mario Bros. 3, now with a more detailed wind-up key.<br>\r\n<br>\r\nYou will need to remap the Para-Bomb's and Bob-Omb in a bubble's palettes by using <a href=\"https://www.smwcentral.net/?p=section&a=details&id=14987\" rel=\"noopener\">STEAR</a> or <a href=\"https://www.smwcentral.net/?p=section&a=details&id=4585\" rel=\"noopener\">Tweaker.</a><br>\r\n<br>\r\nPlease give credit if used.",
+  "latest_version": "smwc-44269-1798173861",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 44269,
+      "title": "Super Mario World (Pre-release) Styled Bob-Ombs",
+      "version": "smwc-44269-1798173861",
+      "upstream_time": 1798173861,
+      "download_url": "https://dl.smwcentral.net/44269/bobombs.zip",
+      "filename": "bobombs.zip",
+      "size": 4173,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

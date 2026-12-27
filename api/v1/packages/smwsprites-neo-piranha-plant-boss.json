@@ -1,0 +1,36 @@
+{
+  "name": "smwsprites-neo-piranha-plant-boss",
+  "aliases": [],
+  "section": "smwsprites",
+  "upstream_id": 43239,
+  "title": "Neo Piranha Plant Boss",
+  "authors": [
+    "Koopster"
+  ],
+  "tags": [
+    "boss",
+    "lorom",
+    "muncher",
+    "piranha plant",
+    "sa-1"
+  ],
+  "description": "<a href=\"https://pk.muncher.se/resources/neo_piranha_plant.bps\" rel=\"noopener nofollow\">Try a playable demo!</a><br>\r\n<br>\r\nA piranha plant boss inspired by the old Giant Piranha Boss by <span class=\"un-outer\" title=\"dahnamics\"><a href=\"/?p=profile&amp;id=3879\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">dahnamics</a></span>. The boss behavior is divided in two phases:<br>\r\n<br>\r\n1) Stem phase: The plant comes out on a stem of variable height, performing a number of attacks before retreating. The attacks it can do are:<br>\r\n<br>\r\na) up shot fireballs: shooting up fireballs with gravity in a predictable pattern;<br>\r\nb) aimed fireballs: shooting fireballs directly at the player;<br>\r\nc) munchutes toss: tossing munchutes (parachute munchers) that stay on the ground for a while until eventually vanishing.<br>\r\n<br>\r\n2) Free phase: The plant is freed from its stem and starts jumping out of pipes to try to bite the player. Before jumping, it flickers between pipes at a variable speed and hides until it jumps out of the last pipe it flickered on. It repeats this process until flipping in mid-air and getting stuck on a pipe, at which point it can be stomped on by the player.<br>\r\n<br>\r\nIn the neo_piranha_plant_defines.asm file you can configure the number of hit points, how many attacks and which attacks are performed, various speeds, timers and more. Some settings are health dependent, so you can make the boss become harder as its health diminishes.<br>\r\n<br>\r\nThe enclosed graphics are adapted from <a href=\"https://mfgg.net/index.php?act=resdb&param=02&c=1&id=33580\" rel=\"noopener nofollow\">a spritesheet at Mario Fan Games Galaxy</a> by Squishy Rex. Give credit to them!<br>\r\n<br>\r\nAs a small bonus, setting the extra bit will let you place a munchute! Unlike in the battle, they will never expire if placed.",
+  "latest_version": "smwc-43239-1797979615",
+  "install_kind": "pixi_sprite",
+  "versions": [
+    {
+      "upstream_id": 43239,
+      "title": "Neo Piranha Plant Boss",
+      "version": "smwc-43239-1797979615",
+      "upstream_time": 1797979615,
+      "download_url": "https://dl.smwcentral.net/43239/neo_piranha_plant.zip",
+      "filename": "neo_piranha_plant.zip",
+      "size": 19762,
+      "sha256": null,
+      "dependencies": [
+        "pixi"
+      ],
+      "install_kind": "pixi_sprite"
+    }
+  ]
+}

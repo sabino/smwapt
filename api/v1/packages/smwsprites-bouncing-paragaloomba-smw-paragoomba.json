@@ -1,0 +1,37 @@
+{
+  "name": "smwsprites-bouncing-paragaloomba-smw-paragoomba",
+  "aliases": [],
+  "section": "smwsprites",
+  "upstream_id": 43869,
+  "title": "Bouncing Paragaloomba (SMW Paragoomba)",
+  "authors": [
+    "RussianMan"
+  ],
+  "tags": [
+    "bouncing",
+    "enemy",
+    "galoomba",
+    "goomba",
+    "lorom",
+    "sa-1"
+  ],
+  "description": "This is a disassembly of sprite 10 in SMW, Bouncing Paragaloomba (SMW Paragoomba).",
+  "latest_version": "smwc-43869-1798037527",
+  "install_kind": "pixi_sprite",
+  "versions": [
+    {
+      "upstream_id": 43869,
+      "title": "Bouncing Paragaloomba (SMW Paragoomba)",
+      "version": "smwc-43869-1798037527",
+      "upstream_time": 1798037527,
+      "download_url": "https://dl.smwcentral.net/43869/BouncingParagaloombaDisassembly.zip",
+      "filename": "BouncingParagaloombaDisassembly.zip",
+      "size": 5363,
+      "sha256": null,
+      "dependencies": [
+        "pixi"
+      ],
+      "install_kind": "pixi_sprite"
+    }
+  ]
+}

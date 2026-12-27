@@ -323,6 +323,42 @@
     ]
   },
   {
+    "name": "smwblocks-animation-dependent-blocks",
+    "aliases": [],
+    "section": "smwblocks",
+    "upstream_id": 42474,
+    "title": "Animation-Dependent Blocks",
+    "authors": [
+      "AmperSam",
+      "Sind"
+    ],
+    "tags": [
+      "exanimation",
+      "frame",
+      "lorom",
+      "sa-1"
+    ],
+    "description": "The behaviour of these blocks is tied to ExAnimation and can be configured to behave differently on different frames. There are 3 variations: active before a specific frame, active after a specific frame, and active for a range of frames within an animation. There are some examples included, with a sample level to help visualize how they work.",
+    "latest_version": "2.0.1",
+    "install_kind": "gps_block",
+    "versions": [
+      {
+        "upstream_id": 42474,
+        "title": "Animation-Dependent Blocks",
+        "version": "2.0.1",
+        "upstream_time": 1797814662,
+        "download_url": "https://dl.smwcentral.net/42474/animation_dependent_blocks-v2.0.1.zip",
+        "filename": "animation_dependent_blocks-v2.0.1.zip",
+        "size": 5557,
+        "sha256": null,
+        "dependencies": [
+          "gps"
+        ],
+        "install_kind": "gps_block"
+      }
+    ]
+  },
+  {
     "name": "smwblocks-basic-teleport-block",
     "aliases": [],
     "section": "smwblocks",
@@ -455,41 +491,6 @@
         "download_url": "https://dl.smwcentral.net/41123/slippery_acts_like.zip",
         "filename": "slippery_acts_like.zip",
         "size": 404,
-        "sha256": null,
-        "dependencies": [
-          "gps"
-        ],
-        "install_kind": "gps_block"
-      }
-    ]
-  },
-  {
-    "name": "smwblocks-coin-outline",
-    "aliases": [],
-    "section": "smwblocks",
-    "upstream_id": 41120,
-    "title": "Coin Outline",
-    "authors": [
-      "MarioE"
-    ],
-    "tags": [
-      "coin",
-      "lorom",
-      "outline",
-      "sa-1"
-    ],
-    "description": "This is a New Super Mario Bros. coin outline, which turns into a coin after a configurable amount of time.<br>\r\nIn order for this block to work, insert the included UberASMTool code as level code.<br>\r\nRequires 240 bytes of free RAM.<br>\r\n<br>\r\nGraphics included ripped by larenlarsenv and <span class=\"un-outer\" title=\"Soul\"><a href=\"/?p=profile&amp;id=51674\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">Soul</a></span>.",
-    "latest_version": "smwc-41120-1764271572",
-    "install_kind": "gps_block",
-    "versions": [
-      {
-        "upstream_id": 41120,
-        "title": "Coin Outline",
-        "version": "smwc-41120-1764271572",
-        "upstream_time": 1764271572,
-        "download_url": "https://dl.smwcentral.net/41120/Coin%20Outline%20asar2.zip",
-        "filename": "Coin Outline asar2.zip",
-        "size": 3684,
         "sha256": null,
         "dependencies": [
           "gps"
@@ -906,7 +907,7 @@
       "sa-1",
       "uberasm needed"
     ],
-    "description": "These blocks will change every time the player jumps.<br>\r\nRequested by <span class=\"un-outer\" title=\"mr bean6652\"><a href=\"/?p=profile&amp;id=26761\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">mr bean6652</a></span>.",
+    "description": "These blocks will change every time the player jumps.<br>\r\nRequested by <span class=\"un-outer\" title=\"mr bean6652\"><a href=\"/?p=profile&amp;id=26761\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">mr bean6652</a></span>.",
     "latest_version": "v1.1.1",
     "install_kind": "gps_block",
     "versions": [
@@ -918,42 +919,6 @@
         "download_url": "https://dl.smwcentral.net/41209/Jump%20Activated%20Spikes%20v1.1.1.zip",
         "filename": "Jump Activated Spikes v1.1.1.zip",
         "size": 7673,
-        "sha256": null,
-        "dependencies": [
-          "gps"
-        ],
-        "install_kind": "gps_block"
-      }
-    ]
-  },
-  {
-    "name": "smwblocks-key-lock-blocks",
-    "aliases": [],
-    "section": "smwblocks",
-    "upstream_id": 41117,
-    "title": "Key Lock Blocks",
-    "authors": [
-      "HammerBrother"
-    ],
-    "tags": [
-      "key",
-      "lock",
-      "lorom",
-      "puzzle",
-      "sa-1"
-    ],
-    "description": "This package contains many key block barriers in different shapes:<br>\r\n<br>\r\n-A 2 block long (vertically and horizontally)<br>\r\n-A 3 block long (vertically and horizontally)<br>\r\n-A 32x32 px (2x2 16x16) block<br>\r\n<br>\r\nAnd also an option if you want a stackable key counter like in the zelda series.",
-    "latest_version": "smwc-41117-1764224192",
-    "install_kind": "gps_block",
-    "versions": [
-      {
-        "upstream_id": 41117,
-        "title": "Key Lock Blocks",
-        "version": "smwc-41117-1764224192",
-        "upstream_time": 1764224192,
-        "download_url": "https://dl.smwcentral.net/41117/Key%20Lock%20Blocks.zip",
-        "filename": "Key Lock Blocks.zip",
-        "size": 49430,
         "sha256": null,
         "dependencies": [
           "gps"
@@ -1117,7 +1082,7 @@
       "sa-1",
       "uberasm needed"
     ],
-    "description": "A replica of the purple coins from Super Mario Galaxy. Collect a certain amount of them (customisable) and activate something (also customisable).<br>\r\nThese coins stay collected if you switch to a different room.<br>\r\n<br>\r\nBe sure to read the readme before inserting the coins!<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"MrMartley64\"><a href=\"/?p=profile&amp;id=27753\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">MrMartley64</a></span>.",
+    "description": "A replica of the purple coins from Super Mario Galaxy. Collect a certain amount of them (customisable) and activate something (also customisable).<br>\r\nThese coins stay collected if you switch to a different room.<br>\r\n<br>\r\nBe sure to read the readme before inserting the coins!<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"MrMartley64\"><a href=\"/?p=profile&amp;id=27753\" style=\"color: #339933;\" class=\"un\" rel=\"noopener\">MrMartley64</a></span>.",
     "latest_version": "smwc-41169-1764462273",
     "install_kind": "gps_block",
     "versions": [
@@ -1164,6 +1129,42 @@
         "download_url": "https://dl.smwcentral.net/41485/RockClimbBlocksUpdate.zip",
         "filename": "RockClimbBlocksUpdate.zip",
         "size": 2852,
+        "sha256": null,
+        "dependencies": [
+          "gps"
+        ],
+        "install_kind": "gps_block"
+      }
+    ]
+  },
+  {
+    "name": "smwblocks-screen-scrolling-doors",
+    "aliases": [],
+    "section": "smwblocks",
+    "upstream_id": 42867,
+    "title": "Screen Scrolling Doors",
+    "authors": [
+      "HammerBrother"
+    ],
+    "tags": [
+      "door",
+      "lorom",
+      "maze",
+      "sa-1",
+      "screen scrolling"
+    ],
+    "description": "This door, when entered will take Mario to another location within the same level without having to refresh the screen.",
+    "latest_version": "5.3",
+    "install_kind": "gps_block",
+    "versions": [
+      {
+        "upstream_id": 42867,
+        "title": "Screen Scrolling Doors",
+        "version": "5.3",
+        "upstream_time": 1797887106,
+        "download_url": "https://dl.smwcentral.net/42867/ScreenScrollingDoors.zip",
+        "filename": "ScreenScrollingDoors.zip",
+        "size": 102874,
         "sha256": null,
         "dependencies": [
           "gps"
@@ -1413,6 +1414,43 @@
         "download_url": "https://dl.smwcentral.net/41393/Marimba%20Blocks.zip",
         "filename": "Marimba Blocks.zip",
         "size": 8685,
+        "sha256": null,
+        "dependencies": [
+          "gps"
+        ],
+        "install_kind": "gps_block"
+      }
+    ]
+  },
+  {
+    "name": "smwblocks-super-mario-maker",
+    "aliases": [],
+    "section": "smwblocks",
+    "upstream_id": 43402,
+    "title": "Super Mario Maker 2 3D World style - Dash Block",
+    "authors": [
+      "RomanMann"
+    ],
+    "tags": [
+      "boost",
+      "dash",
+      "exanimation",
+      "lorom",
+      "sa-1",
+      "speed"
+    ],
+    "description": "This is the dash block from the 3D World style of Super Mario Maker 2, which itself is based on the Dash Panel from 3D World.<br>\r\n<br>\r\nIt gives a speed boost to the player, fills their P-meter, and gives them a trail of sparkles for some time when stepped on. It also plays a sound.<br>\r\n<br>\r\nThe boost, sound, and duration of the sparkles can be configured in the ASM file.<br>\r\n<br>\r\nThe ASM file comes alongside an ExGFX file, a palette file, a map16 file, and a level file with an ExAnimation and the dash block itself.",
+    "latest_version": "V1.0.1",
+    "install_kind": "gps_block",
+    "versions": [
+      {
+        "upstream_id": 43402,
+        "title": "Super Mario Maker 2 3D World style - Dash Block",
+        "version": "V1.0.1",
+        "upstream_time": 1797798855,
+        "download_url": "https://dl.smwcentral.net/43402/SMM2%20Dash%20Block.zip",
+        "filename": "SMM2 Dash Block.zip",
+        "size": 2848,
         "sha256": null,
         "dependencies": [
           "gps"
@@ -1852,42 +1890,6 @@
     ]
   },
   {
-    "name": "smwblocks-trampoline-block",
-    "aliases": [],
-    "section": "smwblocks",
-    "upstream_id": 41122,
-    "title": "Trampoline Block",
-    "authors": [
-      "HammerBrother"
-    ],
-    "tags": [
-      "boost",
-      "bounce",
-      "lorom",
-      "sa-1",
-      "uberasm needed"
-    ],
-    "description": "Inspired by NSMB's Bouncy Mushrooms in <a href=\"http://www.mariowiki.com/World_1-5_%28New_Super_Mario_Bros.%29\" rel=\"noopener nofollow\">World 1-5</a>.<br>\r\n<br>\r\nUnlike all other boost blocks, in order to bounce high, it requires the player to tap and hold the jump/spinjump button the instant they land on top of the block rather than also requiring just to hold the jump/spinjump button <i>before</i> landing.<br>\r\n<br>\r\nUses 3 bytes of freeram:<br>\r\n-!FreeRam_TimedJump is the margin of error range that allows the player to press a button within the window of time when bounced.<br>\r\n-!FreeRam_Ylow and !FreeRam_Yhi is a fix to prevent slightly higher jump.",
-    "latest_version": "v1.2",
-    "install_kind": "gps_block",
-    "versions": [
-      {
-        "upstream_id": 41122,
-        "title": "Trampoline Block",
-        "version": "v1.2",
-        "upstream_time": 1764281528,
-        "download_url": "https://dl.smwcentral.net/41122/Trampoline%20Block%20v1.2.zip",
-        "filename": "Trampoline Block v1.2.zip",
-        "size": 3023,
-        "sha256": null,
-        "dependencies": [
-          "gps"
-        ],
-        "install_kind": "gps_block"
-      }
-    ]
-  },
-  {
     "name": "smwblocks-walljump-blocks",
     "aliases": [],
     "section": "smwblocks",
@@ -1987,6 +1989,38 @@
     ]
   },
   {
+    "name": "smwgraphics-bald-mario",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 44154,
+    "title": "Bald Mario",
+    "authors": [
+      "Hammerer"
+    ],
+    "tags": [
+      "male",
+      "mario",
+      "player"
+    ],
+    "description": "Mario, but defeated by hair loss.<br>\r\n<br>\r\nThis is a full adaptation of SMWCentral Discord's <a href=\"https://bin.smwcentral.net/u/56714/Wig2.PNG\" rel=\"noopener nofollow\">:wig:</a> emote, useful for those who wanna flaunt Mario's shiny head. <br>\r\n<br>\r\n<b><span style=\"color: #0f93ff;\"><span style=\"color: #0f93ff;\">Notes</span></span></b><br>\r\n<ol><li>This gfx requires <b><a href=\"https://smwc.me/s/40241\" rel=\"noopener\">32x32 Player Tilemap Patch</a></b>. </li>\n<li>Doesn't require any custom palette.</li>\n<li>Includes overworld gfx as well.</li></ol><br>\r\nBeta version was released in the Winter 2025 C3, with less refinement. If you want to check that version, it's <a href=\"https://smwc.me/t/129338\" rel=\"noopener\">here</a>.",
+    "latest_version": "v1.0",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 44154,
+        "title": "Bald Mario",
+        "version": "v1.0",
+        "upstream_time": 1798055636,
+        "download_url": "https://dl.smwcentral.net/44154/Bald%20Mario%20%28v1.0%29.zip",
+        "filename": "Bald Mario (v1.0).zip",
+        "size": 15873,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
     "name": "smwgraphics-burnt-luigi",
     "aliases": [],
     "section": "smwgraphics",
@@ -2011,38 +2045,6 @@
         "download_url": "https://dl.smwcentral.net/43363/Burnt%20Luigi.zip",
         "filename": "Burnt Luigi.zip",
         "size": 15114,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
-    "name": "smwgraphics-burnt-mario",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 42876,
-    "title": "Burnt Mario",
-    "authors": [
-      "16-BitMario94"
-    ],
-    "tags": [
-      "male",
-      "mario",
-      "player"
-    ],
-    "description": "This is an expanded version of the castle #5 cutscene sprites in the original game. This also contains overworld sprites for burnt Mario.<br>\r\n<br>\r\nIf you're going to use please be sure to give credit.",
-    "latest_version": "2.1",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 42876,
-        "title": "Burnt Mario",
-        "version": "2.1",
-        "upstream_time": 1787877224,
-        "download_url": "https://dl.smwcentral.net/42876/burntmario.zip",
-        "filename": "burntmario.zip",
-        "size": 14976,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"
@@ -2270,6 +2272,36 @@
     ]
   },
   {
+    "name": "smwgraphics-custom-peach",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 44118,
+    "title": "Custom Peach",
+    "authors": [
+      "Ziz"
+    ],
+    "tags": [
+      "peach"
+    ],
+    "description": "Just some brighter and happyer version of princess Peach for you.",
+    "latest_version": "smwc-44118-1798053886",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 44118,
+        "title": "Custom Peach",
+        "version": "smwc-44118-1798053886",
+        "upstream_time": 1798053886,
+        "download_url": "https://dl.smwcentral.net/44118/Custom%20Princess.zip",
+        "filename": "Custom Princess.zip",
+        "size": 12762,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
     "name": "smwgraphics-custom-skeeter",
     "aliases": [],
     "section": "smwgraphics",
@@ -2430,162 +2462,6 @@
     ]
   },
   {
-    "name": "smwgraphics-goemon-new-age-shutsudou",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43059,
-    "title": "Goemon: New Age Shutsudou! - 100 Demons' Castle",
-    "authors": [
-      "Anorakun"
-    ],
-    "tags": [
-      "castle",
-      "eastern"
-    ],
-    "description": "The background seen in a castle filled with youkais, from Goemon: New Age Shutsudou!. It loops perfectly horizontally and vertically, meaning you can make really big levels with this graphic.<br>\r\n<br>\r\nA good fit for castle levels. ",
-    "latest_version": "smwc-43059-1787609717",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43059,
-        "title": "Goemon: New Age Shutsudou! - 100 Demons' Castle",
-        "version": "smwc-43059-1787609717",
-        "upstream_time": 1787609717,
-        "download_url": "https://dl.smwcentral.net/43059/Goemon%20New%20Age%20Shutsudou%21%20-%20100%20Demons%27%20Castle.zip",
-        "filename": "Goemon New Age Shutsudou%21 - 100 Demons%27 Castle.zip",
-        "size": 6597,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
-    "name": "smwgraphics-goemon-new-age-shutsudou-black-impact-battle",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43036,
-    "title": "Goemon: New Age Shutsudou! - Black Impact Battle",
-    "authors": [
-      "Anorakun"
-    ],
-    "tags": [
-      "eastern",
-      "grassland"
-    ],
-    "description": "The distant grassland scenary seen during the Black Impact battle from Goemon: New Age Shutsudou! Unlike the original, I took some creative liberties and looped the background so it can be usable in SMW.  Uses the last few colors of palette row 6, meaning your blocks are safe!<br>\r\n<br>\r\nA good fit for grasslands or \"when you are near a castle\" level.",
-    "latest_version": "smwc-43036-1787766336",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43036,
-        "title": "Goemon: New Age Shutsudou! - Black Impact Battle",
-        "version": "smwc-43036-1787766336",
-        "upstream_time": 1787766336,
-        "download_url": "https://dl.smwcentral.net/43036/Goemon%20New%20Age%20Shutsudou%21%20-%20Black%20Impact%20Battle.zip",
-        "filename": "Goemon New Age Shutsudou%21 - Black Impact Battle.zip",
-        "size": 6031,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
-    "name": "smwgraphics-goemon-new-age-shutsudou-file-select",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43069,
-    "title": "Goemon: New Age Shutsudou! - File Select",
-    "authors": [
-      "Anorakun"
-    ],
-    "tags": [
-      "abstract",
-      "bonus"
-    ],
-    "description": "The simple background seen in the file select screen from Goemon: New Age Shutsudou!. It has a digital / futuristic vibe.<br>\r\n<br>\r\nA good fit bonus levels. ",
-    "latest_version": "smwc-43069-1787704246",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43069,
-        "title": "Goemon: New Age Shutsudou! - File Select",
-        "version": "smwc-43069-1787704246",
-        "upstream_time": 1787704246,
-        "download_url": "https://dl.smwcentral.net/43069/Goemon%20New%20Age%20Shutsudou%21%20-%20File%20Select.zip",
-        "filename": "Goemon New Age Shutsudou%21 - File Select.zip",
-        "size": 6716,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
-    "name": "smwgraphics-goemon-new-age-shutsudou-hide-impact-battle",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43027,
-    "title": "Goemon: New Age Shutsudou! - Hide Impact Battle",
-    "authors": [
-      "Anorakun"
-    ],
-    "tags": [
-      "city",
-      "eastern",
-      "mechanical"
-    ],
-    "description": "The gorgeous sunset seen during the Hide Impact battle from Goemon: New Age Shutsudou!. Compared to the original version, I added a loop to the background, so it can be easily used in SMW.<br>\r\n<br>\r\nA good fit for city or sunset levels. ",
-    "latest_version": "smwc-43027-1787765910",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43027,
-        "title": "Goemon: New Age Shutsudou! - Hide Impact Battle",
-        "version": "smwc-43027-1787765910",
-        "upstream_time": 1787765910,
-        "download_url": "https://dl.smwcentral.net/43027/Goemon%20New%20Age%20Shutsudou%21%20-%20Hide%20Impact%20Battle.zip",
-        "filename": "Goemon New Age Shutsudou%21 - Hide Impact Battle.zip",
-        "size": 5995,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
-    "name": "smwgraphics-goemon-new-age-shutsudou-ice-tower-boss-room",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43070,
-    "title": "Goemon: New Age Shutsudou! - Ice Tower (Boss Room)",
-    "authors": [
-      "Anorakun"
-    ],
-    "tags": [
-      "castle",
-      "ice"
-    ],
-    "description": "The background seen when you fight the boss of the Ice Tower, from Goemon: New Age Shutsudou!.  Despite looking quite detailed, this graphic only uses 12 colors and one EXGFX file.<br>\r\n<br>\r\nA good fit for ice castles.",
-    "latest_version": "smwc-43070-1787704239",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43070,
-        "title": "Goemon: New Age Shutsudou! - Ice Tower (Boss Room)",
-        "version": "smwc-43070-1787704239",
-        "upstream_time": 1787704239,
-        "download_url": "https://dl.smwcentral.net/43070/Goemon%20New%20Age%20Shutsudou%21%20-%20Ice%20Tower%20%28Boss%20Room%29.zip",
-        "filename": "Goemon New Age Shutsudou%21 - Ice Tower (Boss Room).zip",
-        "size": 4521,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
     "name": "smwgraphics-gradius-iii-snes-font",
     "aliases": [],
     "section": "smwgraphics",
@@ -2642,37 +2518,6 @@
         "download_url": "https://dl.smwcentral.net/43103/Vocaloid%20-%20Hatsune%20Miku.zip",
         "filename": "Vocaloid - Hatsune Miku.zip",
         "size": 24797,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
-    "name": "smwgraphics-jumper-vt369-grassland",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43076,
-    "title": "Jumper (VT369) - Grassland",
-    "authors": [
-      "playagmes169"
-    ],
-    "tags": [
-      "grassland",
-      "ruins"
-    ],
-    "description": "The FG from Jumper, a bootleg reskin of Super Mario Bros. on the NES, made on the VT369. I had to compress the palettes into one, plus, I've added many tiles to make this tileset feel more \"complete\", basically turning this trash into something better, right?",
-    "latest_version": "smwc-43076-1787870872",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43076,
-        "title": "Jumper (VT369) - Grassland",
-        "version": "smwc-43076-1787870872",
-        "upstream_time": 1787870872,
-        "download_url": "https://dl.smwcentral.net/43076/jumpervt369grassland.zip",
-        "filename": "jumpervt369grassland.zip",
-        "size": 5073,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"
@@ -2837,31 +2682,29 @@
     ]
   },
   {
-    "name": "smwgraphics-mario-circuit",
+    "name": "smwgraphics-mario-and-luigi-as-mafia-gangsters",
     "aliases": [],
     "section": "smwgraphics",
-    "upstream_id": 43060,
-    "title": "Mario Circuit",
+    "upstream_id": 44090,
+    "title": "Mario and Luigi as Mafia Gangsters",
     "authors": [
-      "Dispace"
+      "Ziz"
     ],
     "tags": [
-      "city",
-      "mechanical",
-      "night"
+      "male"
     ],
-    "description": "This is C3 Summer 2026 re-published graphics set: \"Mario Circuit\" inspired, could fit on racetrack, racing, or challenge levels<br>\r\nBG variants:<br>\r\n-Fence<br>\r\n-with Garages<br>\r\n-Full \"Stadium\"<br>\r\nFG variant:<br>\r\n-Normal<br>\r\n-Swapped Red & Blue (see \"...swap.pal\" variants)<br>\r\nTime of Day Palette:<br>\r\n-Daytime (with Japan Spring, and Christmas variants)<br>\r\n-Autumn Sunset (swapped yellow & green, evening sky shading)<br>\r\n-Nighttime (only with Halloween variant)",
-    "latest_version": "smwc-43060-1787612931",
+    "description": "MAMA MIA! Just Mario and Luigi tanking a trip to their roots and dressed like true italian-american gangsters.",
+    "latest_version": "smwc-44090-1798056169",
     "install_kind": "asset_only",
     "versions": [
       {
-        "upstream_id": 43060,
-        "title": "Mario Circuit",
-        "version": "smwc-43060-1787612931",
-        "upstream_time": 1787612931,
-        "download_url": "https://dl.smwcentral.net/43060/SMWGFXmarioscircuit.zip",
-        "filename": "SMWGFXmarioscircuit.zip",
-        "size": 34013,
+        "upstream_id": 44090,
+        "title": "Mario and Luigi as Mafia Gangsters",
+        "version": "smwc-44090-1798056169",
+        "upstream_time": 1798056169,
+        "download_url": "https://dl.smwcentral.net/44090/Mafia-Gangster.zip",
+        "filename": "Mafia-Gangster.zip",
+        "size": 20855,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"
@@ -2901,37 +2744,6 @@
     ]
   },
   {
-    "name": "smwgraphics-mushrooms",
-    "aliases": [],
-    "section": "smwgraphics",
-    "upstream_id": 43074,
-    "title": "Mushrooms 2026",
-    "authors": [
-      "Broozer"
-    ],
-    "tags": [
-      "grassland",
-      "mushroom"
-    ],
-    "description": "A background with large mushroom platforms which would go well especially in grassland levels. It is a revamped version of <a href=\"https://www.smwcentral.net/?p=section&a=details&id=30494\" rel=\"noopener\">this submission</a>, 18 years forward, with a glossy, more refined art style, higher tile usage, three different variations and featuring both a Layer 2 and a Layer 3 part. Since the latter takes up the entire screen, if you intend to use it it is expected that you either replace the Layer 3 status bar with a sprite alternative (e.g. <a href=\"https://www.smwcentral.net/?p=section&a=details&id=12383\" rel=\"noopener\">1</a>, <a href=\"https://www.smwcentral.net/?p=section&a=details&id=24026\" rel=\"noopener\">2</a>, <a href=\"https://www.smwcentral.net/?p=section&a=details&id=28578\" rel=\"noopener\">3</a>) or disable it entirely (<a href=\"https://www.smwcentral.net/?p=section&a=details&id=40144\" rel=\"noopener\">1</a>, <a href=\"https://www.smwcentral.net/?p=section&a=details&id=28449\" rel=\"noopener\">2</a>).<br>\r\n<br>\r\nCredit is optional, but appreciated.",
-    "latest_version": "smwc-43074-1787871298",
-    "install_kind": "asset_only",
-    "versions": [
-      {
-        "upstream_id": 43074,
-        "title": "Mushrooms 2026",
-        "version": "smwc-43074-1787871298",
-        "upstream_time": 1787871298,
-        "download_url": "https://dl.smwcentral.net/43074/bg-mushrooms---2026.zip",
-        "filename": "bg-mushrooms---2026.zip",
-        "size": 11487,
-        "sha256": null,
-        "dependencies": [],
-        "install_kind": "asset_only"
-      }
-    ]
-  },
-  {
     "name": "smwgraphics-papyrus",
     "aliases": [],
     "section": "smwgraphics",
@@ -2955,6 +2767,68 @@
         "download_url": "https://dl.smwcentral.net/43981/Papyrus.zip",
         "filename": "Papyrus.zip",
         "size": 1134,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
+    "name": "smwgraphics-peachette",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 43565,
+    "title": "Peachette",
+    "authors": [
+      "Madhatter64"
+    ],
+    "tags": [
+      "npc"
+    ],
+    "description": "This GFX is technically ripped, but I made some minor alterations in the rip to make it more prettier! Also sry for the unrelated pic next to Peachette, I lwky couldn't get another pic that fits the 800x limitations.<br>\r\n<br>\r\nAlso you would have to tweak the extention bytes to have a 32x32 canvas for the NPC sprite and along with custom interactions in the<br>\r\n<a href=\"https://www.smwcentral.net/?p=section&a=details&id=42144\" rel=\"noopener\"> NPC sprites.</a><br>\r\n<br>\r\nThis was for a request from Bandicoot! No not the fox, the SMW ROM Hacker.<br>\r\nIt was fun creating it!<br>\r\n<a href=\"https://smwc.me/1672636\" rel=\"noopener\">Link to the request and the original sprite that I was requested to rip.<br>\r\n</a>",
+    "latest_version": "smwc-43565-1798055223",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 43565,
+        "title": "Peachette",
+        "version": "smwc-43565-1798055223",
+        "upstream_time": 1798055223,
+        "download_url": "https://dl.smwcentral.net/43565/PeachetteNPC_GFX.zip",
+        "filename": "PeachetteNPC_GFX.zip",
+        "size": 3398,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
+    "name": "smwgraphics-redrawn-styled-neo-piranha-plant-boss-parachute-muncher",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 43244,
+    "title": "Redrawn Styled Neo Piranha Plant Boss & Parachute Muncher",
+    "authors": [
+      "Moltz"
+    ],
+    "tags": [
+      "muncher",
+      "neo piranha plant",
+      "redrawn"
+    ],
+    "description": "Redrawn-styled graphics for <a href=\"https://smwc.me/s/43239\" rel=\"noopener\">Koopster's Neo Piranha Plant Boss + Parachute Muncher custom sprites</a> respectively.<br>\r\n<br>\r\nVariations are included depending on what palette you want the Neo Piranha Plant's head to use, as well what kind of fire projectile graphics are used when it attacks. As for the graphics used by the giant pipes seen in the previews, <a href=\"https://smwc.me/s/36608\" rel=\"noopener\">those can be found here.</a><br>\r\n<br>\r\nCredit's not required but heavily appreciated.",
+    "latest_version": "smwc-43244-1798052754",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 43244,
+        "title": "Redrawn Styled Neo Piranha Plant Boss & Parachute Muncher",
+        "version": "smwc-43244-1798052754",
+        "upstream_time": 1798052754,
+        "download_url": "https://dl.smwcentral.net/43244/Redrawn%20Neo%20Piranha%20Plant%20Boss%20%26%20Parachute%20Muncher.zip.zip",
+        "filename": "Redrawn Neo Piranha Plant Boss %26 Parachute Muncher.zip.zip",
+        "size": 11098,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"
@@ -3238,6 +3112,72 @@
     ]
   },
   {
+    "name": "smwgraphics-super-mario-world-pre-release-styled-bob-ombs",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 44269,
+    "title": "Super Mario World (Pre-release) Styled Bob-Ombs",
+    "authors": [
+      "wuffalo"
+    ],
+    "tags": [
+      "beta",
+      "bob-omb",
+      "para-bomb",
+      "patch needed"
+    ],
+    "description": "The vanilla Bob-Omb and Para-Bomb, edited to share the reflection on the <a href=\"https://tcrf.net/File:SMW_v-ram-yama_ChainChomp.png\" rel=\"noopener nofollow\">pre-release Chain Chomp</a>, and additional shading on Bob-Ombs in the Super Mario Maker series. Included also is the slightly larger variant from Super Mario Bros. 3, now with a more detailed wind-up key.<br>\r\n<br>\r\nYou will need to remap the Para-Bomb's and Bob-Omb in a bubble's palettes by using <a href=\"https://www.smwcentral.net/?p=section&a=details&id=14987\" rel=\"noopener\">STEAR</a> or <a href=\"https://www.smwcentral.net/?p=section&a=details&id=4585\" rel=\"noopener\">Tweaker.</a><br>\r\n<br>\r\nPlease give credit if used.",
+    "latest_version": "smwc-44269-1798173861",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 44269,
+        "title": "Super Mario World (Pre-release) Styled Bob-Ombs",
+        "version": "smwc-44269-1798173861",
+        "upstream_time": 1798173861,
+        "download_url": "https://dl.smwcentral.net/44269/bobombs.zip",
+        "filename": "bobombs.zip",
+        "size": 4173,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
+    "name": "smwgraphics-super-mario-world-pre-release-styled-goomba",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 44270,
+    "title": "Super Mario World (Pre-release) Styled Goomba",
+    "authors": [
+      "wuffalo"
+    ],
+    "tags": [
+      "beta",
+      "goomba",
+      "paragoomba",
+      "patch needed"
+    ],
+    "description": "Goomba, Para-Goomba and Flying Goomba, based on the <a href=\"https://tcrf.net/File:SMW_v-ram-night.CGX_Goomba.png\" rel=\"noopener nofollow\">pre-release front-facing version</a>, but now sideways.<br>\r\n<br>\r\nApply this <a href=\"https://www.smwcentral.net/?p=tweaks&a=details&id=246\" rel=\"noopener\">tweak</a> to use tile $C7 as the squish sprite.<br>\r\n<br>\r\nPlease give credit if used.",
+    "latest_version": "smwc-44270-1798173909",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 44270,
+        "title": "Super Mario World (Pre-release) Styled Goomba",
+        "version": "smwc-44270-1798173909",
+        "upstream_time": 1798173909,
+        "download_url": "https://dl.smwcentral.net/44270/goomba.zip",
+        "filename": "goomba.zip",
+        "size": 6769,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
     "name": "smwgraphics-super-mario-world-redrawn-s-world-map-graphics-pack",
     "aliases": [],
     "section": "smwgraphics",
@@ -3263,6 +3203,36 @@
         "download_url": "https://dl.smwcentral.net/43237/Redrawn%20Overworld%20Pack.zip",
         "filename": "Redrawn Overworld Pack.zip",
         "size": 114259,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
+    "name": "smwgraphics-super-mario-world-styled-desktop-icons",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 44087,
+    "title": "Super Mario World Styled Desktop Icons",
+    "authors": [
+      "Hooded Edge"
+    ],
+    "tags": [
+      "block"
+    ],
+    "description": "Was bored, so I made some custom blocks for use. They (mostly) use all the vanilla color slots available for tiles. As of now, they all act like Block 124 (aka the regular coin block), but you can customize it however you see fit in LM.<br>\r\n<br>\r\nOriginally, these were made as personal desktop icons, but I decided it's about time to finally port these into SMW. I'll probs make more down the road.<br>\r\n<br>\r\nBlocks included:<br>\r\nㅤ- Mozilla Firefox<br>\r\nㅤ- Fortnite<br>\r\nㅤ- Mega Man X<br>\r\nㅤ- Steam<br>\r\nㅤ- Unity<br>\r\nㅤ- Crunchyroll<br>\r\nㅤ- Netflix (old)<br>\r\nㅤ- Facebook<br>\r\nㅤ- Google Keep (modern)<br>\r\nㅤ- Google Keep (old)<br>\r\nㅤ- Opera (Browser)<br>\r\nㅤ- Reddit<br>\r\nㅤ- Twitter<br>\r\nㅤ- X<br>\r\nㅤ- YouTube<br>\r\nㅤ- Spotify<br>\r\nㅤ- Opera GX<br>\r\nㅤ- Logitech G Hub<br>\r\nㅤ- Instagram<br>\r\nㅤ- To-Do<br>\r\nㅤ- Media Buttons<br>\r\nㅤ- Folder",
+    "latest_version": "smwc-44087-1798056420",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 44087,
+        "title": "Super Mario World Styled Desktop Icons",
+        "version": "smwc-44087-1798056420",
+        "upstream_time": 1798056420,
+        "download_url": "https://dl.smwcentral.net/44087/SMW_Custom_Blocks.zip",
+        "filename": "SMW_Custom_Blocks.zip",
+        "size": 4028,
         "sha256": null,
         "dependencies": [],
         "install_kind": "asset_only"
@@ -3490,6 +3460,36 @@
     ]
   },
   {
+    "name": "smwgraphics-xequemater-s-cursive-font",
+    "aliases": [],
+    "section": "smwgraphics",
+    "upstream_id": 44001,
+    "title": "XequeMater´s Cursive Font",
+    "authors": [
+      "Xeque.Mater"
+    ],
+    "tags": [
+      "script"
+    ],
+    "description": "An adaptation of my real-life handwriting for the 7th day challenge of <a href=\"https://www.smwcentral.net/?p=viewthread&t=133700\" rel=\"noopener\">SMW Central's Advent 2026</a>.<br>\r\nIt´s cursive.",
+    "latest_version": "smwc-44001-1798054152",
+    "install_kind": "asset_only",
+    "versions": [
+      {
+        "upstream_id": 44001,
+        "title": "XequeMater´s Cursive Font",
+        "version": "smwc-44001-1798054152",
+        "upstream_time": 1798054152,
+        "download_url": "https://dl.smwcentral.net/44001/SMWCA26_D7%20-%20XMsCursiveFont.zip",
+        "filename": "SMWCA26_D7 - XMsCursiveFont.zip",
+        "size": 1196,
+        "sha256": null,
+        "dependencies": [],
+        "install_kind": "asset_only"
+      }
+    ]
+  },
+  {
     "name": "smwmusic-ambientjungle-mod",
     "aliases": [],
     "section": "smwmusic",
@@ -3688,7 +3688,7 @@
       "chase",
       "tense"
     ],
-    "description": "Requested by <span class=\"un-outer\" title=\"Zavok\"><span title=\"It's Zavok's 8-year anniversary today!\" class=\"icon icon-anniversary\"></span><a href=\"/?p=profile&amp;id=36942\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Zavok</a></span>.<br>\r\nIntro can be turned on and off by setting the INTRO setting in the MML.",
+    "description": "Requested by <span class=\"un-outer\" title=\"Zavok\"><a href=\"/?p=profile&amp;id=36942\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Zavok</a></span>.<br>\r\nIntro can be turned on and off by setting the INTRO setting in the MML.",
     "latest_version": "smwc-43124-1797288020",
     "install_kind": "add_music_k_music",
     "versions": [
@@ -3779,41 +3779,6 @@
     ]
   },
   {
-    "name": "smwmusic-deltarune-from-now-on-battle",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 42729,
-    "title": "Deltarune - From Now On (Battle 2)",
-    "authors": [
-      "PolyPlayer"
-    ],
-    "tags": [
-      "boss",
-      "industrial",
-      "space",
-      "upbeat"
-    ],
-    "description": "The main battle theme in Deltarune Chapter 4<br>\r\nWorks best in boss fights",
-    "latest_version": "smwc-42729-1795890535",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 42729,
-        "title": "Deltarune - From Now On (Battle 2)",
-        "version": "smwc-42729-1795890535",
-        "upstream_time": 1795890535,
-        "download_url": "https://dl.smwcentral.net/42729/Deltarune%20-%20From%20Now%20On%20%28Battle%202%29.zip",
-        "filename": "Deltarune - From Now On (Battle 2).zip",
-        "size": 88489,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
     "name": "smwmusic-dispace-troblex-kart-main-menu-beach-map",
     "aliases": [],
     "section": "smwmusic",
@@ -3854,32 +3819,70 @@
     ]
   },
   {
-    "name": "smwmusic-earthbound-battle-against-a-machine",
+    "name": "smwmusic-dragon-knight",
     "aliases": [],
     "section": "smwmusic",
-    "upstream_id": 43203,
-    "title": "EarthBound - Battle Against a Machine",
+    "upstream_id": 42984,
+    "title": "Dragon Knight 4 - Grow Light",
     "authors": [
-      "SiameseTwins"
+      "Fullcannon"
     ],
     "tags": [
-      "boss",
-      "chase",
-      "industrial",
+      "credits",
+      "cutscene",
       "space"
     ],
-    "description": "The machine battle song from Earthbound. Could fit a space battle level.",
-    "latest_version": "1.1",
+    "description": "Epilogue theme from Dragon Knight 4.",
+    "latest_version": "smwc-42984-1798216116",
     "install_kind": "add_music_k_music",
     "versions": [
       {
-        "upstream_id": 43203,
-        "title": "EarthBound - Battle Against a Machine",
-        "version": "1.1",
-        "upstream_time": 1794504497,
-        "download_url": "https://dl.smwcentral.net/43203/Earthbound%20-%20Battle%20Against%20a%20Machine.zip",
-        "filename": "Earthbound - Battle Against a Machine.zip",
-        "size": 41353,
+        "upstream_id": 42984,
+        "title": "Dragon Knight 4 - Grow Light",
+        "version": "smwc-42984-1798216116",
+        "upstream_time": 1798216116,
+        "download_url": "https://dl.smwcentral.net/42984/Dragon%20Knight%204%20-%20Grow%20Light.zip",
+        "filename": "Dragon Knight 4 - Grow Light.zip",
+        "size": 63508,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-eiffel",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42244,
+    "title": "Eiffel 65 - Blue (Da Ba Dee)",
+    "authors": [
+      "Captain 3"
+    ],
+    "tags": [
+      "abstract",
+      "bonus",
+      "credits",
+      "dark",
+      "industrial",
+      "mysterious",
+      "night",
+      "upbeat"
+    ],
+    "description": "At long last, I have returned and I have touched this port up! Now with slightly clearer vocals and better sampling.<br>\r\n<br>\r\nI can't wait to start on my next vocal port: Bad Apple! Keep an eye out these coming months :eyes:<br>\r\n<br>\r\nIncompatible with:<br>\r\n- Yoshi/Bonus End<br>\r\n- Thunder/Blaarg",
+    "latest_version": "smwc-42244-1798137398",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42244,
+        "title": "Eiffel 65 - Blue (Da Ba Dee)",
+        "version": "smwc-42244-1798137398",
+        "upstream_time": 1798137398,
+        "download_url": "https://dl.smwcentral.net/42244/Blue%20%28Da%20Ba%20Dee%29%202.zip",
+        "filename": "Blue (Da Ba Dee) 2.zip",
+        "size": 161427,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -4109,44 +4112,6 @@
         "download_url": "https://dl.smwcentral.net/42829/Cosmo%20Plant.zip",
         "filename": "Cosmo Plant.zip",
         "size": 94589,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-gravity-circuit",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 42510,
-    "title": "Gravity Circuit 2 - The Boys are Back! 🔴🟢  ~ Opening Stage (Remix)",
-    "authors": [
-      "Hooded Edge"
-    ],
-    "tags": [
-      "final",
-      "fire",
-      "industrial",
-      "mountain",
-      "tense",
-      "upbeat",
-      "urban"
-    ],
-    "description": "<center><img src=\"https://bin.smwcentral.net/u/23547/Kai%2B%2526%2BCable.webp\" alt=\"\"></center><br>\r\nDid an arrangement of <b><a href=\"https://youtu.be/w6qCiOE24SU\" rel=\"noopener nofollow\">Opening Stage</a></b> revealed in <a href=\"https://youtu.be/M_FeY9l1KqA\" rel=\"noopener nofollow\"><i>Gravity Circuit 2's</i> trailer</a>. I was hyped AF for a sequel to be announced (ft. <span style=\"color: #6ece4b;\">Cable</span>), and then Ninmark released the song on his YouTube channel, and I KNEW I HAD TO GET MY HANDS ON THAT INTRO STAGE THEME THE SECOND DOMINIC NINMARK DROPPED IT!!!<br>\r\n<br>\r\nGravity Circuit was 2023's GOTY for me, and it getting a sequel is exactly what this world needs!!!<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. Enables the voice clip, but sacrifices SMW-Compatibility (VOICE Enabled)ㅤ<span style=\"color: #C291EB;\">[Listening-Only]</span><br>\r\nㅤ2. Disables the voice clip & Decreases the Echo (VOICE Disabled)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span><br>\r\nㅤㅤ ♠  What's disabled:<br>\r\nㅤㅤㅤ  -  \"Bonus End\" (@7)<br>\r\nㅤㅤㅤ  -  Thunder SFX<br>\r\nㅤㅤㅤ  -  P-Switch<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable pitches for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. B Minor (Original Pitch)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span> <br>\r\nㅤ2. A Minor (Custom Pitch 1)<br>\r\nㅤ3. C Minor (Custom Pitch 2)",
-    "latest_version": "smwc-42510-1793456496",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 42510,
-        "title": "Gravity Circuit 2 - The Boys are Back! 🔴🟢  ~ Opening Stage (Remix)",
-        "version": "smwc-42510-1793456496",
-        "upstream_time": 1793456496,
-        "download_url": "https://dl.smwcentral.net/42510/Boys_Are_Back%21%2C_The.zip",
-        "filename": "Boys_Are_Back%21%2C_The.zip",
-        "size": 295821,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -4440,6 +4405,58 @@
     ]
   },
   {
+    "name": "smwmusic-masters-harukanaru-augusta",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42941,
+    "title": "Masters: Harukanaru Augusta 3 (Saturn) - Tutorial",
+    "authors": [
+      "Fullcannon"
+    ],
+    "tags": [
+      "athletic",
+      "cutscene",
+      "grassland",
+      "menu",
+      "mountain",
+      "sea",
+      "water"
+    ],
+    "description": "Tutorial guide theme as heard in the Sega Saturn port of Masters: Harukanaru Augusta 3.",
+    "latest_version": "smwc-42941-1798278490",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42941,
+        "title": "Masters: Harukanaru Augusta 3 (Saturn) - Tutorial",
+        "version": "smwc-42941-1798278490",
+        "upstream_time": 1798278490,
+        "download_url": "https://dl.smwcentral.net/42941/Masters%20Harukanaru%20Augusta%203%20%28SAT%29%20-%20Tutorial.zip",
+        "filename": "Masters Harukanaru Augusta 3 (SAT) - Tutorial.zip",
+        "size": 57917,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      },
+      {
+        "upstream_id": 42940,
+        "title": "Masters: Harukanaru Augusta 3 (Saturn) - Settings",
+        "version": "smwc-42940-1798278486",
+        "upstream_time": 1798278486,
+        "download_url": "https://dl.smwcentral.net/42940/Masters%20Harukanaru%20Augusta%203%20%28SAT%29%20-%20Settings.zip",
+        "filename": "Masters Harukanaru Augusta 3 (SAT) - Settings.zip",
+        "size": 73247,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
     "name": "smwmusic-neon-genesis-evangelion-a-cruel-angel-s-thesis",
     "aliases": [],
     "section": "smwmusic",
@@ -4509,6 +4526,74 @@
     ]
   },
   {
+    "name": "smwmusic-nishijin-pachinko-tengoku-vol",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42933,
+    "title": "Nishijin Pachinko Tengoku Vol. 2 - TEN2",
+    "authors": [
+      "Fullcannon"
+    ],
+    "tags": [
+      "bonus",
+      "castle",
+      "tense"
+    ],
+    "description": "TEN2 from Nishijin Pachinko Tengoku, one of the sequences reprised from it's prequel.",
+    "latest_version": "smwc-42933-1798215781",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42933,
+        "title": "Nishijin Pachinko Tengoku Vol. 2 - TEN2",
+        "version": "smwc-42933-1798215781",
+        "upstream_time": 1798215781,
+        "download_url": "https://dl.smwcentral.net/42933/Nishijin%20Pachinko%20Tengoku%20Vol.%202%20-%20TEN2.zip",
+        "filename": "Nishijin Pachinko Tengoku Vol. 2 - TEN2.zip",
+        "size": 99201,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-oettinger-bierspiel-champs",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42934,
+    "title": "Oettinger Bierspiel - Champs",
+    "authors": [
+      "Fullcannon"
+    ],
+    "tags": [
+      "castle",
+      "cave",
+      "sewer"
+    ],
+    "description": "Bartender music that serves beer to germans in OeTTINGER Bierspiel.",
+    "latest_version": "smwc-42934-1798215779",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42934,
+        "title": "Oettinger Bierspiel - Champs",
+        "version": "smwc-42934-1798215779",
+        "upstream_time": 1798215779,
+        "download_url": "https://dl.smwcentral.net/42934/OeTTINGER%20Bierspiel%20-%20Champs.zip",
+        "filename": "OeTTINGER Bierspiel - Champs.zip",
+        "size": 62709,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
     "name": "smwmusic-pachio-kun-special",
     "aliases": [],
     "section": "smwmusic",
@@ -4543,33 +4628,30 @@
     ]
   },
   {
-    "name": "smwmusic-page-dancing-man",
+    "name": "smwmusic-phalanx-ending",
     "aliases": [],
     "section": "smwmusic",
-    "upstream_id": 42931,
-    "title": "Page - Dancing Man",
+    "upstream_id": 42985,
+    "title": "Phalanx - Ending",
     "authors": [
       "Fullcannon"
     ],
     "tags": [
-      "abstract",
-      "industrial",
-      "night",
-      "upbeat",
-      "urban"
+      "credits",
+      "night"
     ],
-    "description": "As the title may imply, it is a very upbeat tracker module from swedish synthgroup PAGE.",
-    "latest_version": "smwc-42931-1794031165",
+    "description": "Ending from the SFC edition of Phalanx.",
+    "latest_version": "smwc-42985-1798216122",
     "install_kind": "add_music_k_music",
     "versions": [
       {
-        "upstream_id": 42931,
-        "title": "Page - Dancing Man",
-        "version": "smwc-42931-1794031165",
-        "upstream_time": 1794031165,
-        "download_url": "https://dl.smwcentral.net/42931/Page%20-%20Dancing%20Man.zip",
-        "filename": "Page - Dancing Man.zip",
-        "size": 41673,
+        "upstream_id": 42985,
+        "title": "Phalanx - Ending",
+        "version": "smwc-42985-1798216122",
+        "upstream_time": 1798216122,
+        "download_url": "https://dl.smwcentral.net/42985/Phalanx%20-%20Ending.zip",
+        "filename": "Phalanx - Ending.zip",
+        "size": 25803,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -4610,6 +4692,40 @@
         "download_url": "https://dl.smwcentral.net/42957/orpimence.zip",
         "filename": "orpimence.zip",
         "size": 34414,
+        "sha256": null,
+        "dependencies": [
+          "addmusick"
+        ],
+        "install_kind": "add_music_k_music"
+      }
+    ]
+  },
+  {
+    "name": "smwmusic-puzzle-master",
+    "aliases": [],
+    "section": "smwmusic",
+    "upstream_id": 42935,
+    "title": "Puzzle Master 2 SE - Fusion",
+    "authors": [
+      "Fullcannon"
+    ],
+    "tags": [
+      "chaotic",
+      "forest",
+      "mysterious"
+    ],
+    "description": "Short and perplexing fusion tune from Puzzle Master, including cowbells and guitars.",
+    "latest_version": "smwc-42935-1798215839",
+    "install_kind": "add_music_k_music",
+    "versions": [
+      {
+        "upstream_id": 42935,
+        "title": "Puzzle Master 2 SE - Fusion",
+        "version": "smwc-42935-1798215839",
+        "upstream_time": 1798215839,
+        "download_url": "https://dl.smwcentral.net/42935/Puzzle%20Master%202%20SE%20-%20Fusion.zip",
+        "filename": "Puzzle Master 2 SE - Fusion.zip",
+        "size": 48135,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -4684,74 +4800,6 @@
         "download_url": "https://dl.smwcentral.net/42952/discdog.zip",
         "filename": "discdog.zip",
         "size": 33355,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-romancing-saga",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 42367,
-    "title": "Romancing SaGa 3 - Trade Off",
-    "authors": [
-      "Samantha"
-    ],
-    "tags": [
-      "bonus",
-      "castle",
-      "switch palace"
-    ],
-    "description": "A fun, bouncy song from Romancing SaGa 3",
-    "latest_version": "smwc-42367-1794536799",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 42367,
-        "title": "Romancing SaGa 3 - Trade Off",
-        "version": "smwc-42367-1794536799",
-        "upstream_time": 1794536799,
-        "download_url": "https://dl.smwcentral.net/42367/Trade%20Off.zip",
-        "filename": "Trade Off.zip",
-        "size": 33019,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-snoopy-concert-evening-forest",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 42980,
-    "title": "Snoopy Concert - Evening Forest",
-    "authors": [
-      "Fullcannon"
-    ],
-    "tags": [
-      "dark",
-      "forest",
-      "night"
-    ],
-    "description": "Evening Forest/Schroeder stage 7 from Snoopy Concert.",
-    "latest_version": "smwc-42980-1794847154",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 42980,
-        "title": "Snoopy Concert - Evening Forest",
-        "version": "smwc-42980-1794847154",
-        "upstream_time": 1794847154,
-        "download_url": "https://dl.smwcentral.net/42980/Snoopy%20Concert%20-%20Evening%20Forest.zip",
-        "filename": "Snoopy Concert - Evening Forest.zip",
-        "size": 38351,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -4999,34 +5047,33 @@
     ]
   },
   {
-    "name": "smwmusic-tiger-mission-high-score",
+    "name": "smwmusic-touch-typing-now-music",
     "aliases": [],
     "section": "smwmusic",
-    "upstream_id": 42575,
-    "title": "Tiger Mission - High Score",
+    "upstream_id": 42936,
+    "title": "Touch Typing NoW! - Music 1",
     "authors": [
-      "YoungsVideos44"
+      "Fullcannon"
     ],
     "tags": [
-      "ambient",
       "calm",
-      "credits",
-      "night",
-      "overworld",
-      "space"
+      "forest",
+      "grassland",
+      "menu",
+      "town"
     ],
-    "description": "A calm, soothing track best used for overworlds and credits.<br>\r\nThe high score theme from the Commodore 64 game Tiger Mission, composed by Johannes Bjerregaard.<br>\r\nThis port is specifically based off the remix by Drax (Thomas Mogensen), which was used for the Fairstars MP3 Recorder keygen.<br>\r\nAlso known as Infinitode 2 - DQ4.",
-    "latest_version": "smwc-42575-1793463071",
+    "description": "First out of five background music tracks selectable from 3D TippTrainer/Touch Typing NoW!, a software to learn typing with in a variety of languages.",
+    "latest_version": "smwc-42936-1798215843",
     "install_kind": "add_music_k_music",
     "versions": [
       {
-        "upstream_id": 42575,
-        "title": "Tiger Mission - High Score",
-        "version": "smwc-42575-1793463071",
-        "upstream_time": 1793463071,
-        "download_url": "https://dl.smwcentral.net/42575/Tiger%20Mission%20High%20Score.zip",
-        "filename": "Tiger Mission High Score.zip",
-        "size": 22447,
+        "upstream_id": 42936,
+        "title": "Touch Typing NoW! - Music 1",
+        "version": "smwc-42936-1798215843",
+        "upstream_time": 1798215843,
+        "download_url": "https://dl.smwcentral.net/42936/Touch%20Typing%20NoW%21%20-%20Music%201.zip",
+        "filename": "Touch Typing NoW%21 - Music 1.zip",
+        "size": 75461,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -5066,46 +5113,6 @@
         "download_url": "https://dl.smwcentral.net/42959/rogad.zip",
         "filename": "rogad.zip",
         "size": 36870,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-touhou-koumakyou-the-embodiment-of-the-scarlet-devil-danza-de-la-mente-locked-girl-the-girl-s-secret-room-remix",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 42581,
-    "title": "Touhou Koumakyou ~ the Embodiment of the Scarlet Devil - Danza de la Mente 📕 ~ Locked Girl ~ The Girl's Secret Room (Remix)",
-    "authors": [
-      "Hooded Edge"
-    ],
-    "tags": [
-      "abstract",
-      "castle",
-      "cave",
-      "ghost house",
-      "ice",
-      "night",
-      "spooky",
-      "tense",
-      "upbeat"
-    ],
-    "description": "<center><span style=\"font-size: 18pt;\"><span style=\"color: #BF91ED;\">❝ <i>𝐋𝐞𝐭'𝐬 𝐬𝐞𝐞... 𝐇𝐨𝐰 𝐭𝐨 𝐭𝐚𝐤𝐞 𝐨𝐮𝐭 𝐭𝐡𝐞 𝐛𝐥𝐚𝐜𝐤 𝐭𝐡𝐢𝐧𝐠 𝐢𝐧 𝐟𝐫𝐨𝐧𝐭 𝐨𝐟 𝐦𝐞<br>\r\n𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐡𝐚𝐯𝐢𝐧𝐠 𝐭𝐨 𝐝𝐨 𝐚𝐧𝐲𝐭𝐡𝐢𝐧𝐠...</i> ❞</span></span><br>\r\nㅤ<span style=\"font-size: 8pt;\">- Patchouli Knowledge, <i>東方紅魔郷 〜 the Embodiment of Scarlet Devil</i> (2002)</span><br>\r\n<br>\r\nㅤㅤ<img src=\"https://bin.smwcentral.net/u/23547/Patchouli%2BKnowledge.webp\" alt=\"\"></center><br>\r\n<br>\r\nDid an arrangement of Patchouli Knowledge's theme song, <b><a href=\"https://youtu.be/ygyraTutBJg\" rel=\"noopener nofollow\">Locked Girl ~</a> <a href=\"https://youtu.be/5uMMEUzoP60\" rel=\"noopener nofollow\">The Girl's</a> <a href=\"https://youtu.be/5Rda4JOvYNI \" rel=\"noopener nofollow\">Secret Room</a></b>, from <i>Touhou 6 Kōmakyō ~ the Embodiment of Scarlet Devil</i> in celebration for the <a href=\"https://youtu.be/gTYdXwuIr84\" rel=\"noopener nofollow\">Touhou 6 Remake</a> announcement!! Realized I only have (technically) two more songs to do (one more boss theme in particular), and I thought to start on that!! Only thing was I had a hard time deciding what to do for Patchouli's theme given I find it kinda repetitious (it's easily my least favorite of the boss themes in Touhou 6), but then I remembered that the 7/4 time signature exists, and that's how this came to be.<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. Original Volume, but sacrifices SMW-Compatibility (OG Volume)ㅤ<span style=\"color: #C291EB;\">[Listening-Only]</span><br>\r\nㅤ2. Decreased Volume (LOWER Volume)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span><br>\r\nㅤㅤ ♠  What's disabled:<br>\r\nㅤㅤㅤ  -  \"Bonus End\" (@7)<br>\r\nㅤㅤㅤ  -  \"P-Switch\" (@12) <span style=\"color: #3DDA8D;\">← (\"CRONO Bongo.brr\" is in its place in case you really need it)</span><br>\r\nㅤㅤㅤ  -  Thunder SFX<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable pitches for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. G Minor w/ Major Detune (Original Pitch)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span> <br>\r\nㅤ2. G# Minor (Custom Pitch)<br>\r\nㅤ3. G Minor (<a href=\"https://youtu.be/5Rda4JOvYNI\" rel=\"noopener nofollow\">Scarlet Weather Rhapsody</a> Pitch)<br>\r\nㅤ4. A Minor (<a href=\"https://youtu.be/ygyraTutBJg\" rel=\"noopener nofollow\">Koumakyou</a> Pitch)<br>\r\nㅤ5. A# Minor (<a href=\"https://youtu.be/_Ngek8PHNx4\" rel=\"noopener nofollow\">Azure Reflections</a> Pitch)",
-    "latest_version": "smwc-42581-1793461078",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 42581,
-        "title": "Touhou Koumakyou ~ the Embodiment of the Scarlet Devil - Danza de la Mente 📕 ~ Locked Girl ~ The Girl's Secret Room (Remix)",
-        "version": "smwc-42581-1793461078",
-        "upstream_time": 1793461078,
-        "download_url": "https://dl.smwcentral.net/42581/Danza%20de%20la%20Mente.zip",
-        "filename": "Danza de la Mente.zip",
-        "size": 464345,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -5181,7 +5188,7 @@
       "town",
       "urban"
     ],
-    "description": "An original composition by Tudd in the style of Pokémon Black and White. It has a cozy and comforting vibe to me.<br>\r\n<br>\r\nI discovered this song after <span class=\"un-outer\" title=\"Ruberjig\"><a href=\"/?p=profile&amp;id=12896\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Ruberjig</a></span> shared it back in like 2019, and it's been quite special to me ever since. It feels so good to have been able to port it after so long.<br>\r\n<br>\r\nTo that effect, while I usually try to avoid chord samples and just work with the channel space I have, I felt like omitting chord notes wouldn't have done this song justice. And to think I wanted to make the accordion lead out of a pitchmod instrument.<br>\r\n<br>\r\nYou can listen to the original <a href=\"https://soundcloud.com/tuddmusic/lemhi-forest\" rel=\"noopener nofollow\">here</a>.",
+    "description": "An original composition by Tudd in the style of Pokémon Black and White. It has a cozy and comforting vibe to me.<br>\r\n<br>\r\nI discovered this song after <span class=\"un-outer\" title=\"Ruberjig\"><a href=\"/?p=profile&amp;id=12896\" style=\"color: #339933;\" class=\"un\" rel=\"noopener\">Ruberjig</a></span> shared it back in like 2019, and it's been quite special to me ever since. It feels so good to have been able to port it after so long.<br>\r\n<br>\r\nTo that effect, while I usually try to avoid chord samples and just work with the channel space I have, I felt like omitting chord notes wouldn't have done this song justice. And to think I wanted to make the accordion lead out of a pitchmod instrument.<br>\r\n<br>\r\nYou can listen to the original <a href=\"https://soundcloud.com/tuddmusic/lemhi-forest\" rel=\"noopener nofollow\">here</a>.",
     "latest_version": "smwc-42956-1796067324",
     "install_kind": "add_music_k_music",
     "versions": [
@@ -5202,30 +5209,35 @@
     ]
   },
   {
-    "name": "smwmusic-tyler-the-creator-i-thought-you-wanted-to-dance-intro",
+    "name": "smwmusic-undertale-amalgam",
     "aliases": [],
     "section": "smwmusic",
-    "upstream_id": 42229,
-    "title": "Tyler, The Creator - I THOUGHT YOU WANTED TO DANCE (Intro)",
+    "upstream_id": 42881,
+    "title": "Undertale - Amalgam",
     "authors": [
-      "Papangu"
+      "Kevin",
+      "Lazy"
     ],
     "tags": [
-      "beach",
-      "overworld"
+      "abstract",
+      "boss",
+      "chaotic",
+      "chase",
+      "spooky",
+      "tense"
     ],
-    "description": "reference port: <a href=\"https://youtu.be/ZKjIHQxG_3Q?t=259\" rel=\"noopener nofollow\">https://youtu.be/ZKjIHQxG_3Q?t=259</a><br>\r\n04:19 to 04:45<br>\r\n<br>\r\nI did what I could, it's cool<br>\r\n<br>\r\n;== UPDATE ==;<br>\r\n02/13 - Official release<br>\r\n<br>\r\n04/20 - I reposted this because I edited it and added some things here<br>\r\n;====;",
-    "latest_version": "smwc-42229-1795889958",
+    "description": "Originally released by Lazy at C3 summer 2024, I only optimized it a bit and submitted it with his blessing.<br>\r\nNot compatible with Yoshi, thunder and bonus game.",
+    "latest_version": "smwc-42881-1797928285",
     "install_kind": "add_music_k_music",
     "versions": [
       {
-        "upstream_id": 42229,
-        "title": "Tyler, The Creator - I THOUGHT YOU WANTED TO DANCE (Intro)",
-        "version": "smwc-42229-1795889958",
-        "upstream_time": 1795889958,
-        "download_url": "https://dl.smwcentral.net/42229/itywtd_intro.zip",
-        "filename": "itywtd_intro.zip",
-        "size": 32748,
+        "upstream_id": 42881,
+        "title": "Undertale - Amalgam",
+        "version": "smwc-42881-1797928285",
+        "upstream_time": 1797928285,
+        "download_url": "https://dl.smwcentral.net/42881/Undertale%20-%20Amalgam.zip",
+        "filename": "Undertale - Amalgam.zip",
+        "size": 94921,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -5263,46 +5275,6 @@
         "download_url": "https://dl.smwcentral.net/43166/X-Men%20-%20Mutant%20Apocalypse%20~%20Theme%20of%20Psylocke.zip",
         "filename": "X-Men - Mutant Apocalypse ~ Theme of Psylocke.zip",
         "size": 61999,
-        "sha256": null,
-        "dependencies": [
-          "addmusick"
-        ],
-        "install_kind": "add_music_k_music"
-      }
-    ]
-  },
-  {
-    "name": "smwmusic-zelda-ii-the-adventure-of-link-a-ritual-for-blood-palace-medley-remix",
-    "aliases": [],
-    "section": "smwmusic",
-    "upstream_id": 42688,
-    "title": "Zelda II: The Adventure of Link - A Ritual for Blood 🩸 ~ Palace Medley (Remix)",
-    "authors": [
-      "Hooded Edge"
-    ],
-    "tags": [
-      "athletic",
-      "castle",
-      "chase",
-      "dark",
-      "final",
-      "ruins",
-      "spooky",
-      "temple",
-      "tense"
-    ],
-    "description": "<center><span style=\"font-size: 18pt;\"><span style=\"color: #FC5C4B;\">❝ <b>𝐆𝐀𝐌𝐄 𝐎𝐕𝐄𝐑<br>\r\n<br>\r\n𝐑𝐄𝐓𝐔𝐑𝐍 𝐎𝐅 𝐆𝐀𝐍𝐎𝐍</b> ❞</span></span><br>\r\nㅤ<span style=\"font-size: 8pt;\">- <i>Zelda II: The Adventure of Link </i> (1987)</span><br>\r\n<br>\r\n<img src=\"https://bin.smwcentral.net/u/23547/Link.webp\" alt=\"\"></center><br>\r\n<br>\r\nDid a medley arrangement of the <b><a href=\"https://youtu.be/W-VUVvvlQK8\" rel=\"noopener nofollow\">Palace</a></b> (aka <b><a href=\"https://youtu.be/8mGqDeOIDpc\" rel=\"noopener nofollow\">Temple</a></b>) & <b><a href=\"https://youtu.be/sWcVUZJaZ54\" rel=\"noopener nofollow\">Great Palace</a></b> (aka <b><a href=\"https://youtu.be/FRSO4M-3eRA\" rel=\"noopener nofollow\">Great Temple</a></b>) themes from <i>Zelda II: The Adventure of Link</i>. Despite its infamy, Zelda II is one of my favorite entries in the franchise (I love sidescrollers way more than any man should), and its two temple themes have been highlight tracks of the game, so I thought I'd cook this one. Took some clear inspiration both the Smash Melee / Brawl Renditions with elements of the original in there too!!<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable versions for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. Original Echo Delay & Background Wind Enabled, but sacrifices SMW-Compatibility (OG Echo & WIND Enabled)ㅤ<span style=\"color: #C291EB;\">[Listening-Only]</span><br>\r\nㅤ2. Decreased Echo Delay & Background Wind Enabled (LOWER Echo & WIND Enabled)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span><br>\r\nㅤㅤ ♠  What's disabled:<br>\r\nㅤㅤㅤ  -  \"Bonus End\" (@7)<br>\r\nㅤㅤㅤ  -  Yoshi SFX (@15)<br>\r\nㅤㅤㅤ  -  Thunder SFX<br>\r\nㅤ3. Decreased Echo Delay & Background Wind Disabled (LOWER Echo & WIND Disabled)<br>\r\nㅤㅤ ♠  What's disabled:<br>\r\nㅤㅤㅤ  -  \"Bonus End\" (@7)<br>\r\nㅤㅤㅤ  -  Yoshi SFX (@15)<br>\r\nㅤㅤㅤ  -  Thunder SFX<br>\r\n<br>\r\n<span style=\"font-size: 16pt;\"><span style=\"color: #66FFE3;\"><u>There are also customizable pitches for this song that you can adjust in the song's txt file:</u></span></span><br>\r\nㅤ1. G Minor (Original Pitch)ㅤ<span style=\"color: #F4576E;\">[turned on by default]</span> <br>\r\nㅤ2. A Minor (<a href=\"https://youtu.be/sWcVUZJaZ54\" rel=\"noopener nofollow\">Great Palace</a> Pitch)<br>\r\nㅤ3. F Minor (Custom Pitch 1)",
-    "latest_version": "smwc-42688-1794848080",
-    "install_kind": "add_music_k_music",
-    "versions": [
-      {
-        "upstream_id": 42688,
-        "title": "Zelda II: The Adventure of Link - A Ritual for Blood 🩸 ~ Palace Medley (Remix)",
-        "version": "smwc-42688-1794848080",
-        "upstream_time": 1794848080,
-        "download_url": "https://dl.smwcentral.net/42688/Ritual%20for%20Blood%2C%20A.zip",
-        "filename": "Ritual for Blood%2C A.zip",
-        "size": 451005,
         "sha256": null,
         "dependencies": [
           "addmusick"
@@ -5714,7 +5686,7 @@
       "lorom",
       "sa-1"
     ],
-    "description": "Added a bit more documentation, Thank <span class=\"un-outer\" title=\"lx5\"><a href=\"/?p=profile&amp;id=12344\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">lx5</a></span> for that.<br>\r\n<br>\r\nDo you want to change some of the original ending's enemy sprite data without fuss? This should be the patch for the job, Included is a oversight fix regarding palette and tile data in the original enemy ending data.<br>\r\n<br>\r\nEnjoy.",
+    "description": "Added a bit more documentation, Thank <span class=\"un-outer\" title=\"lx5\"><a href=\"/?p=profile&amp;id=12344\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">lx5</a></span> for that.<br>\r\n<br>\r\nDo you want to change some of the original ending's enemy sprite data without fuss? This should be the patch for the job, Included is a oversight fix regarding palette and tile data in the original enemy ending data.<br>\r\n<br>\r\nEnjoy.",
     "latest_version": "0.04",
     "install_kind": "asar_patch",
     "versions": [
@@ -6154,7 +6126,7 @@
       "lorom",
       "sa-1"
     ],
-    "description": "Ever want to use SMW's castle destruction cutscenes or credits, but didn't want to have Mario fight a boss to trigger them? Or you wanted more bosses that trigger the secret exit? This patch enables both of those. With this, you can trigger the vanilla cutscenes from any exit and have up to 128 levels that trigger a secret exit when defeating a boss.<br>\r\n<br>\r\nCredit not required, but appreciated!<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #219431;\" title=\"Felix Navidad\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
+    "description": "Ever want to use SMW's castle destruction cutscenes or credits, but didn't want to have Mario fight a boss to trigger them? Or you wanted more bosses that trigger the secret exit? This patch enables both of those. With this, you can trigger the vanilla cutscenes from any exit and have up to 128 levels that trigger a secret exit when defeating a boss.<br>\r\n<br>\r\nCredit not required, but appreciated!<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #339933;\" title=\"Felix Navidad\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
     "latest_version": "V1.0",
     "install_kind": "asar_patch",
     "versions": [
@@ -6225,7 +6197,7 @@
       "sa-1",
       "sprite"
     ],
-    "description": "For some reason, nobody's ever made a patch to optimize the original 'FinishOAMWrite' at $01B7BB, despite a significantly more optimized version of it by <span class=\"un-outer\" title=\"Akaginite\"><a href=\"/?p=profile&amp;id=8691\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Akaginite</a></span> being included with PIXI, so I, <span class=\"un-outer\" title=\"DrAnas\"><a href=\"/?p=profile&amp;id=25222\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">DrAnas</a></span>, decided to simply port the code in patch form here!<br>\r\n<br>\r\nI quickly tested it in a vanilla ROM and saw no major issues, but noticed a far better performance, particular in the area in 'Groovy' where there's two volcano lotuses and four pokeys, all 5 tiles long with Yoshi on-screen. Of course, this will alleviate a lot of the slowdown from 'No More Sprite Tile Limits' constantly scanning for free OAM slots. However, I would recommend FastROM for possibly better perf as well!<br>\r\n<br>\r\nPlease don't credit me for this patch, but credit <span class=\"un-outer\" title=\"Akaginite\"><a href=\"/?p=profile&amp;id=8691\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Akaginite</a></span> instead as they're responsible for the original optimized code; I simply commented whatever I could understand.",
+    "description": "For some reason, nobody's ever made a patch to optimize the original 'FinishOAMWrite' at $01B7BB, despite a significantly more optimized version of it by <span class=\"un-outer\" title=\"Akaginite\"><a href=\"/?p=profile&amp;id=8691\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Akaginite</a></span> being included with PIXI, so I, <span class=\"un-outer\" title=\"DrAnas\"><a href=\"/?p=profile&amp;id=25222\" style=\"color: #339933;\" class=\"un\" rel=\"noopener\">DrAnas</a></span>, decided to simply port the code in patch form here!<br>\r\n<br>\r\nI quickly tested it in a vanilla ROM and saw no major issues, but noticed a far better performance, particular in the area in 'Groovy' where there's two volcano lotuses and four pokeys, all 5 tiles long with Yoshi on-screen. Of course, this will alleviate a lot of the slowdown from 'No More Sprite Tile Limits' constantly scanning for free OAM slots. However, I would recommend FastROM for possibly better perf as well!<br>\r\n<br>\r\nPlease don't credit me for this patch, but credit <span class=\"un-outer\" title=\"Akaginite\"><a href=\"/?p=profile&amp;id=8691\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Akaginite</a></span> instead as they're responsible for the original optimized code; I simply commented whatever I could understand.",
     "latest_version": "V1.0.2",
     "install_kind": "asar_patch",
     "versions": [
@@ -6760,7 +6732,7 @@
       "status bar",
       "tile"
     ],
-    "description": "This is a status bar hack that does the following:<br>\r\n<br>\r\n<ul>\r\n<li>Allows a non-ASM programmer to modify each and every tile in the 5 lines comprising the status bar. You can change any tile not modified by <span class=\"un-outer\" title=\"Smallhacker\"><span title=\"Smallhacker donated $80.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=75\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">Smallhacker</a></span>'s Status Bar editor tool or using the provided hex-edit patch <kbd>ModifySMWVanillaTiles.asm</kbd>.</li>\r\n<li>(advanced version only) Allows a non-ASM programmer to move the various counters (time, score, lives, coins, ect) anywhere on the status bar with ease. Also allows one to move the item box item anywhere on the screen (does not affect where it drops).</li>\r\n<li>Allows ASM programmers to change the tiles (and properties of those tiles) in their own custom sprites/patches/ect much more easily. No longer are you limited to the old 55 tiles; now it's 160 (a 32x5 grid of 8x8 tiles)</li>\r\n</ul><br>\r\n<br>\r\nComes with a compatibility and an advanced version. The compatibility version uses the old RAM addresses in addition to the new, so stuff like the newbie's custom boss should still work.<br>\r\nThe advanced version completely bypasses the old ram addresses and a few routines along with being much faster.<br>\r\n<br>\r\nSee readme for updates.",
+    "description": "This is a status bar hack that does the following:<br>\r\n<br>\r\n<ul>\r\n<li>Allows a non-ASM programmer to modify each and every tile in the 5 lines comprising the status bar. You can change any tile not modified by <span class=\"un-outer\" title=\"Smallhacker\"><span title=\"Smallhacker donated $80.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=75\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">Smallhacker</a></span>'s Status Bar editor tool or using the provided hex-edit patch <kbd>ModifySMWVanillaTiles.asm</kbd>.</li>\r\n<li>(advanced version only) Allows a non-ASM programmer to move the various counters (time, score, lives, coins, ect) anywhere on the status bar with ease. Also allows one to move the item box item anywhere on the screen (does not affect where it drops).</li>\r\n<li>Allows ASM programmers to change the tiles (and properties of those tiles) in their own custom sprites/patches/ect much more easily. No longer are you limited to the old 55 tiles; now it's 160 (a 32x5 grid of 8x8 tiles)</li>\r\n</ul><br>\r\n<br>\r\nComes with a compatibility and an advanced version. The compatibility version uses the old RAM addresses in addition to the new, so stuff like the newbie's custom boss should still work.<br>\r\nThe advanced version completely bypasses the old ram addresses and a few routines along with being much faster.<br>\r\n<br>\r\nSee readme for updates.",
     "latest_version": "2.2.2",
     "install_kind": "asar_patch",
     "versions": [
@@ -6831,7 +6803,7 @@
       "switch blocks",
       "switch palace"
     ],
-    "description": "Inspired by <span class=\"un-outer\" title=\"Ragey\"><a href=\"/?p=profile&amp;id=232\" style=\"color: #d91e00;\" class=\"un unavailable inactive\" rel=\"noopener\">Ragey</a></span>'s <a href=\"https://smwc.me/s/35347\" rel=\"noopener\">Six Pack</a>, this patch adds a custom prompt for toggling the switch palace switches. You can have the switches available from the beginning, or you can make them unlockable for toggling based on an event.<br>\r\n<br>\r\nUseful for contest collabs, debugging purposes, or hacks that want to play around with the possibilities togglable switch blocks provide.<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #219431;\" title=\"Felix Navidad\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
+    "description": "Inspired by <span class=\"un-outer\" title=\"Ragey\"><a href=\"/?p=profile&amp;id=232\" style=\"color: #d91e00;\" class=\"un unavailable inactive\" rel=\"noopener\">Ragey</a></span>'s <a href=\"https://smwc.me/s/35347\" rel=\"noopener\">Six Pack</a>, this patch adds a custom prompt for toggling the switch palace switches. You can have the switches available from the beginning, or you can make them unlockable for toggling based on an event.<br>\r\n<br>\r\nUseful for contest collabs, debugging purposes, or hacks that want to play around with the possibilities togglable switch blocks provide.<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #339933;\" title=\"Felix Navidad\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
     "latest_version": "V1.0.1",
     "install_kind": "asar_patch",
     "versions": [
@@ -7123,7 +7095,7 @@
       "sa-1",
       "volcano lotus"
     ],
-    "description": "A volcano lotus that flies in the same pattern as platform for hammer brother, and spits hammers.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Daizo Dee Von\"><span title=\"Helper\" class=\"icon icon-helper\"></span><a href=\"/?p=profile&amp;id=11520\" style=\"color: #219431;\" title=\"SMW Custom Boss: Daizoken\" class=\"un\" rel=\"noopener\">Daizo Dee Von</a></span> during Winter C3 2023.",
+    "description": "A volcano lotus that flies in the same pattern as platform for hammer brother, and spits hammers.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Daizo Dee Von\"><span title=\"Helper\" class=\"icon icon-helper\"></span><a href=\"/?p=profile&amp;id=11520\" style=\"color: #339933;\" title=\"SMW Custom Boss: Daizoken\" class=\"un\" rel=\"noopener\">Daizo Dee Von</a></span> during Winter C3 2023.",
     "latest_version": "V1.0.1",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -7135,40 +7107,6 @@
         "download_url": "https://dl.smwcentral.net/42753/AmazingFlyinHammerLotusV1.0.1.zip",
         "filename": "AmazingFlyinHammerLotusV1.0.1.zip",
         "size": 4995,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
-    "name": "smwsprites-background-fireworks",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42057,
-    "title": "Background Fireworks",
-    "authors": [
-      "Koopster"
-    ],
-    "tags": [
-      "lorom",
-      "pacifist",
-      "sa-1"
-    ],
-    "description": "A version of the fireworks seen in the credits that can be used as vanity in a regular level. They won't make the player invisible and will spawn behind the foreground. You can disable the sound effects and either disable or customise the background color flashing in the .asm file.<br>\r\n<br>\r\nDespite being a normal sprite, this works like a generator by spawning fireworks regularly. If the extra bit is set, this acts as a fireworks disabler instead. Place either version at the <b>very start</b> of the level to ensure it takes a low sprite slot, or it may cause other sprites to become invisible! Certain cluster sprites, such as Sumo Brother flames and Boo ceilings, are prone to having issues with this, so avoid them. Other than that, this should be (mostly) safe to use.<br>\r\n<br>\r\nIf not using SA-1, <a href=\"https://smwc.me/s/40702\" rel=\"noopener\">No More Sprite Tile Limits</a> is an absolute requirement.",
-    "latest_version": "smwc-42057-1783430550",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42057,
-        "title": "Background Fireworks",
-        "version": "smwc-42057-1783430550",
-        "upstream_time": 1783430550,
-        "download_url": "https://dl.smwcentral.net/42057/fireworks.zip",
-        "filename": "fireworks.zip",
-        "size": 10221,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -7216,47 +7154,6 @@
     ]
   },
   {
-    "name": "smwsprites-better-creating-eating-block-snakes",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42209,
-    "title": "Better Creating/Eating Block Snakes",
-    "authors": [
-      "leod"
-    ],
-    "tags": [
-      "block",
-      "block snake",
-      "block snakes",
-      "creating",
-      "eating",
-      "lorom",
-      "pacifist",
-      "sa-1",
-      "snake",
-      "snakes"
-    ],
-    "description": "This submission includes two sprites:<br>\r\n<ul><li>The improved Creating/Eating Block Snakes themselves</li>\n<li>A custom \"shooter\", that spawns pairs of the main sprite</li></ul><br>\r\nBoth sprites are highly customizable and the paths are entirely determined by blocks you put in the level using Lunar Magic.<br>\r\nFor this reason, this sprite includes a .map16 file with one row of blocks the sprite can interact with, namely:<br>\r\n<ul><li>turning left/right</li>\n<li>turning either direction depending on the ON/OFF switch</li>\n<li>changing speeds</li>\n<li>terminating the snake</li></ul><br>\r\nThere's also a .dsc file that displays a description for the blocks in Lunar Magic, so you don't have to constantly reference the sprite's asm file to see what block does what.<br>\r\n<br>\r\nInfo on how to properly insert the blocks and the .dsc, along with lots of customization options, are in bettersnakes.asm.",
-    "latest_version": "v1.2.1",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42209,
-        "title": "Better Creating/Eating Block Snakes",
-        "version": "v1.2.1",
-        "upstream_time": 1777991202,
-        "download_url": "https://dl.smwcentral.net/42209/bettersnake_v1.2.1.zip",
-        "filename": "bettersnake_v1.2.1.zip",
-        "size": 10958,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
     "name": "smwsprites-bird",
     "aliases": [],
     "section": "smwsprites",
@@ -7282,6 +7179,43 @@
         "download_url": "https://dl.smwcentral.net/42802/OW%20Bird.zip",
         "filename": "OW Bird.zip",
         "size": 1726,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-bouncing-paragaloomba-smw-paragoomba",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43869,
+    "title": "Bouncing Paragaloomba (SMW Paragoomba)",
+    "authors": [
+      "RussianMan"
+    ],
+    "tags": [
+      "bouncing",
+      "enemy",
+      "galoomba",
+      "goomba",
+      "lorom",
+      "sa-1"
+    ],
+    "description": "This is a disassembly of sprite 10 in SMW, Bouncing Paragaloomba (SMW Paragoomba).",
+    "latest_version": "smwc-43869-1798037527",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43869,
+        "title": "Bouncing Paragaloomba (SMW Paragoomba)",
+        "version": "smwc-43869-1798037527",
+        "upstream_time": 1798037527,
+        "download_url": "https://dl.smwcentral.net/43869/BouncingParagaloombaDisassembly.zip",
+        "filename": "BouncingParagaloombaDisassembly.zip",
+        "size": 5363,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -7341,7 +7275,7 @@
       "lorom",
       "sa-1"
     ],
-    "description": "This is a recreation of the famous Homing Bullet Bill seen in many hacks. Affectionately dubbed the \"Brutal Bill\", as it is based on a sprite made by <span class=\"un-outer\" title=\"carol\"><a href=\"/?p=profile&amp;id=685\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">carol</a></span> and debuted in Brutal Mario.<br>\r\n<br>\r\nThis was made partially because <span class=\"un-outer\" title=\"carol\"><a href=\"/?p=profile&amp;id=685\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">carol</a></span>'s was never released with his explicit permission, and is considered a leaked resource. It uses none of <span class=\"un-outer\" title=\"carol\"><a href=\"/?p=profile&amp;id=685\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">carol</a></span>'s code, so it's not 1:1, but it is close enough that most people will never notice.<br>\r\n<br>\r\nThis sprite was also posted to <a href=\"https://www.patreon.com/posts/160317962\" rel=\"noopener nofollow\">my Patreon</a>. Should anything happen to this submission, it can be found there as well.",
+    "description": "This is a recreation of the famous Homing Bullet Bill seen in many hacks. Affectionately dubbed the \"Brutal Bill\", as it is based on a sprite made by <span class=\"un-outer\" title=\"carol\"><a href=\"/?p=profile&amp;id=685\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">carol</a></span> and debuted in Brutal Mario.<br>\r\n<br>\r\nThis was made partially because <span class=\"un-outer\" title=\"carol\"><a href=\"/?p=profile&amp;id=685\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">carol</a></span>'s was never released with his explicit permission, and is considered a leaked resource. It uses none of <span class=\"un-outer\" title=\"carol\"><a href=\"/?p=profile&amp;id=685\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">carol</a></span>'s code, so it's not 1:1, but it is close enough that most people will never notice.<br>\r\n<br>\r\nThis sprite was also posted to <a href=\"https://www.patreon.com/posts/160317962\" rel=\"noopener nofollow\">my Patreon</a>. Should anything happen to this submission, it can be found there as well.",
     "latest_version": "1.1",
     "install_kind": "pixi_sprite",
     "versions": [
@@ -7470,43 +7404,6 @@
     ]
   },
   {
-    "name": "smwsprites-chasing-hidden-rex",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42452,
-    "title": "Chasing & Hidden Rex",
-    "authors": [
-      "RussianMan"
-    ],
-    "tags": [
-      "chase",
-      "enemy",
-      "invincible",
-      "lorom",
-      "rex",
-      "sa-1"
-    ],
-    "description": "This is a Rex that chases you, like Disco Shell. In fact, it can be set to flash and become invulnerable to stomps.<br>\r\nIt can also be set to remain \"hidden\" untill player comes close.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Roberto zampari\"><a href=\"/?p=profile&amp;id=1508\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Roberto zampari</a></span>, <span class=\"un-outer\" title=\"zacmario\"><a href=\"/?p=profile&amp;id=25159\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">zacmario</a></span> and <span class=\"un-outer\" title=\"Ganbare-Lucifer\"><a href=\"/?p=profile&amp;id=21984\" style=\"color: #219431;\" title=\"Ganbare-Greenmas\" class=\"un\" rel=\"noopener\">Ganbare-Lucifer</a></span>.",
-    "latest_version": "1.2.1",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42452,
-        "title": "Chasing & Hidden Rex",
-        "version": "1.2.1",
-        "upstream_time": 1780252358,
-        "download_url": "https://dl.smwcentral.net/42452/ChasinRex.zip",
-        "filename": "ChasinRex.zip",
-        "size": 9306,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
     "name": "smwsprites-coin-game-cloud-s-coin",
     "aliases": [],
     "section": "smwsprites",
@@ -7577,42 +7474,6 @@
     ]
   },
   {
-    "name": "smwsprites-custom-smw-like-iggy-boss",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42637,
-    "title": "Custom SMW-Like Iggy Boss",
-    "authors": [
-      "Major Flare"
-    ],
-    "tags": [
-      "boss",
-      "enemy",
-      "iggy",
-      "lorom",
-      "sa-1"
-    ],
-    "description": "Video: <a href=\"https://www.youtube.com/watch?v=scEE-jSWcC0\" rel=\"noopener nofollow\">LINK</a><br>\r\n<br>\r\nThis is a custom Iggy Boss I coded for Mario's Enigmatic Tales. A rather simple boss that can be used in earlier worlds.<br>\r\n<br>\r\nSpecial thanks to <span class=\"un-outer\" title=\"Sonikku\"><span title=\"Sonikku donated $5.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=1291\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Sonikku</a></span> for the graphics (ripped from MFGG). Credit is always a plus for the code.",
-    "latest_version": "smwc-42637-1783173142",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42637,
-        "title": "Custom SMW-Like Iggy Boss",
-        "version": "smwc-42637-1783173142",
-        "upstream_time": 1783173142,
-        "download_url": "https://dl.smwcentral.net/42637/SMW%20Custom%20Iggy%20Boss.zip",
-        "filename": "SMW Custom Iggy Boss.zip",
-        "size": 10074,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
     "name": "smwsprites-custom-water-bubble",
     "aliases": [],
     "section": "smwsprites",
@@ -7650,34 +7511,31 @@
     ]
   },
   {
-    "name": "smwsprites-customizable-lemmy-wendy",
+    "name": "smwsprites-customizable-boo-cloud",
     "aliases": [],
     "section": "smwsprites",
-    "upstream_id": 42636,
-    "title": "Customizable Lemmy/Wendy",
+    "upstream_id": 43466,
+    "title": "Customizable Boo Cloud",
     "authors": [
-      "Fernap"
+      "Koopster"
     ],
     "tags": [
-      "boss",
-      "koopaling",
-      "lemmy",
+      "boo",
       "lorom",
-      "sa-1",
-      "wendy"
+      "sa-1"
     ],
-    "description": "A customizable Lemmy/Wendy boss based on the disassembly by <span class=\"un-outer\" title=\"yoshicookiezeus\"><a href=\"/?p=profile&amp;id=3805\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">yoshicookiezeus</a></span>. Features include:<br>\r\n<br>\r\n- Set the number of hits to kill the boss<br>\r\n- Very flexible method of giving spawn positions and patterns for the boss and their dummies (can be used in levels larger than one screen)<br>\r\n- Support for autoscroll fights, including manual tweaking of cycle timings<br>\r\n- Upside down spawns<br>\r\n- Flexible interaction behavior between the boss/dummies and Mario/carriable sprites/fireballs<br>\r\n- Support for custom graphics<br>\r\n- And more (see the readme and config file for a full list)",
-    "latest_version": "1.1",
+    "description": "An improved version of the reappearing ghosts. It places the boo buddies randomly instead of using two set patterns, no longer stops interacting when wrapping to the next screen, no longer keeps fading in and out while the game is paused and features controllable density and intervals. Sprite D2 can be used to turn them off like the vanilla sprite.<br>\r\n<br>\r\nMake sure to insert the custom_cloud_boo.asm cluster sprite and to write its number in the !custom_cloud_boo_num define of the normal sprite for this to work correctly.",
+    "latest_version": "smwc-43466-1797967601",
     "install_kind": "pixi_sprite",
     "versions": [
       {
-        "upstream_id": 42636,
-        "title": "Customizable Lemmy/Wendy",
-        "version": "1.1",
-        "upstream_time": 1783172277,
-        "download_url": "https://dl.smwcentral.net/42636/CustomLemmyWendy1.1.zip",
-        "filename": "CustomLemmyWendy1.1.zip",
-        "size": 23135,
+        "upstream_id": 43466,
+        "title": "Customizable Boo Cloud",
+        "version": "smwc-43466-1797967601",
+        "upstream_time": 1797967601,
+        "download_url": "https://dl.smwcentral.net/43466/customizable_boo_cloud.zip",
+        "filename": "customizable_boo_cloud.zip",
+        "size": 5666,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -7712,77 +7570,6 @@
         "download_url": "https://dl.smwcentral.net/43168/disappearing_rock_platform.zip",
         "filename": "disappearing_rock_platform.zip",
         "size": 2411,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
-    "name": "smwsprites-electricity",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42369,
-    "title": "Electricity",
-    "authors": [
-      "mikeyk"
-    ],
-    "tags": [
-      "electricity",
-      "enemy",
-      "lorom",
-      "sa-1"
-    ],
-    "description": "\"Electricity\" sprite by <span class=\"un-outer\" title=\"mikeyk\"><a href=\"/?p=profile&amp;id=155\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">mikeyk</a></span> converted to PIXI, I've also included the spark GFX from SMB2.",
-    "latest_version": "smwc-42369-1778887684",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42369,
-        "title": "Electricity",
-        "version": "smwc-42369-1778887684",
-        "upstream_time": 1778887684,
-        "download_url": "https://dl.smwcentral.net/42369/electricity.zip",
-        "filename": "electricity.zip",
-        "size": 5105,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
-    "name": "smwsprites-explosive-dry-bones",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42639,
-    "title": "Explosive Dry Bones",
-    "authors": [
-      "TheXander"
-    ],
-    "tags": [
-      "dry bones",
-      "explosion",
-      "extended",
-      "lorom",
-      "sa-1"
-    ],
-    "description": "Explosive Dry Bones:<br>\r\n<br>\r\nDescription: This are a variant version of the Dry Bones, that acts like the SMW ones, but when the player stomp him and he are showing the crumble animation, he will start flashing and explode.<br>\r\n<br>\r\nFeatures:<br>\r\nPIXI Support/Compatibility.<br>\r\nSA-1 Support/Compatibility.<br>\r\nJSON Support.<br>\r\nA documentation (Readme) file.<br>\r\nAllow customize the sprite easily with a bunch of defines!<br>\r\n<br>\r\nMore details are in the included \"Readme\" file.<br>\r\n<br>\r\n<a href=\"https://www.smwcentral.net/?p=viewthread&t=126154&page=1&pid=1630493#p1630493\" rel=\"noopener\">Requested</a> by <span class=\"un-outer\" title=\"Anorakun\"><span title=\"Staff Member\" class=\"icon icon-staff\"></span><a href=\"/?p=profile&amp;id=42525\" style=\"color: #fe1d02;\" class=\"un\" rel=\"noopener\">Anorakun</a></span>",
-    "latest_version": "V1.1",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42639,
-        "title": "Explosive Dry Bones",
-        "version": "V1.1",
-        "upstream_time": 1783174906,
-        "download_url": "https://dl.smwcentral.net/42639/Explosive%20Dry%20Bones%20V1.1.zip",
-        "filename": "Explosive Dry Bones V1.1.zip",
-        "size": 15207,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -7860,45 +7647,6 @@
         "download_url": "https://dl.smwcentral.net/42731/Fire_Magikoopa.zip",
         "filename": "Fire_Magikoopa.zip",
         "size": 3949,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
-    "name": "smwsprites-floor-button",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42073,
-    "title": "Floor Button",
-    "authors": [
-      "HammerBrother"
-    ],
-    "tags": [
-      "custom triggers",
-      "exanimation",
-      "lorom",
-      "on-off",
-      "p-switch",
-      "pacifist",
-      "sa-1",
-      "switch"
-    ],
-    "description": "A custom floor button switch sprite I made (flatter than a P-switch) that includes several features:<br>\r\n<ul><li>Flip on/off switch (including toggling and 1-way)</li>\n<li>Flip blue/silver P-switch (including toggling and 1-way)</li>\n<li>Flip Custom triggers (exanimation, toggle and 1-way)</li>\n<li>Flip switch palace flags (toggle and 1-way)</li>\n<li>Mario vs Donkey Kong colored switches (exanimation's manuel triggers)</li>\n<li>Emit signal that does something based on what block the signal travels into</li></ul><br>\r\n<br>\r\nBasically, this is the custom sprite version of my <a href=\"https://www.smwcentral.net/?p=section&a=details&id=4845\" rel=\"noopener\">16x8 block switch</a> I made long ago.",
-    "latest_version": "v1.5.2",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42073,
-        "title": "Floor Button",
-        "version": "v1.5.2",
-        "upstream_time": 1777572519,
-        "download_url": "https://dl.smwcentral.net/42073/FloorButton_v_1_5_2.zip",
-        "filename": "FloorButton_v_1_5_2.zip",
-        "size": 301783,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -8077,6 +7825,91 @@
         "download_url": "https://dl.smwcentral.net/43248/growing%20vine%20disassembly%20v1.3.zip",
         "filename": "growing vine disassembly v1.3.zip",
         "size": 4741,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-hammer-bro",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 42752,
+    "title": "Hammer Bro",
+    "authors": [
+      "DrAnas",
+      "Sonikku",
+      "Von Fahrenheit"
+    ],
+    "tags": [
+      "bros",
+      "brother",
+      "enemy",
+      "extended sprites",
+      "hammer",
+      "hammer bro",
+      "hammer bros",
+      "hammer brother",
+      "lorom",
+      "sa-1",
+      "smb 3",
+      "smb3",
+      "super mario bros 3",
+      "throw"
+    ],
+    "description": "A Hammer Bro from Super Mario Bros. 3. It walks back and forth and sometimes jumps high between blocks. It frequently throws hammers in Mario's direction.",
+    "latest_version": "v2.0",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 42752,
+        "title": "Hammer Bro",
+        "version": "v2.0",
+        "upstream_time": 1798067861,
+        "download_url": "https://dl.smwcentral.net/42752/smb3_hammer_bro_update.zip",
+        "filename": "smb3_hammer_bro_update.zip",
+        "size": 9647,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-heavy-fire-bro",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43241,
+    "title": "Heavy Fire Bro",
+    "authors": [
+      "Koopster",
+      "Sonikku"
+    ],
+    "tags": [
+      "bros",
+      "enemy",
+      "fire",
+      "fireball",
+      "lorom",
+      "sa-1"
+    ],
+    "description": "A Heavy Fire Bro from Super Mario Maker 2. It acts as a Sledge Bro from Super Mario Bros. 3, but throws large fireballs instead of hammers.",
+    "latest_version": "V1.0.1",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43241,
+        "title": "Heavy Fire Bro",
+        "version": "V1.0.1",
+        "upstream_time": 1797954566,
+        "download_url": "https://dl.smwcentral.net/43241/HeavyFireBro.zip",
+        "filename": "HeavyFireBro.zip",
+        "size": 9611,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -8305,6 +8138,42 @@
     ]
   },
   {
+    "name": "smwsprites-neo-piranha-plant-boss",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43239,
+    "title": "Neo Piranha Plant Boss",
+    "authors": [
+      "Koopster"
+    ],
+    "tags": [
+      "boss",
+      "lorom",
+      "muncher",
+      "piranha plant",
+      "sa-1"
+    ],
+    "description": "<a href=\"https://pk.muncher.se/resources/neo_piranha_plant.bps\" rel=\"noopener nofollow\">Try a playable demo!</a><br>\r\n<br>\r\nA piranha plant boss inspired by the old Giant Piranha Boss by <span class=\"un-outer\" title=\"dahnamics\"><a href=\"/?p=profile&amp;id=3879\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">dahnamics</a></span>. The boss behavior is divided in two phases:<br>\r\n<br>\r\n1) Stem phase: The plant comes out on a stem of variable height, performing a number of attacks before retreating. The attacks it can do are:<br>\r\n<br>\r\na) up shot fireballs: shooting up fireballs with gravity in a predictable pattern;<br>\r\nb) aimed fireballs: shooting fireballs directly at the player;<br>\r\nc) munchutes toss: tossing munchutes (parachute munchers) that stay on the ground for a while until eventually vanishing.<br>\r\n<br>\r\n2) Free phase: The plant is freed from its stem and starts jumping out of pipes to try to bite the player. Before jumping, it flickers between pipes at a variable speed and hides until it jumps out of the last pipe it flickered on. It repeats this process until flipping in mid-air and getting stuck on a pipe, at which point it can be stomped on by the player.<br>\r\n<br>\r\nIn the neo_piranha_plant_defines.asm file you can configure the number of hit points, how many attacks and which attacks are performed, various speeds, timers and more. Some settings are health dependent, so you can make the boss become harder as its health diminishes.<br>\r\n<br>\r\nThe enclosed graphics are adapted from <a href=\"https://mfgg.net/index.php?act=resdb&param=02&c=1&id=33580\" rel=\"noopener nofollow\">a spritesheet at Mario Fan Games Galaxy</a> by Squishy Rex. Give credit to them!<br>\r\n<br>\r\nAs a small bonus, setting the extra bit will let you place a munchute! Unlike in the battle, they will never expire if placed.",
+    "latest_version": "smwc-43239-1797979615",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43239,
+        "title": "Neo Piranha Plant Boss",
+        "version": "smwc-43239-1797979615",
+        "upstream_time": 1797979615,
+        "download_url": "https://dl.smwcentral.net/43239/neo_piranha_plant.zip",
+        "filename": "neo_piranha_plant.zip",
+        "size": 19762,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
     "name": "smwsprites-npcs",
     "aliases": [],
     "section": "smwsprites",
@@ -8336,42 +8205,6 @@
         "download_url": "https://dl.smwcentral.net/42144/NPCs_v4.5.zip",
         "filename": "NPCs_v4.5.zip",
         "size": 75467,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
-    "name": "smwsprites-optimized-banzai-bill",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42451,
-    "title": "Optimized Banzai Bill",
-    "authors": [
-      "imamelia"
-    ],
-    "tags": [
-      "banzai bill",
-      "bullet",
-      "disassembly",
-      "lorom",
-      "sa-1"
-    ],
-    "description": "This is an edited disassembly of sprite 9F in SMW, the Banzai Bill. I also made it able to go either direction if the extra bit is set (the original one doesn't show up at all when the player comes from the other direction).  This sprite draws 16 tiles, so it requires the No Sprite Tile Limits patch; even sprite memory setting 04, which was used with the original Banzai Bill, doesn't seem to work.",
-    "latest_version": "1.13",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42451,
-        "title": "Optimized Banzai Bill",
-        "version": "1.13",
-        "upstream_time": 1780115761,
-        "download_url": "https://dl.smwcentral.net/42451/Banzai%20Bill.zip",
-        "filename": "Banzai Bill.zip",
-        "size": 3180,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -8493,78 +8326,6 @@
     ]
   },
   {
-    "name": "smwsprites-para-spiny-flies-in-an-ellipse-pattern",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42179,
-    "title": "Para-spiny, Flies in an Ellipse Pattern",
-    "authors": [
-      "Arinsu",
-      "Koopster"
-    ],
-    "tags": [
-      "enemy",
-      "flying",
-      "lorom",
-      "sa-1",
-      "spiny"
-    ],
-    "description": "A winged Spiny which flies in an elliptic range (can also be circular), controlled by the extra bytes.<br>\r\n<br>\r\nDedicated to <span class=\"un-outer\" title=\"Koopster\"><span title=\"Koopster donated $5.00.\" class=\"icon icon-donor\"></span><span title=\"Staff Member\" class=\"icon icon-staff\"></span><a href=\"/?p=profile&amp;id=17663\" style=\"color: #95fd61;\" class=\"un\" rel=\"noopener\">Koopster</a></span> who made the graphics routine (and the original Para-spiny).",
-    "latest_version": "V1.0.1",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42179,
-        "title": "Para-spiny, Flies in an Ellipse Pattern",
-        "version": "V1.0.1",
-        "upstream_time": 1777647176,
-        "download_url": "https://dl.smwcentral.net/42179/Elliptic%20Para-Spiny.zip",
-        "filename": "Elliptic Para-Spiny.zip",
-        "size": 3141,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
-    "name": "smwsprites-parachute-thwomp",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42640,
-    "title": "Parachute Thwomp",
-    "authors": [
-      "Von Fahrenheit"
-    ],
-    "tags": [
-      "enemy",
-      "lorom",
-      "sa-1",
-      "thwomp"
-    ],
-    "description": "Exactly what it says on the tin. It's a Thwomp with a tiny parachute.<br>\r\n<br>\r\nRequested for the Strongest Sprite Workshop 2020 by <span class=\"un-outer\" title=\"Sammmoo\"><a href=\"/?p=profile&amp;id=40236\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Sammmoo</a></span>.",
-    "latest_version": "1.1",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42640,
-        "title": "Parachute Thwomp",
-        "version": "1.1",
-        "upstream_time": 1783176214,
-        "download_url": "https://dl.smwcentral.net/42640/parachute%20thwomp.zip",
-        "filename": "parachute thwomp.zip",
-        "size": 6597,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
     "name": "smwsprites-parakoopas",
     "aliases": [],
     "section": "smwsprites",
@@ -8590,6 +8351,45 @@
         "download_url": "https://dl.smwcentral.net/42800/ow_parakoopasV1.0.1.zip",
         "filename": "ow_parakoopasV1.0.1.zip",
         "size": 5209,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-piledriver-micro-goomba",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43063,
+    "title": "Piledriver Micro-Goomba",
+    "authors": [
+      "DrAnas",
+      "Sonikku"
+    ],
+    "tags": [
+      "block",
+      "desert",
+      "enemy",
+      "lorom",
+      "micro-goomba",
+      "piledriver micro-goomba",
+      "sa-1"
+    ],
+    "description": "This is the Piledriver Micro-Goomba from SMB3 which is seen in some Desert world levels. The sprite has been ported from SMB3's code directly, but with some changes to the code to add more functionality.<br>\r\n<br>\r\nThe intent is that the \"disguised\" block will be ExAnimated with Brick Block graphics, however these are not provided. Instead, they will use the Turn Block graphics in SP1.<br>\r\n<br>\r\nThe 8x8 Goomba is by default tile 7F in SP3, but you can easily change this as needed.<br>\r\n<br>\r\nNOTE: The Micro-Goomba's downward velocity can reach x70 when falling, which is known to create issues with SMW's default object collision.<br>\r\nFrom certain heights, the sprite sprite can clip through the floors that are not entirely solid, such as tile 100.<br>\r\nTo better mitigate the chance of this occurring, it is recommended to use this sprite in areas where flat, entirely solid ground is the expected terrain for it to travel on.<br>\r\n<br>\r\nI opted not to fix this, as it'd require a lower downward Y speed or multiple instances of the object collision routine would need to be run.<br>\r\nIf you want to lower the Y speed, you can do so by changing line 307 (a \"CMP #$70\").",
+    "latest_version": "v2.0.1",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43063,
+        "title": "Piledriver Micro-Goomba",
+        "version": "v2.0.1",
+        "upstream_time": 1798060175,
+        "download_url": "https://dl.smwcentral.net/43063/PileDriver_MicroGoomba_Update.zip",
+        "filename": "PileDriver_MicroGoomba_Update.zip",
+        "size": 11019,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -8632,44 +8432,6 @@
     ]
   },
   {
-    "name": "smwsprites-pot",
-    "aliases": [],
-    "section": "smwsprites",
-    "upstream_id": 42618,
-    "title": "Pot",
-    "authors": [
-      "wiiqwertyuiop"
-    ],
-    "tags": [
-      "breakable",
-      "lorom",
-      "pacifist",
-      "pot",
-      "sa-1",
-      "shatter",
-      "vase"
-    ],
-    "description": "This is a 16x16 pot sprite. Mario can stand on it, push it, and pick it up to move it. When he drops it, it will break and spawn another sprite. It must spawn on a solid tile.<br>\r\n<br>\r\nIt uses its extra bytes to determine which sprite it should spawn (they can be set in the Add Sprite Manual dialog with the \"Extension\" field). The first byte (first two digits) determines the sprite number to spawn (get it either from the Add Sprites Window or from PIXI's list.txt). The next digit determines <a href=\"https://smwc.me/m/smw/ram/7E14C8\" rel=\"noopener\">which status</a> the sprite should spawn in (if unsure, use 1). The fourth digit is the extra bit of the sprite to spawn. 0 and 1 spawn a normal sprite with its extra bit clear or set, 2 and 3 spawn a custom sprite with its extra bit clear or set (just like the Extra Bits field from the Add Sprite Manual dialog). For example, extension 8010 would spawn vanilla sprite 80 (a key) in status 1 with its extra bit clear. 0583 would spawn custom sprite 05 in status 8 with its extra bit set. If you set the sprite number to FF, the pot will shatter without spawning anything.<br>\r\n<br>\r\nIf the extra bit of the pot is set, then it'll randomly leave nothing behind, or spawn one of two sprites. The second sprite is defined in the extension after the first one (in the same format). For example, a pot with its extra bit set and extension 80110582 would either spawn nothing, a key in status 1 with its extra bit set, or custom sprite 05 in status 8 with its extra bit clear.<br>\r\n<br>\r\nCheck the ASM file for customization options. The included graphics use Mario's palette and come from <a href=\"https://www.smwcentral.net/?p=section&a=details&id=14160\" rel=\"noopener\">BlackSabbath's SMB2 tileset</a>.",
-    "latest_version": "smwc-42618-1782820599",
-    "install_kind": "pixi_sprite",
-    "versions": [
-      {
-        "upstream_id": 42618,
-        "title": "Pot",
-        "version": "smwc-42618-1782820599",
-        "upstream_time": 1782820599,
-        "download_url": "https://dl.smwcentral.net/42618/Pot_Remodded.zip",
-        "filename": "Pot_Remodded.zip",
-        "size": 6239,
-        "sha256": null,
-        "dependencies": [
-          "pixi"
-        ],
-        "install_kind": "pixi_sprite"
-      }
-    ]
-  },
-  {
     "name": "smwsprites-shyguy-snifit",
     "aliases": [],
     "section": "smwsprites",
@@ -8699,6 +8461,84 @@
         "download_url": "https://dl.smwcentral.net/43087/smb2_shyguyV1.1.1.zip",
         "filename": "smb2_shyguyV1.1.1.zip",
         "size": 30516,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-sir-shovalot",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43280,
+    "title": "Sir Shovalot",
+    "authors": [
+      "Koopster"
+    ],
+    "tags": [
+      "enemy",
+      "lorom",
+      "pacifist",
+      "sa-1"
+    ],
+    "description": "An entity that walks slowly until it sights the player and charges to push them away. It acts as a solid block, so it cannot hurt or be normally hurt by the player, but it can be killed by a cape twirl or a thrown object.<br>\r\n<br>\r\nThe accompanying graphics are by <span class=\"un-outer\" title=\"Astrakitu\"><a href=\"/?p=profile&amp;id=25405\" style=\"color: #339933;\" title=\"SUBZEROKOSMIA\" class=\"un\" rel=\"noopener\">Astrakitu</a></span> / <a href=\"https://www.smbxgame.com/forums/viewtopic.php?t=29888\" rel=\"noopener nofollow\">FNC2002</a>. Give credit to them!",
+    "latest_version": "V1.0.1",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43280,
+        "title": "Sir Shovalot",
+        "version": "V1.0.1",
+        "upstream_time": 1797896762,
+        "download_url": "https://dl.smwcentral.net/43280/sir_shovalot.zip",
+        "filename": "sir_shovalot.zip",
+        "size": 7484,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-sledge-bro",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43086,
+    "title": "Sledge Bro",
+    "authors": [
+      "DrAnas",
+      "Sonikku"
+    ],
+    "tags": [
+      "bros",
+      "brother",
+      "enemy",
+      "extended sprites",
+      "hammer",
+      "lorom",
+      "sa-1",
+      "smb 3",
+      "smb3",
+      "super mario bros 3",
+      "throw"
+    ],
+    "description": "A Sledge Bro from Super Mario Bros. 3. It walks back and forth. It occasionally jumps and creates an earthquake when it lands. It periodically throws two hammers.",
+    "latest_version": "v2.0.1",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43086,
+        "title": "Sledge Bro",
+        "version": "v2.0.1",
+        "upstream_time": 1798055804,
+        "download_url": "https://dl.smwcentral.net/43086/smb3_sledge_bro_update.zip",
+        "filename": "smb3_sledge_bro_update.zip",
+        "size": 7655,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -8780,6 +8620,81 @@
     ]
   },
   {
+    "name": "smwsprites-smb3-chain-chomp",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 44211,
+    "title": "SMB3 Chain Chomp",
+    "authors": [
+      "DrAnas"
+    ],
+    "tags": [
+      "chain chomp",
+      "chomp",
+      "enemy",
+      "lorom",
+      "sa-1",
+      "smb3"
+    ],
+    "description": "Unlike the version in the Japanese sprite pack, this chain chomp has a real chain movement, like the one in SMB3.<br>\r\n<br>\r\nThis time, way more accurate to the source game than before and <b>fully compatible</b> with wigglers!",
+    "latest_version": "v1.0",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 44211,
+        "title": "SMB3 Chain Chomp",
+        "version": "v1.0",
+        "upstream_time": 1797917631,
+        "download_url": "https://dl.smwcentral.net/44211/smb3_chain_chomp.zip",
+        "filename": "smb3_chain_chomp.zip",
+        "size": 16727,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-smb3-goomba-family-giant-goombas",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 42787,
+    "title": "SMB3 Goomba Family (+ Giant Goombas)",
+    "authors": [
+      "DrAnas",
+      "Sonikku"
+    ],
+    "tags": [
+      "enemy",
+      "extended",
+      "goomba",
+      "lorom",
+      "sa-1",
+      "uberasm needed"
+    ],
+    "description": "This is the SMB3 Goomba family, which includes the standard Goomba, Para-Goomba, and Para-Goomba Bomber, which drops Micro Goombas, as well as a version of the Para-Goomba Bomber which stays in the air once it starts flying around. The Micro Goomba is a custom extended sprite that can be inserted with PIXI. You don't have to give us (<span class=\"un-outer\" title=\"Knight of Time\"><a href=\"/?p=profile&amp;id=146\" style=\"color: #339933;\" title=\"Knight of Christmas\" class=\"un\" rel=\"noopener\">Knight of Time</a></span> or <span class=\"un-outer\" title=\"DrAnas\"><a href=\"/?p=profile&amp;id=25222\" style=\"color: #339933;\" class=\"un\" rel=\"noopener\">DrAnas</a></span>) credit, but please credit <span class=\"un-outer\" title=\"Sonikku\"><span title=\"Sonikku donated $5.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=1291\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Sonikku</a></span>, as this is his sprite. GFX are included.",
+    "latest_version": "v2.0",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 42787,
+        "title": "SMB3 Goomba Family (+ Giant Goombas)",
+        "version": "v2.0",
+        "upstream_time": 1798326832,
+        "download_url": "https://dl.smwcentral.net/42787/smb3_goomba_family_update_4.zip",
+        "filename": "smb3_goomba_family_update_4.zip",
+        "size": 20132,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
     "name": "smwsprites-smw-like-lemmy-boss",
     "aliases": [],
     "section": "smwsprites",
@@ -8817,32 +8732,107 @@
     ]
   },
   {
-    "name": "smwsprites-super-bob-omb",
+    "name": "smwsprites-swinging-platform",
     "aliases": [],
     "section": "smwsprites",
-    "upstream_id": 42638,
-    "title": "Super Bob-omb",
+    "upstream_id": 43867,
+    "title": "Swinging Platform",
     "authors": [
-      "Major Flare"
+      "flips_bad",
+      "imamelia"
     ],
     "tags": [
-      "bob-omb",
-      "enemy",
       "lorom",
-      "sa-1"
+      "patch neededed",
+      "platform",
+      "sa-1",
+      "swinging"
     ],
-    "description": "This is a Super Bob-omb, inspired and rehauled from its original japanese code. It behaves like a normal Bob-omb, but it has a wider explosion range.<br>\r\n<br>\r\nIncludes .cfg and .json files. Tested with SA-1 and the latest version of PIXI.",
-    "latest_version": "smwc-42638-1783173745",
+    "description": "This is a disassembly of sprite 5F in SMW, the swinging platform.",
+    "latest_version": "1.1.1",
     "install_kind": "pixi_sprite",
     "versions": [
       {
-        "upstream_id": 42638,
-        "title": "Super Bob-omb",
-        "version": "smwc-42638-1783173745",
-        "upstream_time": 1783173745,
-        "download_url": "https://dl.smwcentral.net/42638/Super%20Bob%20Omb.zip",
-        "filename": "Super Bob Omb.zip",
-        "size": 2849,
+        "upstream_id": 43867,
+        "title": "Swinging Platform",
+        "version": "1.1.1",
+        "upstream_time": 1798298204,
+        "download_url": "https://dl.smwcentral.net/43867/SMWSDIS%20-%20sprite%205F%20-%20swinging%20platform.zip",
+        "filename": "SMWSDIS - sprite 5F - swinging platform.zip",
+        "size": 16281,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-thwomp",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43766,
+    "title": "Thwomp",
+    "authors": [
+      "RussianMan"
+    ],
+    "tags": [
+      "enemy",
+      "lorom",
+      "sa-1",
+      "thwomp"
+    ],
+    "description": "This is a disassembly of sprite 26 in SMW - thwomp.",
+    "latest_version": "1.1",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43766,
+        "title": "Thwomp",
+        "version": "1.1",
+        "upstream_time": 1798040272,
+        "download_url": "https://dl.smwcentral.net/43766/ThwompDis.zip",
+        "filename": "ThwompDis.zip",
+        "size": 4227,
+        "sha256": null,
+        "dependencies": [
+          "pixi"
+        ],
+        "install_kind": "pixi_sprite"
+      }
+    ]
+  },
+  {
+    "name": "smwsprites-thwomp-moves-on-on-off",
+    "aliases": [],
+    "section": "smwsprites",
+    "upstream_id": 43764,
+    "title": "Thwomp, Moves on ON/OFF",
+    "authors": [
+      "RussianMan",
+      "yoshicookiezeus"
+    ],
+    "tags": [
+      "enemy",
+      "lorom",
+      "on-off",
+      "onoff switch",
+      "sa-1",
+      "thwomp"
+    ],
+    "description": "A version of Thwomp that moves only when On/Off switch is in particular state, defined by extra bit.",
+    "latest_version": "smwc-43764-1798041682",
+    "install_kind": "pixi_sprite",
+    "versions": [
+      {
+        "upstream_id": 43764,
+        "title": "Thwomp, Moves on ON/OFF",
+        "version": "smwc-43764-1798041682",
+        "upstream_time": 1798041682,
+        "download_url": "https://dl.smwcentral.net/43764/ThwompThatMovesDependingOnONOFF.zip",
+        "filename": "ThwompThatMovesDependingOnONOFF.zip",
+        "size": 6083,
         "sha256": null,
         "dependencies": [
           "pixi"
@@ -10412,7 +10402,7 @@
       "lorom",
       "sa-1"
     ],
-    "description": "Sequel to \"Yoshi Disappears After Eating Too Much\", this code does exactly what the title says, with a configurable amount of sprites that must be eaten. It also prevents Baby Yoshi from ever growing up, and there's an option so powerups also don't make him grow up instantly (but just count as 1 eat).<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Picayune\"><a href=\"/?p=profile&amp;id=41490\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Picayune</a></span>.",
+    "description": "Sequel to \"Yoshi Disappears After Eating Too Much\", this code does exactly what the title says, with a configurable amount of sprites that must be eaten. It also prevents Baby Yoshi from ever growing up, and there's an option so powerups also don't make him grow up instantly (but just count as 1 eat).<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Picayune\"><a href=\"/?p=profile&amp;id=41490\" style=\"color: #339933;\" class=\"un\" rel=\"noopener\">Picayune</a></span>.",
     "latest_version": "V1.1",
     "install_kind": "uber_asm",
     "versions": [
@@ -10447,7 +10437,7 @@
       "p-balloon",
       "sa-1"
     ],
-    "description": "This LevelASM allows you to enable or disable the P-Balloon state by pressing a configurable button (R or L by default).<br>\r\n<br>\r\n<span style=\"font-size: 8pt;\">Code written by <span class=\"un-outer\" title=\"anonimzwx\"><a href=\"/?p=profile&amp;id=20832\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">anonimzwx</a></span> but published by me at his request</span>",
+    "description": "This LevelASM allows you to enable or disable the P-Balloon state by pressing a configurable button (R or L by default).<br>\r\n<br>\r\n<span style=\"font-size: 8pt;\">Code written by <span class=\"un-outer\" title=\"anonimzwx\"><a href=\"/?p=profile&amp;id=20832\" style=\"color: #339933;\" class=\"un\" rel=\"noopener\">anonimzwx</a></span> but published by me at his request</span>",
     "latest_version": "V1.1",
     "install_kind": "uber_asm",
     "versions": [
@@ -11141,7 +11131,7 @@
       "player",
       "sa-1"
     ],
-    "description": "This ASM switches randomly between the current players (in-game), while also warning them with sound effects, before that happens. It can be inserted into nearly every hack, with no previous UberASM-Gamemode on it. (SA-1 Works!) <br>\r\nIt is meant to be inserted into an already existing hack, but if you're a creator and want to build anything around this, go for it ;)<br>\r\n<br>\r\nIt was highly inspired by <span class=\"un-outer\" title=\"IsoFrieze\"><span title=\"IsoFrieze donated $13.37.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=48\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">IsoFrieze</a></span>'s 'SMW One Mind' and also uses the same sound effects. (default)<br>\r\n<br>\r\nRefer to readme.txt on how to insert it and for further information ;)<br>\r\n<br>\r\nI made it highly customizable, so that multiple things can be changed (Sound effects, etc.)<br>\r\n<br>\r\nThis ASM is just for fun and is meant for two players and two controllers. (How would you even play it with one? ;) )<br>\r\n<br>\r\nI hope you have fun with it!<br>\r\n<br>\r\n-<span class=\"un-outer\" title=\"badummzi\"><a href=\"/?p=profile&amp;id=35935\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">badummzi</a></span>",
+    "description": "This ASM switches randomly between the current players (in-game), while also warning them with sound effects, before that happens. It can be inserted into nearly every hack, with no previous UberASM-Gamemode on it. (SA-1 Works!) <br>\r\nIt is meant to be inserted into an already existing hack, but if you're a creator and want to build anything around this, go for it ;)<br>\r\n<br>\r\nIt was highly inspired by <span class=\"un-outer\" title=\"IsoFrieze\"><span title=\"IsoFrieze donated $13.37.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=48\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">IsoFrieze</a></span>'s 'SMW One Mind' and also uses the same sound effects. (default)<br>\r\n<br>\r\nRefer to readme.txt on how to insert it and for further information ;)<br>\r\n<br>\r\nI made it highly customizable, so that multiple things can be changed (Sound effects, etc.)<br>\r\n<br>\r\nThis ASM is just for fun and is meant for two players and two controllers. (How would you even play it with one? ;) )<br>\r\n<br>\r\nI hope you have fun with it!<br>\r\n<br>\r\n-<span class=\"un-outer\" title=\"badummzi\"><a href=\"/?p=profile&amp;id=35935\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">badummzi</a></span>",
     "latest_version": "V1.0.2",
     "install_kind": "uber_asm",
     "versions": [
@@ -11320,7 +11310,7 @@
       "player",
       "sa-1"
     ],
-    "description": "This UberASM allows you to insert different ExGFX files for GFX32 and 33 (player and animations GFX) on a sublevel, submap and cutscene basis. It's similar to the patch by <span class=\"un-outer\" title=\"Roy\"><a href=\"/?p=profile&amp;id=845\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">Roy</a></span>, but with a few key differences explained in the README. Mainly, it doesn't have issues on SA-1 (that I know of), and it should have faster loading times in some cases. Additionally you can also change GFX manually with code, if you want to go more advanced. Anyway, make sure to check the README for insertion instructions and whatnot.",
+    "description": "This UberASM allows you to insert different ExGFX files for GFX32 and 33 (player and animations GFX) on a sublevel, submap and cutscene basis. It's similar to the patch by <span class=\"un-outer\" title=\"Roy\"><a href=\"/?p=profile&amp;id=845\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">Roy</a></span>, but with a few key differences explained in the README. Mainly, it doesn't have issues on SA-1 (that I know of), and it should have faster loading times in some cases. Additionally you can also change GFX manually with code, if you want to go more advanced. Anyway, make sure to check the README for insertion instructions and whatnot.",
     "latest_version": "v1.2",
     "install_kind": "uber_asm",
     "versions": [
@@ -11392,7 +11382,7 @@
       "player",
       "sa-1"
     ],
-    "description": "This will switch the player from Mario to Luigi and back when Pressing the R button on the overworld during a Single Player game while leaving the 2 Player option intact.<br>\r\n<br>\r\nIt will take Mario's Score, Bonus Stars, Powerups, Yoshi's, overworld position and completely allows you to swap players without any odd behaviors like some of the other versions of \"Switch Characters\" blocks or patches.<br>\r\n<br>\r\nThis will work with <span class=\"un-outer\" title=\"Smallhacker\"><span title=\"Smallhacker donated $80.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=75\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">Smallhacker</a></span>'s Separate Player graphics patch to give Luigi separate graphics from Mario. Instructions in the UberASM.<br>\r\n<br>\r\nNote: Does require a patch for asar that is included. It fixes the lives system so that you won't get weird behaviors when you get a game over as Luigi.",
+    "description": "This will switch the player from Mario to Luigi and back when Pressing the R button on the overworld during a Single Player game while leaving the 2 Player option intact.<br>\r\n<br>\r\nIt will take Mario's Score, Bonus Stars, Powerups, Yoshi's, overworld position and completely allows you to swap players without any odd behaviors like some of the other versions of \"Switch Characters\" blocks or patches.<br>\r\n<br>\r\nThis will work with <span class=\"un-outer\" title=\"Smallhacker\"><span title=\"Smallhacker donated $80.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=75\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">Smallhacker</a></span>'s Separate Player graphics patch to give Luigi separate graphics from Mario. Instructions in the UberASM.<br>\r\n<br>\r\nNote: Does require a patch for asar that is included. It fixes the lives system so that you won't get weird behaviors when you get a game over as Luigi.",
     "latest_version": "1.1",
     "install_kind": "uber_asm",
     "versions": [
@@ -11433,7 +11423,7 @@
       "sa-1",
       "smb2"
     ],
-    "description": "This UberASM allows the player to have the skills Peach had back in SMB2, including the Peach Bomber from SSB, the SMB2 Hi-Jump (Charged Jump) and the Floating Ability from SMB2.<br>\r\n<br>\r\nOriginally an Asar patch made by <span class=\"un-outer\" title=\"Ladida\"><span title=\"Ladida donated $6.01.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=4842\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Ladida</a></span> (<span class=\"un-outer\" title=\"Noobish Noobsicle\"><a href=\"/?p=profile&amp;id=4297\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Noobish Noobsicle</a></span> and <span class=\"un-outer\" title=\"scepile3\"><a href=\"/?p=profile&amp;id=2889\" style=\"color: #d91e00;\" class=\"un unavailable inactive\" rel=\"noopener\">scepile3</a></span> are credited too), now unified, reconverted and reorganized into an unique UberASM for a better use by <span class=\"un-outer\" title=\"Black Goku\"><a href=\"/?p=profile&amp;id=48112\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">Black Goku</a></span>... the changes were:<br>\r\n<br>\r\n- Added additional customization and timers.<br>\r\n- Added a flag for the players in case they want to have only a player with the skills.<br>\r\n- Fixed the Cape bug from the Asar patch (and the ones that triggered restricting the skills in the powerups).<br>\r\n<br>\r\nNotes of the original readme made by <span class=\"un-outer\" title=\"Ladida\"><span title=\"Ladida donated $6.01.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=4842\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Ladida</a></span>:<br>\r\n- Originally, the hi-jump was coded by <span class=\"un-outer\" title=\"Noobish Noobsicle\"><a href=\"/?p=profile&amp;id=4297\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Noobish Noobsicle</a></span> and I just tweaked it. but now its been coded it from scratch.<br>\r\n- Originally, the float was a Yoshi Flutter by <span class=\"un-outer\" title=\"scepile3\"><a href=\"/?p=profile&amp;id=2889\" style=\"color: #d91e00;\" class=\"un unavailable inactive\" rel=\"noopener\">scepile3</a></span>and I just edited it. but now its been coded it from scratch.<br>\r\n<br>\r\nCredit to me is optional.<br>\r\n<br>\r\nThis is my first ASM conversion, so any suggestions are welcome.<br>\r\n<br>\r\nSMW Styled Peach shown here belongs to <span class=\"un-outer\" title=\"LinkstormZ\"><a href=\"/?p=profile&amp;id=45312\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">LinkstormZ</a></span>.",
+    "description": "This UberASM allows the player to have the skills Peach had back in SMB2, including the Peach Bomber from SSB, the SMB2 Hi-Jump (Charged Jump) and the Floating Ability from SMB2.<br>\r\n<br>\r\nOriginally an Asar patch made by <span class=\"un-outer\" title=\"Ladida\"><span title=\"Ladida donated $6.01.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=4842\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Ladida</a></span> (<span class=\"un-outer\" title=\"Noobish Noobsicle\"><a href=\"/?p=profile&amp;id=4297\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Noobish Noobsicle</a></span> and <span class=\"un-outer\" title=\"scepile3\"><a href=\"/?p=profile&amp;id=2889\" style=\"color: #d91e00;\" class=\"un unavailable inactive\" rel=\"noopener\">scepile3</a></span> are credited too), now unified, reconverted and reorganized into an unique UberASM for a better use by <span class=\"un-outer\" title=\"Black Goku\"><a href=\"/?p=profile&amp;id=48112\" style=\"color: #339933;\" class=\"un\" rel=\"noopener\">Black Goku</a></span>... the changes were:<br>\r\n<br>\r\n- Added additional customization and timers.<br>\r\n- Added a flag for the players in case they want to have only a player with the skills.<br>\r\n- Fixed the Cape bug from the Asar patch (and the ones that triggered restricting the skills in the powerups).<br>\r\n<br>\r\nNotes of the original readme made by <span class=\"un-outer\" title=\"Ladida\"><span title=\"Ladida donated $6.01.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=4842\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Ladida</a></span>:<br>\r\n- Originally, the hi-jump was coded by <span class=\"un-outer\" title=\"Noobish Noobsicle\"><a href=\"/?p=profile&amp;id=4297\" style=\"color: #dbab1a;\" class=\"un unavailable inactive\" rel=\"noopener\">Noobish Noobsicle</a></span> and I just tweaked it. but now its been coded it from scratch.<br>\r\n- Originally, the float was a Yoshi Flutter by <span class=\"un-outer\" title=\"scepile3\"><a href=\"/?p=profile&amp;id=2889\" style=\"color: #d91e00;\" class=\"un unavailable inactive\" rel=\"noopener\">scepile3</a></span>and I just edited it. but now its been coded it from scratch.<br>\r\n<br>\r\nCredit to me is optional.<br>\r\n<br>\r\nThis is my first ASM conversion, so any suggestions are welcome.<br>\r\n<br>\r\nSMW Styled Peach shown here belongs to <span class=\"un-outer\" title=\"LinkstormZ\"><a href=\"/?p=profile&amp;id=45312\" style=\"color: #d91e00;\" class=\"un unavailable inactive\" rel=\"noopener\">LinkstormZ</a></span>.",
     "latest_version": "smwc-42483-1782085948",
     "install_kind": "uber_asm",
     "versions": [
@@ -11505,7 +11495,7 @@
       "sa-1",
       "save"
     ],
-    "description": "This is the modern Retry System that extends and improves the <a href=\"https://smwc.me/1657727\" rel=\"noopener\">original patch</a> by <span class=\"un-outer\" title=\"worldpeace\"><a href=\"/?p=profile&amp;id=1250\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">worldpeace</a></span>. Its base features are the same as the old patch, but there's a lot of new functionalities and customizations available, which make it an useful tool also for projects where a retry system is not needed. Additionally, being implemented as an UberASM project, it features much less hijacks than the original patch, making it compatible with more resources. UberASM Tool version 2.1 or higher is required.<br>\r\n<br>\r\nThe main features implemented are:<br>\r\n- Level respawn on death without going to the Overworld (with prompt or instant)<br>\r\n- Customizable Retry prompt appearance (box/bar/minimal)<br>\r\n- Multiple midways per level<br>\r\n- Automatic midways when entering a sublevel<br>\r\n- Customizable sprite status bar that replaces the vanilla one<br>\r\n- Death counter<br>\r\n- Integrated save system to retain checkpoints and other things in SRAM<br>\r\n- Title screen death fix<br>\r\n- Counterbreak (state reset when respawning or going to the Overworld)<br>\r\n- Miscellaneous bug fixes<br>\r\n<br>\r\nSee <a href=\"https://kkevinm.github.io/retry-system/\" rel=\"noopener nofollow\">Documentation</a> for more details.<br>\r\n<br>\r\nYou can check out the repository <a href=\"https://github.com/kkevinm/retry-system\" rel=\"noopener nofollow\">here</a>.<br>\r\n<br>\r\nYou can see the changelog <a href=\"https://kkevinm.github.io/retry-system/changelog.html\" rel=\"noopener nofollow\">here</a>.",
+    "description": "This is the modern Retry System that extends and improves the <a href=\"https://smwc.me/1657727\" rel=\"noopener\">original patch</a> by <span class=\"un-outer\" title=\"worldpeace\"><a href=\"/?p=profile&amp;id=1250\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">worldpeace</a></span>. Its base features are the same as the old patch, but there's a lot of new functionalities and customizations available, which make it an useful tool also for projects where a retry system is not needed. Additionally, being implemented as an UberASM project, it features much less hijacks than the original patch, making it compatible with more resources. UberASM Tool version 2.1 or higher is required.<br>\r\n<br>\r\nThe main features implemented are:<br>\r\n- Level respawn on death without going to the Overworld (with prompt or instant)<br>\r\n- Customizable Retry prompt appearance (box/bar/minimal)<br>\r\n- Multiple midways per level<br>\r\n- Automatic midways when entering a sublevel<br>\r\n- Customizable sprite status bar that replaces the vanilla one<br>\r\n- Death counter<br>\r\n- Integrated save system to retain checkpoints and other things in SRAM<br>\r\n- Title screen death fix<br>\r\n- Counterbreak (state reset when respawning or going to the Overworld)<br>\r\n- Miscellaneous bug fixes<br>\r\n<br>\r\nSee <a href=\"https://kkevinm.github.io/retry-system/\" rel=\"noopener nofollow\">Documentation</a> for more details.<br>\r\n<br>\r\nYou can check out the repository <a href=\"https://github.com/kkevinm/retry-system\" rel=\"noopener nofollow\">here</a>.<br>\r\n<br>\r\nYou can see the changelog <a href=\"https://kkevinm.github.io/retry-system/changelog.html\" rel=\"noopener nofollow\">here</a>.",
     "latest_version": "2.2.0",
     "install_kind": "uber_asm",
     "versions": [
@@ -11583,7 +11573,7 @@
       "save",
       "tile"
     ],
-    "description": "This handy UberASM gives you a couple different options for allowing you to save the game at any time on the overworld:<br>\r\n<br>\r\n- Autosave when you move on the overworld and when exiting a level.<br>\r\n- Bring up the save prompt with a configurable button.<br>\r\n- Save upon pressing a configurable button.<br>\r\n<br>\r\nIt'll also optionally display an icon to indicate the game has saved.<br>\r\n<br>\r\nThis has two small hijacks that enable the save icon to appear when using the save prompt and when the intro march finishes for consistency.<br>\r\n<br>\r\nInsert on all your overworld maps using *. Also, use <a href=\"https://smwc.me/w/327\" rel=\"noopener\">this tweak</a> to fix an edge case where the game will not autosave after clearing an event if both Mario doesn't move afterwards and the level is not a \"No-Auto-Move\" level. Also insert <a href=\"https://smwc.me/s/43119\" rel=\"noopener\">this patch</a> to fix a vanilla quirk that can prevent the save icon from displaying.<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #219431;\" title=\"Felix Navidad\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
+    "description": "This handy UberASM gives you a couple different options for allowing you to save the game at any time on the overworld:<br>\r\n<br>\r\n- Autosave when you move on the overworld and when exiting a level.<br>\r\n- Bring up the save prompt with a configurable button.<br>\r\n- Save upon pressing a configurable button.<br>\r\n<br>\r\nIt'll also optionally display an icon to indicate the game has saved.<br>\r\n<br>\r\nThis has two small hijacks that enable the save icon to appear when using the save prompt and when the intro march finishes for consistency.<br>\r\n<br>\r\nInsert on all your overworld maps using *. Also, use <a href=\"https://smwc.me/w/327\" rel=\"noopener\">this tweak</a> to fix an edge case where the game will not autosave after clearing an event if both Mario doesn't move afterwards and the level is not a \"No-Auto-Move\" level. Also insert <a href=\"https://smwc.me/s/43119\" rel=\"noopener\">this patch</a> to fix a vanilla quirk that can prevent the save icon from displaying.<br>\r\n<br>\r\nMade for <span class=\"un-outer\" title=\"Yano_Felix\"><a href=\"/?p=profile&amp;id=74311\" style=\"color: #339933;\" title=\"Felix Navidad\" class=\"un\" rel=\"noopener\">Yano_Felix</a></span>.",
     "latest_version": "V1.0",
     "install_kind": "uber_asm",
     "versions": [
@@ -11987,7 +11977,7 @@
       "sa-1",
       "tile"
     ],
-    "description": "<span class=\"un-outer\" title=\"MellyMellouange\"><a href=\"/?p=profile&amp;id=565\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">MellyMellouange</a></span>'s old Wing Cap sprite, cleaned up, optimized, made LM3 compatible, bugfixed and converted to UberASM by <span class=\"un-outer\" title=\"Arinsu\"><span title=\"Arinsu donated $6.00.\" class=\"icon icon-donor\"></span><span title=\"Team Leader\" class=\"icon icon-leader\"></span><a href=\"/?p=profile&amp;id=17672\" style=\"color: #b543f1;\" title=\"Jollyrinsu\" class=\"un\" rel=\"noopener\">Arinsu</a></span>. <br>\r\n<br>\r\nGives the player the ability to fly: also includes an optional spinjump drill down and glide ability.",
+    "description": "<span class=\"un-outer\" title=\"MellyMellouange\"><a href=\"/?p=profile&amp;id=565\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">MellyMellouange</a></span>'s old Wing Cap sprite, cleaned up, optimized, made LM3 compatible, bugfixed and converted to UberASM by <span class=\"un-outer\" title=\"Arinsu\"><span title=\"Arinsu donated $6.00.\" class=\"icon icon-donor\"></span><span title=\"Team Leader\" class=\"icon icon-leader\"></span><a href=\"/?p=profile&amp;id=17672\" style=\"color: #b543f1;\" title=\"Jollyrinsu\" class=\"un\" rel=\"noopener\">Arinsu</a></span>. <br>\r\n<br>\r\nGives the player the ability to fly: also includes an optional spinjump drill down and glide ability.",
     "latest_version": "1.1.1",
     "install_kind": "uber_asm",
     "versions": [
@@ -12163,7 +12153,7 @@
       "teleport",
       "yoshi"
     ],
-    "description": "This code will make the player get immediately teleported to the Yoshi wings stage when riding Yoshi. Might be best used with <a href=\"https://smwc.me/s/39698\" rel=\"noopener\">this patch</a>.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Knight of Time\"><a href=\"/?p=profile&amp;id=146\" style=\"color: #219431;\" title=\"Knight of Christmas\" class=\"un\" rel=\"noopener\">Knight of Time</a></span>.",
+    "description": "This code will make the player get immediately teleported to the Yoshi wings stage when riding Yoshi. Might be best used with <a href=\"https://smwc.me/s/39698\" rel=\"noopener\">this patch</a>.<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"Knight of Time\"><a href=\"/?p=profile&amp;id=146\" style=\"color: #339933;\" title=\"Knight of Christmas\" class=\"un\" rel=\"noopener\">Knight of Time</a></span>.",
     "latest_version": "V1.0.1",
     "install_kind": "uber_asm",
     "versions": [

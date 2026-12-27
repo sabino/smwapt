@@ -1,0 +1,30 @@
+{
+  "name": "smwgraphics-custom-peach",
+  "aliases": [],
+  "section": "smwgraphics",
+  "upstream_id": 44118,
+  "title": "Custom Peach",
+  "authors": [
+    "Ziz"
+  ],
+  "tags": [
+    "peach"
+  ],
+  "description": "Just some brighter and happyer version of princess Peach for you.",
+  "latest_version": "smwc-44118-1798053886",
+  "install_kind": "asset_only",
+  "versions": [
+    {
+      "upstream_id": 44118,
+      "title": "Custom Peach",
+      "version": "smwc-44118-1798053886",
+      "upstream_time": 1798053886,
+      "download_url": "https://dl.smwcentral.net/44118/Custom%20Princess.zip",
+      "filename": "Custom Princess.zip",
+      "size": 12762,
+      "sha256": null,
+      "dependencies": [],
+      "install_kind": "asset_only"
+    }
+  ]
+}

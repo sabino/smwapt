@@ -178,6 +178,42 @@
     ]
   },
   {
+    "name": "smwblocks-animation-dependent-blocks",
+    "aliases": [],
+    "section": "smwblocks",
+    "upstream_id": 42474,
+    "title": "Animation-Dependent Blocks",
+    "authors": [
+      "AmperSam",
+      "Sind"
+    ],
+    "tags": [
+      "exanimation",
+      "frame",
+      "lorom",
+      "sa-1"
+    ],
+    "description": "The behaviour of these blocks is tied to ExAnimation and can be configured to behave differently on different frames. There are 3 variations: active before a specific frame, active after a specific frame, and active for a range of frames within an animation. There are some examples included, with a sample level to help visualize how they work.",
+    "latest_version": "2.0.1",
+    "install_kind": "gps_block",
+    "versions": [
+      {
+        "upstream_id": 42474,
+        "title": "Animation-Dependent Blocks",
+        "version": "2.0.1",
+        "upstream_time": 1797814662,
+        "download_url": "https://dl.smwcentral.net/42474/animation_dependent_blocks-v2.0.1.zip",
+        "filename": "animation_dependent_blocks-v2.0.1.zip",
+        "size": 5557,
+        "sha256": null,
+        "dependencies": [
+          "gps"
+        ],
+        "install_kind": "gps_block"
+      }
+    ]
+  },
+  {
     "name": "smwblocks-basic-teleport-block",
     "aliases": [],
     "section": "smwblocks",
@@ -310,41 +346,6 @@
         "download_url": "https://dl.smwcentral.net/41123/slippery_acts_like.zip",
         "filename": "slippery_acts_like.zip",
         "size": 404,
-        "sha256": null,
-        "dependencies": [
-          "gps"
-        ],
-        "install_kind": "gps_block"
-      }
-    ]
-  },
-  {
-    "name": "smwblocks-coin-outline",
-    "aliases": [],
-    "section": "smwblocks",
-    "upstream_id": 41120,
-    "title": "Coin Outline",
-    "authors": [
-      "MarioE"
-    ],
-    "tags": [
-      "coin",
-      "lorom",
-      "outline",
-      "sa-1"
-    ],
-    "description": "This is a New Super Mario Bros. coin outline, which turns into a coin after a configurable amount of time.<br>\r\nIn order for this block to work, insert the included UberASMTool code as level code.<br>\r\nRequires 240 bytes of free RAM.<br>\r\n<br>\r\nGraphics included ripped by larenlarsenv and <span class=\"un-outer\" title=\"Soul\"><a href=\"/?p=profile&amp;id=51674\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">Soul</a></span>.",
-    "latest_version": "smwc-41120-1764271572",
-    "install_kind": "gps_block",
-    "versions": [
-      {
-        "upstream_id": 41120,
-        "title": "Coin Outline",
-        "version": "smwc-41120-1764271572",
-        "upstream_time": 1764271572,
-        "download_url": "https://dl.smwcentral.net/41120/Coin%20Outline%20asar2.zip",
-        "filename": "Coin Outline asar2.zip",
-        "size": 3684,
         "sha256": null,
         "dependencies": [
           "gps"
@@ -761,7 +762,7 @@
       "sa-1",
       "uberasm needed"
     ],
-    "description": "These blocks will change every time the player jumps.<br>\r\nRequested by <span class=\"un-outer\" title=\"mr bean6652\"><a href=\"/?p=profile&amp;id=26761\" style=\"color: #219431;\" class=\"un unavailable inactive\" rel=\"noopener\">mr bean6652</a></span>.",
+    "description": "These blocks will change every time the player jumps.<br>\r\nRequested by <span class=\"un-outer\" title=\"mr bean6652\"><a href=\"/?p=profile&amp;id=26761\" style=\"color: #339933;\" class=\"un unavailable inactive\" rel=\"noopener\">mr bean6652</a></span>.",
     "latest_version": "v1.1.1",
     "install_kind": "gps_block",
     "versions": [
@@ -773,42 +774,6 @@
         "download_url": "https://dl.smwcentral.net/41209/Jump%20Activated%20Spikes%20v1.1.1.zip",
         "filename": "Jump Activated Spikes v1.1.1.zip",
         "size": 7673,
-        "sha256": null,
-        "dependencies": [
-          "gps"
-        ],
-        "install_kind": "gps_block"
-      }
-    ]
-  },
-  {
-    "name": "smwblocks-key-lock-blocks",
-    "aliases": [],
-    "section": "smwblocks",
-    "upstream_id": 41117,
-    "title": "Key Lock Blocks",
-    "authors": [
-      "HammerBrother"
-    ],
-    "tags": [
-      "key",
-      "lock",
-      "lorom",
-      "puzzle",
-      "sa-1"
-    ],
-    "description": "This package contains many key block barriers in different shapes:<br>\r\n<br>\r\n-A 2 block long (vertically and horizontally)<br>\r\n-A 3 block long (vertically and horizontally)<br>\r\n-A 32x32 px (2x2 16x16) block<br>\r\n<br>\r\nAnd also an option if you want a stackable key counter like in the zelda series.",
-    "latest_version": "smwc-41117-1764224192",
-    "install_kind": "gps_block",
-    "versions": [
-      {
-        "upstream_id": 41117,
-        "title": "Key Lock Blocks",
-        "version": "smwc-41117-1764224192",
-        "upstream_time": 1764224192,
-        "download_url": "https://dl.smwcentral.net/41117/Key%20Lock%20Blocks.zip",
-        "filename": "Key Lock Blocks.zip",
-        "size": 49430,
         "sha256": null,
         "dependencies": [
           "gps"
@@ -972,7 +937,7 @@
       "sa-1",
       "uberasm needed"
     ],
-    "description": "A replica of the purple coins from Super Mario Galaxy. Collect a certain amount of them (customisable) and activate something (also customisable).<br>\r\nThese coins stay collected if you switch to a different room.<br>\r\n<br>\r\nBe sure to read the readme before inserting the coins!<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"MrMartley64\"><a href=\"/?p=profile&amp;id=27753\" style=\"color: #219431;\" class=\"un\" rel=\"noopener\">MrMartley64</a></span>.",
+    "description": "A replica of the purple coins from Super Mario Galaxy. Collect a certain amount of them (customisable) and activate something (also customisable).<br>\r\nThese coins stay collected if you switch to a different room.<br>\r\n<br>\r\nBe sure to read the readme before inserting the coins!<br>\r\n<br>\r\nRequested by <span class=\"un-outer\" title=\"MrMartley64\"><a href=\"/?p=profile&amp;id=27753\" style=\"color: #339933;\" class=\"un\" rel=\"noopener\">MrMartley64</a></span>.",
     "latest_version": "smwc-41169-1764462273",
     "install_kind": "gps_block",
     "versions": [
@@ -1019,6 +984,42 @@
         "download_url": "https://dl.smwcentral.net/41485/RockClimbBlocksUpdate.zip",
         "filename": "RockClimbBlocksUpdate.zip",
         "size": 2852,
+        "sha256": null,
+        "dependencies": [
+          "gps"
+        ],
+        "install_kind": "gps_block"
+      }
+    ]
+  },
+  {
+    "name": "smwblocks-screen-scrolling-doors",
+    "aliases": [],
+    "section": "smwblocks",
+    "upstream_id": 42867,
+    "title": "Screen Scrolling Doors",
+    "authors": [
+      "HammerBrother"
+    ],
+    "tags": [
+      "door",
+      "lorom",
+      "maze",
+      "sa-1",
+      "screen scrolling"
+    ],
+    "description": "This door, when entered will take Mario to another location within the same level without having to refresh the screen.",
+    "latest_version": "5.3",
+    "install_kind": "gps_block",
+    "versions": [
+      {
+        "upstream_id": 42867,
+        "title": "Screen Scrolling Doors",
+        "version": "5.3",
+        "upstream_time": 1797887106,
+        "download_url": "https://dl.smwcentral.net/42867/ScreenScrollingDoors.zip",
+        "filename": "ScreenScrollingDoors.zip",
+        "size": 102874,
         "sha256": null,
         "dependencies": [
           "gps"
@@ -1268,6 +1269,43 @@
         "download_url": "https://dl.smwcentral.net/41393/Marimba%20Blocks.zip",
         "filename": "Marimba Blocks.zip",
         "size": 8685,
+        "sha256": null,
+        "dependencies": [
+          "gps"
+        ],
+        "install_kind": "gps_block"
+      }
+    ]
+  },
+  {
+    "name": "smwblocks-super-mario-maker",
+    "aliases": [],
+    "section": "smwblocks",
+    "upstream_id": 43402,
+    "title": "Super Mario Maker 2 3D World style - Dash Block",
+    "authors": [
+      "RomanMann"
+    ],
+    "tags": [
+      "boost",
+      "dash",
+      "exanimation",
+      "lorom",
+      "sa-1",
+      "speed"
+    ],
+    "description": "This is the dash block from the 3D World style of Super Mario Maker 2, which itself is based on the Dash Panel from 3D World.<br>\r\n<br>\r\nIt gives a speed boost to the player, fills their P-meter, and gives them a trail of sparkles for some time when stepped on. It also plays a sound.<br>\r\n<br>\r\nThe boost, sound, and duration of the sparkles can be configured in the ASM file.<br>\r\n<br>\r\nThe ASM file comes alongside an ExGFX file, a palette file, a map16 file, and a level file with an ExAnimation and the dash block itself.",
+    "latest_version": "V1.0.1",
+    "install_kind": "gps_block",
+    "versions": [
+      {
+        "upstream_id": 43402,
+        "title": "Super Mario Maker 2 3D World style - Dash Block",
+        "version": "V1.0.1",
+        "upstream_time": 1797798855,
+        "download_url": "https://dl.smwcentral.net/43402/SMM2%20Dash%20Block.zip",
+        "filename": "SMM2 Dash Block.zip",
+        "size": 2848,
         "sha256": null,
         "dependencies": [
           "gps"
@@ -1698,42 +1736,6 @@
         "download_url": "https://dl.smwcentral.net/41219/ToH%20Fan.zip",
         "filename": "ToH Fan.zip",
         "size": 6443,
-        "sha256": null,
-        "dependencies": [
-          "gps"
-        ],
-        "install_kind": "gps_block"
-      }
-    ]
-  },
-  {
-    "name": "smwblocks-trampoline-block",
-    "aliases": [],
-    "section": "smwblocks",
-    "upstream_id": 41122,
-    "title": "Trampoline Block",
-    "authors": [
-      "HammerBrother"
-    ],
-    "tags": [
-      "boost",
-      "bounce",
-      "lorom",
-      "sa-1",
-      "uberasm needed"
-    ],
-    "description": "Inspired by NSMB's Bouncy Mushrooms in <a href=\"http://www.mariowiki.com/World_1-5_%28New_Super_Mario_Bros.%29\" rel=\"noopener nofollow\">World 1-5</a>.<br>\r\n<br>\r\nUnlike all other boost blocks, in order to bounce high, it requires the player to tap and hold the jump/spinjump button the instant they land on top of the block rather than also requiring just to hold the jump/spinjump button <i>before</i> landing.<br>\r\n<br>\r\nUses 3 bytes of freeram:<br>\r\n-!FreeRam_TimedJump is the margin of error range that allows the player to press a button within the window of time when bounced.<br>\r\n-!FreeRam_Ylow and !FreeRam_Yhi is a fix to prevent slightly higher jump.",
-    "latest_version": "v1.2",
-    "install_kind": "gps_block",
-    "versions": [
-      {
-        "upstream_id": 41122,
-        "title": "Trampoline Block",
-        "version": "v1.2",
-        "upstream_time": 1764281528,
-        "download_url": "https://dl.smwcentral.net/41122/Trampoline%20Block%20v1.2.zip",
-        "filename": "Trampoline Block v1.2.zip",
-        "size": 3023,
         "sha256": null,
         "dependencies": [
           "gps"

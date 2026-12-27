@@ -1,0 +1,35 @@
+{
+  "name": "smwsprites-thwomp",
+  "aliases": [],
+  "section": "smwsprites",
+  "upstream_id": 43766,
+  "title": "Thwomp",
+  "authors": [
+    "RussianMan"
+  ],
+  "tags": [
+    "enemy",
+    "lorom",
+    "sa-1",
+    "thwomp"
+  ],
+  "description": "This is a disassembly of sprite 26 in SMW - thwomp.",
+  "latest_version": "1.1",
+  "install_kind": "pixi_sprite",
+  "versions": [
+    {
+      "upstream_id": 43766,
+      "title": "Thwomp",
+      "version": "1.1",
+      "upstream_time": 1798040272,
+      "download_url": "https://dl.smwcentral.net/43766/ThwompDis.zip",
+      "filename": "ThwompDis.zip",
+      "size": 4227,
+      "sha256": null,
+      "dependencies": [
+        "pixi"
+      ],
+      "install_kind": "pixi_sprite"
+    }
+  ]
+}

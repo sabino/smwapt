@@ -1,0 +1,38 @@
+{
+  "name": "smwsprites-smb3-goomba-family-giant-goombas",
+  "aliases": [],
+  "section": "smwsprites",
+  "upstream_id": 42787,
+  "title": "SMB3 Goomba Family (+ Giant Goombas)",
+  "authors": [
+    "DrAnas",
+    "Sonikku"
+  ],
+  "tags": [
+    "enemy",
+    "extended",
+    "goomba",
+    "lorom",
+    "sa-1",
+    "uberasm needed"
+  ],
+  "description": "This is the SMB3 Goomba family, which includes the standard Goomba, Para-Goomba, and Para-Goomba Bomber, which drops Micro Goombas, as well as a version of the Para-Goomba Bomber which stays in the air once it starts flying around. The Micro Goomba is a custom extended sprite that can be inserted with PIXI. You don't have to give us (<span class=\"un-outer\" title=\"Knight of Time\"><a href=\"/?p=profile&amp;id=146\" style=\"color: #339933;\" title=\"Knight of Christmas\" class=\"un\" rel=\"noopener\">Knight of Time</a></span> or <span class=\"un-outer\" title=\"DrAnas\"><a href=\"/?p=profile&amp;id=25222\" style=\"color: #339933;\" class=\"un\" rel=\"noopener\">DrAnas</a></span>) credit, but please credit <span class=\"un-outer\" title=\"Sonikku\"><span title=\"Sonikku donated $5.00.\" class=\"icon icon-donor\"></span><a href=\"/?p=profile&amp;id=1291\" style=\"color: #d91e00;\" class=\"un\" rel=\"noopener\">Sonikku</a></span>, as this is his sprite. GFX are included.",
+  "latest_version": "v2.0",
+  "install_kind": "pixi_sprite",
+  "versions": [
+    {
+      "upstream_id": 42787,
+      "title": "SMB3 Goomba Family (+ Giant Goombas)",
+      "version": "v2.0",
+      "upstream_time": 1798326832,
+      "download_url": "https://dl.smwcentral.net/42787/smb3_goomba_family_update_4.zip",
+      "filename": "smb3_goomba_family_update_4.zip",
+      "size": 20132,
+      "sha256": null,
+      "dependencies": [
+        "pixi"
+      ],
+      "install_kind": "pixi_sprite"
+    }
+  ]
+}
